@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:media="http://search.yahoo.com/mrss/">
+  <channel>
+    <title>GitHub Cython Daily Trending</title>
+    <description>Daily Trending of Cython in GitHub</description>
+    <pubDate>Sat, 05 Dec 2026 08:41:06 GMT</pubDate>
+    <link>http://mshibanami.github.io/GitHubTrendingRSS</link>
+    
+    <item>
+      <title>NVIDIA/cuda-python</title>
+      <link>https://github.com/NVIDIA/cuda-python</link>
+      <description>&lt;p&gt;CUDA Python: Performance meets Productivity&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://opengraph.githubassets.com/eb8b02fe6f9735930507026ca5b9d24e3cfe794a1a7af08f883955d246b866b9/NVIDIA/cuda-python" medium="image" />
+      
+    </item>
+    
+    <item>
+      <title>cython/cython</title>
+      <link>https://github.com/cython/cython</link>
+      <description>&lt;p&gt;The most widely used Python to C compiler&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://opengraph.githubassets.com/45a7bcfaff2967f1241e78b72256b6b235949534b9d5d170bd1c5ae9b629980d/cython/cython" medium="image" />
+      
+    </item>
+    
+  </channel>
+</rss>

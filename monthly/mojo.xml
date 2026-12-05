@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:media="http://search.yahoo.com/mrss/">
+  <channel>
+    <title>GitHub Mojo Monthly Trending</title>
+    <description>Monthly Trending of Mojo in GitHub</description>
+    <pubDate>Sat, 05 Dec 2026 09:01:38 GMT</pubDate>
+    <link>http://mshibanami.github.io/GitHubTrendingRSS</link>
+    
+    <item>
+      <title>modular/modular</title>
+      <link>https://github.com/modular/modular</link>
+      <description>&lt;p&gt;The Modular Platform (includes MAX &amp; Mojo)&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://opengraph.githubassets.com/bfe02c026d15f8a80ce834249ab62602276a693e1785d713777f595424448df3/modular/modular" medium="image" />
+      
+    </item>
+    
+  </channel>
+</rss>

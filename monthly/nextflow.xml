@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:media="http://search.yahoo.com/mrss/">
+  <channel>
+    <title>GitHub Nextflow Monthly Trending</title>
+    <description>Monthly Trending of Nextflow in GitHub</description>
+    <pubDate>Sat, 05 Dec 2026 09:01:48 GMT</pubDate>
+    <link>http://mshibanami.github.io/GitHubTrendingRSS</link>
+    
+    <item>
+      <title>nf-core/modules</title>
+      <link>https://github.com/nf-core/modules</link>
+      <description>&lt;p&gt;Repository to host tool-specific module files for the Nextflow DSL2 community!&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://opengraph.githubassets.com/fe718901b018c6f1cc260dd04d62dc8c5465bb47bcda016f6fa3bb7c454d1886/nf-core/modules" medium="image" />
+      
+    </item>
+    
+  </channel>
+</rss>

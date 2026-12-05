@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:media="http://search.yahoo.com/mrss/">
+  <channel>
+    <title>GitHub Redscript Monthly Trending</title>
+    <description>Monthly Trending of Redscript in GitHub</description>
+    <pubDate>Sat, 05 Dec 2026 09:03:15 GMT</pubDate>
+    <link>http://mshibanami.github.io/GitHubTrendingRSS</link>
+    
+    <item>
+      <title>CDPR-Modding-Documentation/Cyberpunk-Modding-Docs</title>
+      <link>https://github.com/CDPR-Modding-Documentation/Cyberpunk-Modding-Docs</link>
+      <description>&lt;p&gt;Modding tutorials and documentation for Cyberpunk 2077&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://opengraph.githubassets.com/bf9c42b56c918bd9dc929e0694ec0658387ce96ba4506ae9e22f79b4491cc233/CDPR-Modding-Documentation/Cyberpunk-Modding-Docs" medium="image" />
+      
+    </item>
+    
+  </channel>
+</rss>

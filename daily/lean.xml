@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:media="http://search.yahoo.com/mrss/">
+  <channel>
+    <title>GitHub Lean Daily Trending</title>
+    <description>Daily Trending of Lean in GitHub</description>
+    <pubDate>Sat, 05 Dec 2026 08:43:55 GMT</pubDate>
+    <link>http://mshibanami.github.io/GitHubTrendingRSS</link>
+    
+    <item>
+      <title>anthropics/formal-math</title>
+      <link>https://github.com/anthropics/formal-math</link>
+      <description>&lt;p style=&quot;color:#586069;&quot;&gt;&lt;em&gt;No description/README provided.&lt;/em&gt;&lt;/p&gt;</description>
+      
+      <media:content url="https://opengraph.githubassets.com/24469202f91d23a35a4cd0d3112416383c16ed4e76a85b72a23b98ba0364439c/anthropics/formal-math" medium="image" />
+      
+    </item>
+    
+    <item>
+      <title>facebookresearch/atlas-lean</title>
+      <link>https://github.com/facebookresearch/atlas-lean</link>
+      <description>&lt;p&gt;Large scale formalized mathematics&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://opengraph.githubassets.com/e5e64da01606716b0382250c72f5f89a54d395eb83f7287cd1c2017c721a408a/facebookresearch/atlas-lean" medium="image" />
+      
+    </item>
+    
+    <item>
+      <title>the-omega-institute/trureturing</title>
+      <link>https://github.com/the-omega-institute/trureturing</link>
+      <description>&lt;p&gt;A library for discovering truth: questions, computation, reusable proofs, and an open frontier.&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://opengraph.githubassets.com/f0bcb7a7a3ae28cb425c25a125e304c556547fdd76a3d9f366f62c0c8414dee6/the-omega-institute/trureturing" medium="image" />
+      
+    </item>
+    
+  </channel>
+</rss>

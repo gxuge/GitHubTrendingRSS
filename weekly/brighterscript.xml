@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:media="http://search.yahoo.com/mrss/">
+  <channel>
+    <title>GitHub BrighterScript Weekly Trending</title>
+    <description>Weekly Trending of BrighterScript in GitHub</description>
+    <pubDate>Sat, 05 Dec 2026 08:49:01 GMT</pubDate>
+    <link>http://mshibanami.github.io/GitHubTrendingRSS</link>
+    
+    <item>
+      <title>iBicha/playlet</title>
+      <link>https://github.com/iBicha/playlet</link>
+      <description>&lt;p&gt;The unofficial, privacy driven, YouTube client for Roku&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://opengraph.githubassets.com/44247e1377310adda892068ab210db104a8d3828523824735cc59e4dab628a8b/iBicha/playlet" medium="image" />
+      
+    </item>
+    
+  </channel>
+</rss>

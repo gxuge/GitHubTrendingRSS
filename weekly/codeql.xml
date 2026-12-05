@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:media="http://search.yahoo.com/mrss/">
+  <channel>
+    <title>GitHub CodeQL Weekly Trending</title>
+    <description>Weekly Trending of CodeQL in GitHub</description>
+    <pubDate>Sat, 05 Dec 2026 08:49:37 GMT</pubDate>
+    <link>http://mshibanami.github.io/GitHubTrendingRSS</link>
+    
+    <item>
+      <title>github/codeql</title>
+      <link>https://github.com/github/codeql</link>
+      <description>&lt;p&gt;CodeQL: the libraries and queries that power security researchers around the world, as well as code scanning in GitHub Advanced Security&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://opengraph.githubassets.com/8ae0f30b414fa996886276297979eddbebaff643ae4b87e74a775e1f834e9e4d/github/codeql" medium="image" />
+      
+    </item>
+    
+  </channel>
+</rss>

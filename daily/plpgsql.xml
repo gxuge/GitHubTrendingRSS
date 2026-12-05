@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:media="http://search.yahoo.com/mrss/">
+  <channel>
+    <title>GitHub PLpgSQL Daily Trending</title>
+    <description>Daily Trending of PLpgSQL in GitHub</description>
+    <pubDate>Sat, 05 Dec 2026 08:45:19 GMT</pubDate>
+    <link>http://mshibanami.github.io/GitHubTrendingRSS</link>
+    
+    <item>
+      <title>openmaptiles/openmaptiles</title>
+      <link>https://github.com/openmaptiles/openmaptiles</link>
+      <description>&lt;p&gt;OpenMapTiles Vector Tile Schema Implementation&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://opengraph.githubassets.com/b9351edef105b06ddb708476f0d84cd4b33bdfeb1bebe0270efaf32efbc1648a/openmaptiles/openmaptiles" medium="image" />
+      
+    </item>
+    
+    <item>
+      <title>GoogleCloudPlatform/alloydb-plugin</title>
+      <link>https://github.com/GoogleCloudPlatform/alloydb-plugin</link>
+      <description>&lt;p&gt;Skills for AlloyDB&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://opengraph.githubassets.com/5c946db41e5810c93c6411e9d398d5bcbc3dfb9f22593f28f77bee5bb48bb290/GoogleCloudPlatform/alloydb-plugin" medium="image" />
+      
+    </item>
+    
+  </channel>
+</rss>

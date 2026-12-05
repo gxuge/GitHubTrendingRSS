@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:media="http://search.yahoo.com/mrss/">
+  <channel>
+    <title>GitHub D Daily Trending</title>
+    <description>Daily Trending of D in GitHub</description>
+    <pubDate>Sat, 05 Dec 2026 08:41:08 GMT</pubDate>
+    <link>http://mshibanami.github.io/GitHubTrendingRSS</link>
+    
+    <item>
+      <title>dlang/dmd</title>
+      <link>https://github.com/dlang/dmd</link>
+      <description>&lt;p&gt;dmd D Programming Language compiler&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://opengraph.githubassets.com/2855da538c8be54f912a9d3ad5164c49c1b8ade3aaa7e9b53428dea66cd34ada/dlang/dmd" medium="image" />
+      
+    </item>
+    
+    <item>
+      <title>abraunegg/onedrive</title>
+      <link>https://github.com/abraunegg/onedrive</link>
+      <description>&lt;p&gt;OneDrive Client for Linux&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://opengraph.githubassets.com/998ec5ad7da2e43eb1f36833e2469b0b3e571f134ad7ce3aab5c74969371883f/abraunegg/onedrive" medium="image" />
+      
+    </item>
+    
+  </channel>
+</rss>

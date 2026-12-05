@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:media="http://search.yahoo.com/mrss/">
+  <channel>
+    <title>GitHub Luau Daily Trending</title>
+    <description>Daily Trending of Luau in GitHub</description>
+    <pubDate>Sat, 05 Dec 2026 08:44:12 GMT</pubDate>
+    <link>http://mshibanami.github.io/GitHubTrendingRSS</link>
+    
+    <item>
+      <title>noctalia-dev/community-plugins</title>
+      <link>https://github.com/noctalia-dev/community-plugins</link>
+      <description>&lt;p&gt;Community plugins for Noctalia.&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://opengraph.githubassets.com/3e262a17092c45994fc9048733f0e62d99d5bf6a7de6718c576b2c1dcf2211b5/noctalia-dev/community-plugins" medium="image" />
+      
+    </item>
+    
+    <item>
+      <title>MadStudioRoblox/ProfileStore</title>
+      <link>https://github.com/MadStudioRoblox/ProfileStore</link>
+      <description>&lt;p&gt;Periodic DataStore saving solution with session locking&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://opengraph.githubassets.com/81bee053a92ad9b1827bd8a14a8fba4ed4fca83eab50f486b6d351a9a7c93bd0/MadStudioRoblox/ProfileStore" medium="image" />
+      
+    </item>
+    
+  </channel>
+</rss>

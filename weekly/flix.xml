@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:media="http://search.yahoo.com/mrss/">
+  <channel>
+    <title>GitHub Flix Weekly Trending</title>
+    <description>Weekly Trending of Flix in GitHub</description>
+    <pubDate>Sat, 05 Dec 2026 08:50:36 GMT</pubDate>
+    <link>http://mshibanami.github.io/GitHubTrendingRSS</link>
+    
+    <item>
+      <title>flix/flix</title>
+      <link>https://github.com/flix/flix</link>
+      <description>&lt;p&gt;The Flix Programming Language&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://opengraph.githubassets.com/e88f5fea7d03dd57388c177de9e8177ff0b9ad06ffbf357cb66e92dec4128b56/flix/flix" medium="image" />
+      
+    </item>
+    
+  </channel>
+</rss>

@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:media="http://search.yahoo.com/mrss/">
+  <channel>
+    <title>GitHub Stylus Daily Trending</title>
+    <description>Daily Trending of Stylus in GitHub</description>
+    <pubDate>Sat, 05 Dec 2026 08:47:08 GMT</pubDate>
+    <link>http://mshibanami.github.io/GitHubTrendingRSS</link>
+    
+    <item>
+      <title>hexojs/site</title>
+      <link>https://github.com/hexojs/site</link>
+      <description>&lt;p&gt;The website for Hexo. https://hexo.io/&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://opengraph.githubassets.com/840911a33cf5476bce2780bd1ce915ce978c8b257d3a1a543314f2162d9e5e51/hexojs/site" medium="image" />
+      
+    </item>
+    
+  </channel>
+</rss>

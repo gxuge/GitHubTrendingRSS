@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:media="http://search.yahoo.com/mrss/">
+  <channel>
+    <title>GitHub Open Policy Agent Daily Trending</title>
+    <description>Daily Trending of Open Policy Agent in GitHub</description>
+    <pubDate>Sat, 05 Dec 2026 08:44:54 GMT</pubDate>
+    <link>http://mshibanami.github.io/GitHubTrendingRSS</link>
+    
+    <item>
+      <title>Azure/azure-policy</title>
+      <link>https://github.com/Azure/azure-policy</link>
+      <description>&lt;p&gt;Repository for Azure Resource Policy built-in definitions and samples&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://opengraph.githubassets.com/3c4fa12322d5fed13e0d9cebaef12dcb470cd8cad31bd410efdc375f4d671407/Azure/azure-policy" medium="image" />
+      
+    </item>
+    
+    <item>
+      <title>Checkmarx/kics</title>
+      <link>https://github.com/Checkmarx/kics</link>
+      <description>&lt;p&gt;Find security vulnerabilities, compliance issues, and infrastructure misconfigurations early in the development cycle of your infrastructure-as-code with KICS by Checkmarx.&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://opengraph.githubassets.com/cc065ce99d107e239c11f845e89d23d9388e0550f28a29b4f736b7cbcc6f596f/Checkmarx/kics" medium="image" />
+      
+    </item>
+    
+  </channel>
+</rss>

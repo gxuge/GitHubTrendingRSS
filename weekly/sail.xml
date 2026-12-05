@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:media="http://search.yahoo.com/mrss/">
+  <channel>
+    <title>GitHub Sail Weekly Trending</title>
+    <description>Weekly Trending of Sail in GitHub</description>
+    <pubDate>Sat, 05 Dec 2026 08:54:58 GMT</pubDate>
+    <link>http://mshibanami.github.io/GitHubTrendingRSS</link>
+    
+    <item>
+      <title>riscv/sail-riscv</title>
+      <link>https://github.com/riscv/sail-riscv</link>
+      <description>&lt;p&gt;Sail RISC-V model&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://opengraph.githubassets.com/e5a2033a4d8432572343fb222ed41ccc5389c6964e6870fa97e47e74199b4089/riscv/sail-riscv" medium="image" />
+      
+    </item>
+    
+  </channel>
+</rss>

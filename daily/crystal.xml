@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:media="http://search.yahoo.com/mrss/">
+  <channel>
+    <title>GitHub Crystal Daily Trending</title>
+    <description>Daily Trending of Crystal in GitHub</description>
+    <pubDate>Sat, 05 Dec 2026 08:40:59 GMT</pubDate>
+    <link>http://mshibanami.github.io/GitHubTrendingRSS</link>
+    
+    <item>
+      <title>iv-org/invidious</title>
+      <link>https://github.com/iv-org/invidious</link>
+      <description>&lt;p&gt;Invidious is an alternative front-end to YouTube&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://opengraph.githubassets.com/8374af8c8a7f1ff4d0ac82a571f07434a695052f62a0e333b1208904d4e6c76f/iv-org/invidious" medium="image" />
+      
+    </item>
+    
+  </channel>
+</rss>

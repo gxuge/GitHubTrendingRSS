@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:media="http://search.yahoo.com/mrss/">
+  <channel>
+    <title>GitHub Typst Monthly Trending</title>
+    <description>Monthly Trending of Typst in GitHub</description>
+    <pubDate>Sat, 05 Dec 2026 09:05:01 GMT</pubDate>
+    <link>http://mshibanami.github.io/GitHubTrendingRSS</link>
+    
+    <item>
+      <title>touying-typ/touying</title>
+      <link>https://github.com/touying-typ/touying</link>
+      <description>&lt;p&gt;Touying is a powerful package for creating presentation slides in Typst.&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://opengraph.githubassets.com/14e4d9098547230822602b3771eba3485c1643375ee08d0544ead7a1d2625e98/touying-typ/touying" medium="image" />
+      
+    </item>
+    
+  </channel>
+</rss>

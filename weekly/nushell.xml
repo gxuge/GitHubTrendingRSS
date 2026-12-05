@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:media="http://search.yahoo.com/mrss/">
+  <channel>
+    <title>GitHub Nushell Weekly Trending</title>
+    <description>Weekly Trending of Nushell in GitHub</description>
+    <pubDate>Sat, 05 Dec 2026 08:53:32 GMT</pubDate>
+    <link>http://mshibanami.github.io/GitHubTrendingRSS</link>
+    
+    <item>
+      <title>mitchellh/vouch</title>
+      <link>https://github.com/mitchellh/vouch</link>
+      <description>&lt;p&gt;A community trust management system based on explicit vouches to participate.&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://opengraph.githubassets.com/d0777768a632d8330471705f2a5af981bf33fcc3f41ad6cf8ed66bcf1fa2a5d7/mitchellh/vouch" medium="image" />
+      
+    </item>
+    
+  </channel>
+</rss>

@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:media="http://search.yahoo.com/mrss/">
+  <channel>
+    <title>GitHub MoonBit Weekly Trending</title>
+    <description>Weekly Trending of MoonBit in GitHub</description>
+    <pubDate>Sat, 05 Dec 2026 08:53:19 GMT</pubDate>
+    <link>http://mshibanami.github.io/GitHubTrendingRSS</link>
+    
+    <item>
+      <title>moonbitlang/moonbit-docs</title>
+      <link>https://github.com/moonbitlang/moonbit-docs</link>
+      <description>&lt;p&gt;The docs of MoonBit programming language&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://opengraph.githubassets.com/1cb7e845b4492ba13a2539c155d6c0ba86b7ab0cd4175c21e69cd6b7fc363c47/moonbitlang/moonbit-docs" medium="image" />
+      
+    </item>
+    
+    <item>
+      <title>moonbitlang/core</title>
+      <link>https://github.com/moonbitlang/core</link>
+      <description>&lt;p&gt;MoonBit&#39;s Core library&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://opengraph.githubassets.com/22bfd065338b32074be524045b8f1a7669e97ca8470eb1ec8357aff9b041a5a0/moonbitlang/core" medium="image" />
+      
+    </item>
+    
+    <item>
+      <title>AFK-surf/monoid</title>
+      <link>https://github.com/AFK-surf/monoid</link>
+      <description>&lt;p&gt;Coding agents for team conversations, running on machines you control&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://opengraph.githubassets.com/348c4df3977b385120abd41ca6103509abccd46e23d4081ca13662f6f69cc529/AFK-surf/monoid" medium="image" />
+      
+    </item>
+    
+  </channel>
+</rss>

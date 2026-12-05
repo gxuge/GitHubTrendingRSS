@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:media="http://search.yahoo.com/mrss/">
+  <channel>
+    <title>GitHub D Weekly Trending</title>
+    <description>Weekly Trending of D in GitHub</description>
+    <pubDate>Sat, 05 Dec 2026 08:49:59 GMT</pubDate>
+    <link>http://mshibanami.github.io/GitHubTrendingRSS</link>
+    
+    <item>
+      <title>Dadoum/anisette-v3-server</title>
+      <link>https://github.com/Dadoum/anisette-v3-server</link>
+      <description>&lt;p&gt;sidestore&#39;s anisette-v3 compatible server&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://opengraph.githubassets.com/5ec5fa071777d60355b563395e6d4ed6db9ca793ab25fd24f10c1eb5e54251f2/Dadoum/anisette-v3-server" medium="image" />
+      
+    </item>
+    
+    <item>
+      <title>abraunegg/onedrive</title>
+      <link>https://github.com/abraunegg/onedrive</link>
+      <description>&lt;p&gt;OneDrive Client for Linux&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://opengraph.githubassets.com/998ec5ad7da2e43eb1f36833e2469b0b3e571f134ad7ce3aab5c74969371883f/abraunegg/onedrive" medium="image" />
+      
+    </item>
+    
+  </channel>
+</rss>

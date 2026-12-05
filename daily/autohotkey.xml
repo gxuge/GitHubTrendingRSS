@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:media="http://search.yahoo.com/mrss/">
+  <channel>
+    <title>GitHub AutoHotkey Daily Trending</title>
+    <description>Daily Trending of AutoHotkey in GitHub</description>
+    <pubDate>Sat, 05 Dec 2026 08:40:11 GMT</pubDate>
+    <link>http://mshibanami.github.io/GitHubTrendingRSS</link>
+    
+    <item>
+      <title>NatroTeam/NatroMacro</title>
+      <link>https://github.com/NatroTeam/NatroMacro</link>
+      <description>&lt;p&gt;A Bee Swarm Simulator macro for Windows&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://opengraph.githubassets.com/a1d896b9a0ba9c06b6329a990d78735eecca6c7e35358425c7db54588c9ed69b/NatroTeam/NatroMacro" medium="image" />
+      
+    </item>
+    
+  </channel>
+</rss>

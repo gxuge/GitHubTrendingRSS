@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:media="http://search.yahoo.com/mrss/">
+  <channel>
+    <title>GitHub HLSL Daily Trending</title>
+    <description>Daily Trending of HLSL in GitHub</description>
+    <pubDate>Sat, 05 Dec 2026 08:42:46 GMT</pubDate>
+    <link>http://mshibanami.github.io/GitHubTrendingRSS</link>
+    
+    <item>
+      <title>clshortfuse/renodx</title>
+      <link>https://github.com/clshortfuse/renodx</link>
+      <description>&lt;p&gt;Renovation Engine for DirectX Games&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://opengraph.githubassets.com/7460e27864586de661ba5221d6276509fd1e39797b2521dfd547e08c435a611a/clshortfuse/renodx" medium="image" />
+      
+    </item>
+    
+  </channel>
+</rss>

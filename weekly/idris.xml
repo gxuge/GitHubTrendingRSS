@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:media="http://search.yahoo.com/mrss/">
+  <channel>
+    <title>GitHub Idris Weekly Trending</title>
+    <description>Weekly Trending of Idris in GitHub</description>
+    <pubDate>Sat, 05 Dec 2026 08:51:49 GMT</pubDate>
+    <link>http://mshibanami.github.io/GitHubTrendingRSS</link>
+    
+    <item>
+      <title>idris-lang/Idris2</title>
+      <link>https://github.com/idris-lang/Idris2</link>
+      <description>&lt;p&gt;A purely functional programming language with first class types&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://opengraph.githubassets.com/c289a471b233533fe1b18c97605712cc83d0fbd47e9548c071e99ca57ab935cc/idris-lang/Idris2" medium="image" />
+      
+    </item>
+    
+  </channel>
+</rss>

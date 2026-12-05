@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:media="http://search.yahoo.com/mrss/">
+  <channel>
+    <title>GitHub Odin Weekly Trending</title>
+    <description>Weekly Trending of Odin in GitHub</description>
+    <pubDate>Sat, 05 Dec 2026 08:53:38 GMT</pubDate>
+    <link>http://mshibanami.github.io/GitHubTrendingRSS</link>
+    
+    <item>
+      <title>pluk-inc/markdown-preview</title>
+      <link>https://github.com/pluk-inc/markdown-preview</link>
+      <description>&lt;p&gt;A simple Markdown viewer for reading .md files&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://opengraph.githubassets.com/8e28a0871792d07463300ecae0349d520afbd1aa32410e0f26c8b15307d7070a/pluk-inc/markdown-preview" medium="image" />
+      
+    </item>
+    
+    <item>
+      <title>odin-lang/Odin</title>
+      <link>https://github.com/odin-lang/Odin</link>
+      <description>&lt;p&gt;Odin Programming Language&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://repository-images.githubusercontent.com/74583692/df15d880-f42c-11e9-9302-0a55a37817b1" medium="image" />
+      
+    </item>
+    
+  </channel>
+</rss>

@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:media="http://search.yahoo.com/mrss/">
+  <channel>
+    <title>GitHub Vala Weekly Trending</title>
+    <description>Weekly Trending of Vala in GitHub</description>
+    <pubDate>Sat, 05 Dec 2026 08:56:26 GMT</pubDate>
+    <link>http://mshibanami.github.io/GitHubTrendingRSS</link>
+    
+    <item>
+      <title>tkashkin/GameHub</title>
+      <link>https://github.com/tkashkin/GameHub</link>
+      <description>&lt;p&gt;All your games in one place&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://repository-images.githubusercontent.com/135071605/bdd10b00-6d6c-11e9-97f1-d7bf54be19ce" medium="image" />
+      
+    </item>
+    
+    <item>
+      <title>kem-a/AppManager</title>
+      <link>https://github.com/kem-a/AppManager</link>
+      <description>&lt;p&gt;MacOS style AppImage installer and management application for Linux&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://opengraph.githubassets.com/a3c0b073b91816fdfa36ae66c8815e7378fda5c209090a7cbaf02d9c722b7d55/kem-a/AppManager" medium="image" />
+      
+    </item>
+    
+    <item>
+      <title>alainm23/planify</title>
+      <link>https://github.com/alainm23/planify</link>
+      <description>&lt;p&gt;Task manager with Todoist, Nextcloud &amp; CalDAV support designed for GNOME&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://repository-images.githubusercontent.com/154173536/28a8522e-d0b4-4b03-9115-c2b41713e49d" medium="image" />
+      
+    </item>
+    
+  </channel>
+</rss>

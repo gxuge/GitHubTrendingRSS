@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:media="http://search.yahoo.com/mrss/">
+  <channel>
+    <title>GitHub Scheme Weekly Trending</title>
+    <description>Weekly Trending of Scheme in GitHub</description>
+    <pubDate>Sat, 05 Dec 2026 08:55:00 GMT</pubDate>
+    <link>http://mshibanami.github.io/GitHubTrendingRSS</link>
+    
+    <item>
+      <title>cisco/ChezScheme</title>
+      <link>https://github.com/cisco/ChezScheme</link>
+      <description>&lt;p&gt;Chez Scheme&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://opengraph.githubassets.com/812e9e9f39f87b11e4815a2ea481a998bb6f35830eee61c6f9b97ed84876f9ac/cisco/ChezScheme" medium="image" />
+      
+    </item>
+    
+  </channel>
+</rss>

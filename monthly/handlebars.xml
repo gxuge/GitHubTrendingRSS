@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:media="http://search.yahoo.com/mrss/">
+  <channel>
+    <title>GitHub Handlebars Monthly Trending</title>
+    <description>Monthly Trending of Handlebars in GitHub</description>
+    <pubDate>Sat, 05 Dec 2026 08:59:47 GMT</pubDate>
+    <link>http://mshibanami.github.io/GitHubTrendingRSS</link>
+    
+    <item>
+      <title>huggingface/hub-docs</title>
+      <link>https://github.com/huggingface/hub-docs</link>
+      <description>&lt;p&gt;Docs of the Hugging Face Hub&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://opengraph.githubassets.com/6b1e2fd3aff82a9f0f54d07802cc8568047e3635dd178771af17aca2706a1cc2/huggingface/hub-docs" medium="image" />
+      
+    </item>
+    
+    <item>
+      <title>elastic/integrations</title>
+      <link>https://github.com/elastic/integrations</link>
+      <description>&lt;p style=&quot;color:#586069;&quot;&gt;&lt;em&gt;No description/README provided.&lt;/em&gt;&lt;/p&gt;</description>
+      
+      <media:content url="https://opengraph.githubassets.com/83fa9bccf2089b016a7468f232d411b53fcd2397ec66fbeebc2cc306491ec36e/elastic/integrations" medium="image" />
+      
+    </item>
+    
+  </channel>
+</rss>
