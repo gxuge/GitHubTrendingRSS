@@ -1,0 +1,145 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:media="http://search.yahoo.com/mrss/">
+  <channel>
+    <title>GitHub Vue Monthly Trending</title>
+    <description>Monthly Trending of Vue in GitHub</description>
+    <pubDate>Sat, 12 Dec 2026 15:47:04 GMT</pubDate>
+    <link>http://mshibanami.github.io/GitHubTrendingRSS</link>
+    
+    <item>
+      <title>FreeTubeApp/FreeTube</title>
+      <link>https://github.com/FreeTubeApp/FreeTube</link>
+      <description>&lt;p&gt;An Open Source YouTube app for privacy&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://opengraph.githubassets.com/3954db409f057af61e3dfdf710186f4a2f6705a09201a020466bce2e00714469/FreeTubeApp/FreeTube" medium="image" />
+      
+    </item>
+    
+    <item>
+      <title>RikkaApps/websites</title>
+      <link>https://github.com/RikkaApps/websites</link>
+      <description>&lt;p&gt;Websites for Rikka apps.&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://opengraph.githubassets.com/1f5062b77e175484750b7eb7b4139647683ca69beb67e7d0e9721ecb6f46f9db/RikkaApps/websites" medium="image" />
+      
+    </item>
+    
+    <item>
+      <title>hefengxian/my-ielts</title>
+      <link>https://github.com/hefengxian/my-ielts</link>
+      <description>&lt;p&gt;雅思词汇真经、雅思语法、听力 179、阅读 538 同义替换等。Everything during preparing for my IELTS exam.&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://opengraph.githubassets.com/7d70f6bb2815073d967b64e1e004e155b21a32d95dc4ba2ae21714aebf1a880f/hefengxian/my-ielts" medium="image" />
+      
+    </item>
+    
+    <item>
+      <title>HuLaSpark/HuLa</title>
+      <link>https://github.com/HuLaSpark/HuLa</link>
+      <description>&lt;p&gt;🍀 A cross-platform instant messaging desktop application with exceptional performance built on Rust + Vue3, compatible with Windows, macOS, Linux, Android, and iOS（一款基于Rust+Vue3极致性能的跨平台即时通讯桌面应用，兼容Windows、MacOS、Linux、Android、IOS）&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://repository-images.githubusercontent.com/743770309/f9a947fc-ef2c-4a91-acef-36315a589364" medium="image" />
+      
+    </item>
+    
+    <item>
+      <title>docmirror/dev-sidecar</title>
+      <link>https://github.com/docmirror/dev-sidecar</link>
+      <description>&lt;p&gt;开发者边车，github打不开，github加速，git clone加速，git release下载加速，stackoverflow加速&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://opengraph.githubassets.com/2c0de6adc6ba09c699cd706ee655aa001e50df546539bd7684108804522c7041/docmirror/dev-sidecar" medium="image" />
+      
+    </item>
+    
+    <item>
+      <title>lissy93/dashy</title>
+      <link>https://github.com/lissy93/dashy</link>
+      <description>&lt;p&gt;🚀 A self-hostable personal dashboard built for you. Includes status-checking, widgets, themes, icon packs, a UI editor and tons more!&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://repository-images.githubusercontent.com/343078060/82f850a2-b1af-4e9f-9245-c92700d74856" medium="image" />
+      
+    </item>
+    
+    <item>
+      <title>yuhonas/free-exercise-db</title>
+      <link>https://github.com/yuhonas/free-exercise-db</link>
+      <description>&lt;p&gt;Open Public Domain Exercise Dataset in JSON format, over 800 exercises with a browsable public searchable frontend&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://repository-images.githubusercontent.com/621570166/67f5dc5c-cf5c-4059-8215-b86d4eb70474" medium="image" />
+      
+    </item>
+    
+    <item>
+      <title>tranxuanthang/lrcget</title>
+      <link>https://github.com/tranxuanthang/lrcget</link>
+      <description>&lt;p&gt;Utility for mass-downloading LRC synced lyrics for your offline music library.&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://opengraph.githubassets.com/c840a57b2c21a082d0cf5d48e20960b3ea17d9058894617c363ef679f0b81ca8/tranxuanthang/lrcget" medium="image" />
+      
+    </item>
+    
+    <item>
+      <title>Hunlongyu/ZY-Player</title>
+      <link>https://github.com/Hunlongyu/ZY-Player</link>
+      <description>&lt;p&gt;▶️ 跨平台桌面端视频资源播放器.简洁无广告.免费高颜值. 🎞&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://repository-images.githubusercontent.com/224362151/e993c980-125c-11eb-9ac1-0e2e8773407d" medium="image" />
+      
+    </item>
+    
+    <item>
+      <title>wu529778790/panhub.shenzjd.com</title>
+      <link>https://github.com/wu529778790/panhub.shenzjd.com</link>
+      <description>&lt;p&gt;PanHub 网盘聚合搜索 · Netdisk Search Aggregator。一个搜索框聚合夸克/阿里云盘/百度/115/迅雷等网盘资源，多源聚合去重、智能排序、插件熔断隔离。零数据库轻量部署，支持 Docker / Vercel / Cloudflare。Aggregate netdisk links into one search.&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://opengraph.githubassets.com/665e379b0ceba7e893ca7a65c9670fd889555bc0f810e05f59f360b62509ed6e/wu529778790/panhub.shenzjd.com" medium="image" />
+      
+    </item>
+    
+    <item>
+      <title>advplyr/audiobookshelf-app</title>
+      <link>https://github.com/advplyr/audiobookshelf-app</link>
+      <description>&lt;p&gt;Mobile application for Audiobookshelf&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://opengraph.githubassets.com/fc51db317732e72aa461861dab9598770cc559121bd0d1e1cd8d7afa88d51d9e/advplyr/audiobookshelf-app" medium="image" />
+      
+    </item>
+    
+    <item>
+      <title>inovector/mixpost</title>
+      <link>https://github.com/inovector/mixpost</link>
+      <description>&lt;p&gt;📅 Schedule, 📢 publish, and ⚡ manage your social media content on your server. No subscriptions, no limits. (Buffer alternative)&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://opengraph.githubassets.com/a65487f412884f6bc648dee3c11d690c80c35d46926ec85aeb9110d9a7acd70b/inovector/mixpost" medium="image" />
+      
+    </item>
+    
+    <item>
+      <title>Daymychen/art-design-pro</title>
+      <link>https://github.com/Daymychen/art-design-pro</link>
+      <description>&lt;p&gt;A Vue 3 admin dashboard template using Vite + TypeScript + Element Plus | vue3 admin | vue-admin — focused on user experience and visual design.&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://opengraph.githubassets.com/015df2cc5cad0c62e444c1ff5a6b93e73665342758faf7035b7266dd18786bfe/Daymychen/art-design-pro" medium="image" />
+      
+    </item>
+    
+    <item>
+      <title>wux1an/wxapkg</title>
+      <link>https://github.com/wux1an/wxapkg</link>
+      <description>&lt;p&gt;跨平台微信小程序反编译 GUI 工具，.wxapkg 文件扫描 + 解密 + 解包工具&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://opengraph.githubassets.com/9ba87011e3837d84a252964d7fc0b50da05eca66ae09d3f9d22292827f7cb20d/wux1an/wxapkg" medium="image" />
+      
+    </item>
+    
+    <item>
+      <title>frappe/helpdesk</title>
+      <link>https://github.com/frappe/helpdesk</link>
+      <description>&lt;p&gt;Modern, Streamlined, Free and Open Source Customer Service Software&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://repository-images.githubusercontent.com/419635982/817f2750-a9db-4170-9f1b-eb031573ed62" medium="image" />
+      
+    </item>
+    
+  </channel>
+</rss>

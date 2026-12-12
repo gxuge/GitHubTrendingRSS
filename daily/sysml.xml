@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:media="http://search.yahoo.com/mrss/">
+  <channel>
+    <title>GitHub SysML Daily Trending</title>
+    <description>Daily Trending of SysML in GitHub</description>
+    <pubDate>Sat, 12 Dec 2026 15:24:36 GMT</pubDate>
+    <link>http://mshibanami.github.io/GitHubTrendingRSS</link>
+    
+    <item>
+      <title>Systems-Modeling/SysML-v2-Release</title>
+      <link>https://github.com/Systems-Modeling/SysML-v2-Release</link>
+      <description>&lt;p&gt;The latest incremental release of SysML v2. Start here.&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://opengraph.githubassets.com/8bf3656ee27ee8dc984784591e012986a89800cc29fee839b0d292c3d60691e6/Systems-Modeling/SysML-v2-Release" medium="image" />
+      
+    </item>
+    
+  </channel>
+</rss>

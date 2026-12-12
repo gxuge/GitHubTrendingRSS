@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:media="http://search.yahoo.com/mrss/">
+  <channel>
+    <title>GitHub AutoHotkey Monthly Trending</title>
+    <description>Monthly Trending of AutoHotkey in GitHub</description>
+    <pubDate>Sat, 12 Dec 2026 15:36:57 GMT</pubDate>
+    <link>http://mshibanami.github.io/GitHubTrendingRSS</link>
+    
+    <item>
+      <title>NatroTeam/NatroMacro</title>
+      <link>https://github.com/NatroTeam/NatroMacro</link>
+      <description>&lt;p&gt;A Bee Swarm Simulator macro for Windows&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://opengraph.githubassets.com/7be91749f0d1ac816e38545b824f30987289449a53e35b4554519deed2759579/NatroTeam/NatroMacro" medium="image" />
+      
+    </item>
+    
+    <item>
+      <title>Pulover/PuloversMacroCreator</title>
+      <link>https://github.com/Pulover/PuloversMacroCreator</link>
+      <description>&lt;p&gt;Automation Utility - Recorder &amp; Script Generator&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://opengraph.githubassets.com/0c9f066240c2136f404b50407d1e04b5f3c30b258c51ec369a5ffa549090c16e/Pulover/PuloversMacroCreator" medium="image" />
+      
+    </item>
+    
+    <item>
+      <title>CemuUser8/mouse2joystick_custom_CEMU</title>
+      <link>https://github.com/CemuUser8/mouse2joystick_custom_CEMU</link>
+      <description>&lt;p&gt;An AutoHotkey Script to allow the use of Mouse and Keyboard control in CEMU. This uses vJoy and provides several additional features over regular keyboard control, like: the ability to control the camera with the mouse, toggle walking speed, in BotW use MouseWheel to change weapons, a separate Toggle key for ZL useful for locking onto a target …&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://opengraph.githubassets.com/326c958623c0377ac9b6b0f0526158488a8663c40a151bb2b34beeb2b408d24c/CemuUser8/mouse2joystick_custom_CEMU" medium="image" />
+      
+    </item>
+    
+  </channel>
+</rss>

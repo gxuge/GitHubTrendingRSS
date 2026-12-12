@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:media="http://search.yahoo.com/mrss/">
+  <channel>
+    <title>GitHub Mustache Daily Trending</title>
+    <description>Daily Trending of Mustache in GitHub</description>
+    <pubDate>Sat, 12 Dec 2026 15:21:57 GMT</pubDate>
+    <link>http://mshibanami.github.io/GitHubTrendingRSS</link>
+    
+    <item>
+      <title>prometheus-community/helm-charts</title>
+      <link>https://github.com/prometheus-community/helm-charts</link>
+      <description>&lt;p&gt;Prometheus community Helm charts&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://opengraph.githubassets.com/0854addb2776f8dcd18a691e5d8a02ede12dce4e0e988a230088ec882db10cbf/prometheus-community/helm-charts" medium="image" />
+      
+    </item>
+    
+    <item>
+      <title>argoproj/argo-helm</title>
+      <link>https://github.com/argoproj/argo-helm</link>
+      <description>&lt;p&gt;ArgoProj Helm Charts&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://opengraph.githubassets.com/d369e4fba4dfa76615b6c3d133dd72d581dd64b4dacfd6bcb8afa5cb3182e6ed/argoproj/argo-helm" medium="image" />
+      
+    </item>
+    
+    <item>
+      <title>netbox-community/netbox-chart</title>
+      <link>https://github.com/netbox-community/netbox-chart</link>
+      <description>&lt;p&gt;A Helm chart for NetBox&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://opengraph.githubassets.com/489b9ff8dddd5bc10b711844e358a197c11b4c7e40e604bf92fe3533a95a9e41/netbox-community/netbox-chart" medium="image" />
+      
+    </item>
+    
+    <item>
+      <title>amzn/selling-partner-api-models</title>
+      <link>https://github.com/amzn/selling-partner-api-models</link>
+      <description>&lt;p&gt;This repository contains OpenAPI models for developers to use when developing software to call Selling Partner APIs.&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://opengraph.githubassets.com/0c60ac5748cd549b0a8ff7c8d6031fed8f33fb85e98cd3a1b6a00ac34d06ea55/amzn/selling-partner-api-models" medium="image" />
+      
+    </item>
+    
+  </channel>
+</rss>

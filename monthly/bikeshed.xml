@@ -1,0 +1,100 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:media="http://search.yahoo.com/mrss/">
+  <channel>
+    <title>GitHub Bikeshed Monthly Trending</title>
+    <description>Monthly Trending of Bikeshed in GitHub</description>
+    <pubDate>Sat, 12 Dec 2026 15:37:06 GMT</pubDate>
+    <link>http://mshibanami.github.io/GitHubTrendingRSS</link>
+    
+    <item>
+      <title>w3c/webauthn</title>
+      <link>https://github.com/w3c/webauthn</link>
+      <description>&lt;p&gt;Web Authentication: An API for accessing Public Key Credentials&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://opengraph.githubassets.com/140849a93528e9038ac601e6b943ce26a764a9fa462fc1f1a31c45df68322afd/w3c/webauthn" medium="image" />
+      
+    </item>
+    
+    <item>
+      <title>w3c/connection-allowlists</title>
+      <link>https://github.com/w3c/connection-allowlists</link>
+      <description>&lt;p style=&quot;color:#586069;&quot;&gt;&lt;em&gt;No description/README provided.&lt;/em&gt;&lt;/p&gt;</description>
+      
+      <media:content url="https://opengraph.githubassets.com/5e13eb42d876667d3608a73447f5e4beeb108b3a020334f5f9b60464fd67f694/w3c/connection-allowlists" medium="image" />
+      
+    </item>
+    
+    <item>
+      <title>webmachinelearning/webmcp</title>
+      <link>https://github.com/webmachinelearning/webmcp</link>
+      <description>&lt;p&gt;🤖 WebMCP&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://opengraph.githubassets.com/7b688fffb64e379302c981c9f629c3ffcc871609226c8c34be257de7259c2f0f/webmachinelearning/webmcp" medium="image" />
+      
+    </item>
+    
+    <item>
+      <title>WebAudio/web-audio-api</title>
+      <link>https://github.com/WebAudio/web-audio-api</link>
+      <description>&lt;p&gt;The Web Audio API v1.1, developed by the W3C Audio WG&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://opengraph.githubassets.com/7509e7f16f148d5336c86400a1c3a00d7b52a9d11b78b814b60825632b124d1d/WebAudio/web-audio-api" medium="image" />
+      
+    </item>
+    
+    <item>
+      <title>w3c/webappsec-permissions-policy</title>
+      <link>https://github.com/w3c/webappsec-permissions-policy</link>
+      <description>&lt;p&gt;A mechanism to selectively enable and disable browser features and APIs&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://opengraph.githubassets.com/d08dc909c06aa29cf6665b2cecc54c3bac6ac1d463303d03c9b7a7beb247f34a/w3c/webappsec-permissions-policy" medium="image" />
+      
+    </item>
+    
+    <item>
+      <title>w3c/ServiceWorker</title>
+      <link>https://github.com/w3c/ServiceWorker</link>
+      <description>&lt;p&gt;Service Workers&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://opengraph.githubassets.com/08b780c9598d086a7dac6ce807d395e3c7e3191aa8e53021482c2384560b6ba9/w3c/ServiceWorker" medium="image" />
+      
+    </item>
+    
+    <item>
+      <title>w3c/svgwg</title>
+      <link>https://github.com/w3c/svgwg</link>
+      <description>&lt;p&gt;SVG Working Group specifications&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://opengraph.githubassets.com/3eae7569439218eb89921f944738c68b25d8a5bf2ebd04e53825169562e3aec8/w3c/svgwg" medium="image" />
+      
+    </item>
+    
+    <item>
+      <title>w3c/attribution</title>
+      <link>https://github.com/w3c/attribution</link>
+      <description>&lt;p&gt;Attribution API&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://opengraph.githubassets.com/82f2b9e179f605459ea15e00d35daea26d0fac98701bd3efd54b2ae84b893043/w3c/attribution" medium="image" />
+      
+    </item>
+    
+    <item>
+      <title>privacycg/nav-tracking-mitigations</title>
+      <link>https://github.com/privacycg/nav-tracking-mitigations</link>
+      <description>&lt;p&gt;Navigation-based Tracking Mitigations&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://opengraph.githubassets.com/7f3f2ec1d77741c6f3044b55a4170033dd05c3e9e6070f3aa4cfefc015a8ceef/privacycg/nav-tracking-mitigations" medium="image" />
+      
+    </item>
+    
+    <item>
+      <title>immersive-web/webxr</title>
+      <link>https://github.com/immersive-web/webxr</link>
+      <description>&lt;p&gt;Repository for the WebXR Device API Specification.&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://opengraph.githubassets.com/f0552f2d94fcc06d3daa60ac68eb313eae6a9e426dca37046d10b1d4f48e53e6/immersive-web/webxr" medium="image" />
+      
+    </item>
+    
+  </channel>
+</rss>

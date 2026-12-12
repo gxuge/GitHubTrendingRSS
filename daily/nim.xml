@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:media="http://search.yahoo.com/mrss/">
+  <channel>
+    <title>GitHub Nim Daily Trending</title>
+    <description>Daily Trending of Nim in GitHub</description>
+    <pubDate>Sat, 12 Dec 2026 15:22:03 GMT</pubDate>
+    <link>http://mshibanami.github.io/GitHubTrendingRSS</link>
+    
+    <item>
+      <title>zedeus/nitter</title>
+      <link>https://github.com/zedeus/nitter</link>
+      <description>&lt;p&gt;Alternative Twitter front-end&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://opengraph.githubassets.com/27b4f25089aa742cc2e8a1e0aa089fa97903b78296481bc4e623a111a6639a42/zedeus/nitter" medium="image" />
+      
+    </item>
+    
+    <item>
+      <title>status-im/nimbus-eth2</title>
+      <link>https://github.com/status-im/nimbus-eth2</link>
+      <description>&lt;p&gt;Nim implementation of the Ethereum Beacon Chain&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://opengraph.githubassets.com/18623645db52da74cdc1b622651ce74ac56e864f9ca2d3bf076d5be7648be50b/status-im/nimbus-eth2" medium="image" />
+      
+    </item>
+    
+    <item>
+      <title>nim-lang/Nim</title>
+      <link>https://github.com/nim-lang/Nim</link>
+      <description>&lt;p&gt;Nim is a statically typed compiled systems programming language. It combines successful concepts from mature languages like Python, Ada and Modula. Its design focuses on efficiency, expressiveness, and elegance (in that order of priority).&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://repository-images.githubusercontent.com/842037/cf468f00-88a5-11e9-8d1a-d5fba75d3eb5" medium="image" />
+      
+    </item>
+    
+  </channel>
+</rss>

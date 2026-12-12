@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:media="http://search.yahoo.com/mrss/">
+  <channel>
+    <title>GitHub Svelte Weekly Trending</title>
+    <description>Weekly Trending of Svelte in GitHub</description>
+    <pubDate>Sat, 12 Dec 2026 15:34:55 GMT</pubDate>
+    <link>http://mshibanami.github.io/GitHubTrendingRSS</link>
+    
+    <item>
+      <title>open-webui/open-webui</title>
+      <link>https://github.com/open-webui/open-webui</link>
+      <description>&lt;p&gt;User-friendly AI Interface (Supports Ollama, OpenAI API, ...)&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://repository-images.githubusercontent.com/701547123/275da62f-2139-4d2b-bcac-57c82872dd30" medium="image" />
+      
+    </item>
+    
+    <item>
+      <title>openfoodfacts/openfoodfacts-explorer</title>
+      <link>https://github.com/openfoodfacts/openfoodfacts-explorer</link>
+      <description>&lt;p&gt;The next-generation frontend for OpenFoodFacts, made with SvelteKit&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://repository-images.githubusercontent.com/645914853/a4b1f877-7564-4768-967e-9f516822c6c0" medium="image" />
+      
+    </item>
+    
+    <item>
+      <title>Bittu5134/LOTM-Reader</title>
+      <link>https://github.com/Bittu5134/LOTM-Reader</link>
+      <description>&lt;p&gt;A community driven webnovel reader built with Svelte, with offline caching and a tons of optimizations. Built to be faster and cleaner than what was out there.&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://opengraph.githubassets.com/6c8552a0d1f15d64bc1a04306d67cceb0224cf1640a9ab7560f9430a54538817/Bittu5134/LOTM-Reader" medium="image" />
+      
+    </item>
+    
+    <item>
+      <title>open-webui/desktop</title>
+      <link>https://github.com/open-webui/desktop</link>
+      <description>&lt;p&gt;Open WebUI Desktop 🌐&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://opengraph.githubassets.com/af57914a85b43bd4ce6fa59cb732e0d3e30905fc01ee463b1031237bf5424875/open-webui/desktop" medium="image" />
+      
+    </item>
+    
+    <item>
+      <title>sveltejs/svelte.dev</title>
+      <link>https://github.com/sveltejs/svelte.dev</link>
+      <description>&lt;p&gt;The Svelte omnisite&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://opengraph.githubassets.com/7510c19c11391a7d6661da17b7b1b49a59e5a6fc00858e5233a1a54c56f4a5d0/sveltejs/svelte.dev" medium="image" />
+      
+    </item>
+    
+    <item>
+      <title>mylofi/lofi.so</title>
+      <link>https://github.com/mylofi/lofi.so</link>
+      <description>&lt;p&gt;Home for Sync and Local-first&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://opengraph.githubassets.com/092360650aaa582486645f55009df8d300325565ef2fdd07241d91508eb52c5d/mylofi/lofi.so" medium="image" />
+      
+    </item>
+    
+    <item>
+      <title>kagisearch/kite-public</title>
+      <link>https://github.com/kagisearch/kite-public</link>
+      <description>&lt;p&gt;Open source repository for Kite, news app by Kagi.&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://opengraph.githubassets.com/d9acf718723091097c2c355c3abe53cc5034d33b9e81893bdd4ab4b1f9b7defd/kagisearch/kite-public" medium="image" />
+      
+    </item>
+    
+  </channel>
+</rss>

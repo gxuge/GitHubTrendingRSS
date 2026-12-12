@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:media="http://search.yahoo.com/mrss/">
+  <channel>
+    <title>GitHub Visual Basic .NET Daily Trending</title>
+    <description>Daily Trending of Visual Basic .NET in GitHub</description>
+    <pubDate>Sat, 12 Dec 2026 15:25:22 GMT</pubDate>
+    <link>http://mshibanami.github.io/GitHubTrendingRSS</link>
+    
+    <item>
+      <title>VBA-tools/VBA-JSON</title>
+      <link>https://github.com/VBA-tools/VBA-JSON</link>
+      <description>&lt;p&gt;JSON conversion and parsing for VBA&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://opengraph.githubassets.com/bf0ca3dba40d1817177cb26986cb8323196f8cb028884bc6184e49328345cc86/VBA-tools/VBA-JSON" medium="image" />
+      
+    </item>
+    
+  </channel>
+</rss>

@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:media="http://search.yahoo.com/mrss/">
+  <channel>
+    <title>GitHub Squirrel Daily Trending</title>
+    <description>Daily Trending of Squirrel in GitHub</description>
+    <pubDate>Sat, 12 Dec 2026 15:24:26 GMT</pubDate>
+    <link>http://mshibanami.github.io/GitHubTrendingRSS</link>
+    
+    <item>
+      <title>Battle-Brothers-Legends/Legends-public</title>
+      <link>https://github.com/Battle-Brothers-Legends/Legends-public</link>
+      <description>&lt;p style=&quot;color:#586069;&quot;&gt;&lt;em&gt;No description/README provided.&lt;/em&gt;&lt;/p&gt;</description>
+      
+      <media:content url="https://opengraph.githubassets.com/d80bb58e6cab99ab7b9e852c5927c31e522abfbba63ed3cd13153089c1340676/Battle-Brothers-Legends/Legends-public" medium="image" />
+      
+    </item>
+    
+  </channel>
+</rss>

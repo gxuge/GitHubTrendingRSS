@@ -1,0 +1,1589 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:media="http://search.yahoo.com/mrss/">
+  <channel>
+    <title>GitHub TeX Daily Trending</title>
+    <description>Daily Trending of TeX in GitHub</description>
+    <pubDate>Sat, 12 Dec 2026 15:24:46 GMT</pubDate>
+    <link>http://mshibanami.github.io/GitHubTrendingRSS</link>
+    
+    <item>
+      <title>posquit0/Awesome-CV</title>
+      <link>https://github.com/posquit0/Awesome-CV</link>
+      <description>&lt;p&gt;📄 Awesome CV is LaTeX template for your outstanding job application&lt;/p&gt;&lt;hr&gt;&lt;h1 align=&quot;center&quot;&gt; &lt;a href=&quot;https://github.com/posquit0/Awesome-CV&quot; title=&quot;AwesomeCV Documentation&quot;&gt; &lt;img alt=&quot;AwesomeCV&quot; src=&quot;https://github.com/posquit0/Awesome-CV/raw/master/icon.png&quot; width=&quot;200px&quot; height=&quot;200px&quot; /&gt; &lt;/a&gt; &lt;br /&gt; Awesome CV &lt;/h1&gt; 
+&lt;p align=&quot;center&quot;&gt; LaTeX template for your outstanding job application &lt;/p&gt; 
+&lt;div align=&quot;center&quot;&gt; 
+ &lt;a href=&quot;https://www.paypal.me/posquit0&quot;&gt; &lt;img alt=&quot;Donate&quot; src=&quot;https://img.shields.io/badge/Donate-PayPal-blue.svg?sanitize=true&quot; /&gt; &lt;/a&gt; 
+ &lt;a href=&quot;https://github.com/posquit0/Awesome-CV/actions/workflows/main.yml&quot;&gt; &lt;img alt=&quot;GitHub Actions&quot; src=&quot;https://github.com/posquit0/Awesome-CV/actions/workflows/main.yml/badge.svg?sanitize=true&quot; /&gt; &lt;/a&gt; 
+ &lt;a href=&quot;https://raw.githubusercontent.com/posquit0/Awesome-CV/master/examples/resume.pdf&quot;&gt; &lt;img alt=&quot;Example Resume&quot; src=&quot;https://img.shields.io/badge/resume-pdf-green.svg?sanitize=true&quot; /&gt; &lt;/a&gt; 
+ &lt;a href=&quot;https://raw.githubusercontent.com/posquit0/Awesome-CV/master/examples/cv.pdf&quot;&gt; &lt;img alt=&quot;Example CV&quot; src=&quot;https://img.shields.io/badge/cv-pdf-green.svg?sanitize=true&quot; /&gt; &lt;/a&gt; 
+ &lt;a href=&quot;https://raw.githubusercontent.com/posquit0/Awesome-CV/master/examples/coverletter.pdf&quot;&gt; &lt;img alt=&quot;Example Coverletter&quot; src=&quot;https://img.shields.io/badge/coverletter-pdf-green.svg?sanitize=true&quot; /&gt; &lt;/a&gt; 
+&lt;/div&gt; 
+&lt;br /&gt; 
+&lt;h2&gt;What is Awesome CV?&lt;/h2&gt; 
+&lt;p&gt;&lt;strong&gt;Awesome CV&lt;/strong&gt; is LaTeX template for a &lt;strong&gt;CV(Curriculum Vitae)&lt;/strong&gt;, &lt;strong&gt;Résumé&lt;/strong&gt; or &lt;strong&gt;Cover Letter&lt;/strong&gt; inspired by &lt;a href=&quot;https://www.sharelatex.com/templates/cv-or-resume/fancy-cv&quot;&gt;Fancy CV&lt;/a&gt;. It is easy to customize your own template, especially since it is really written by a clean, semantic markup.&lt;/p&gt; 
+&lt;h2&gt;Donate&lt;/h2&gt; 
+&lt;p&gt;Please help keep this project alive! Donations are welcome and will go towards further development of this project.&lt;/p&gt; 
+&lt;pre&gt;&lt;code&gt;PayPal: paypal.me/posquit0
+&lt;/code&gt;&lt;/pre&gt; 
+&lt;p&gt;&lt;em&gt;Thank you for your support!&lt;/em&gt;&lt;/p&gt; 
+&lt;h2&gt;Preview&lt;/h2&gt; 
+&lt;h4&gt;Résumé&lt;/h4&gt; 
+&lt;p&gt;You can see &lt;a href=&quot;https://raw.githubusercontent.com/posquit0/Awesome-CV/master/examples/resume.pdf&quot;&gt;PDF&lt;/a&gt;&lt;/p&gt; 
+&lt;table&gt; 
+ &lt;thead&gt; 
+  &lt;tr&gt; 
+   &lt;th style=&quot;text-align:center&quot;&gt;Page. 1&lt;/th&gt; 
+   &lt;th style=&quot;text-align:center&quot;&gt;Page. 2&lt;/th&gt; 
+  &lt;/tr&gt; 
+ &lt;/thead&gt; 
+ &lt;tbody&gt; 
+  &lt;tr&gt; 
+   &lt;td style=&quot;text-align:center&quot;&gt;&lt;a href=&quot;https://raw.githubusercontent.com/posquit0/Awesome-CV/master/examples/resume.pdf&quot;&gt;&lt;img src=&quot;https://raw.githubusercontent.com/posquit0/Awesome-CV/master/examples/resume-0.png&quot; alt=&quot;Résumé&quot; /&gt;&lt;/a&gt;&lt;/td&gt; 
+   &lt;td style=&quot;text-align:center&quot;&gt;&lt;a href=&quot;https://raw.githubusercontent.com/posquit0/Awesome-CV/master/examples/resume.pdf&quot;&gt;&lt;img src=&quot;https://raw.githubusercontent.com/posquit0/Awesome-CV/master/examples/resume-1.png&quot; alt=&quot;Résumé&quot; /&gt;&lt;/a&gt;&lt;/td&gt; 
+  &lt;/tr&gt; 
+ &lt;/tbody&gt; 
+&lt;/table&gt; 
+&lt;h4&gt;Cover Letter&lt;/h4&gt; 
+&lt;p&gt;You can see &lt;a href=&quot;https://raw.githubusercontent.com/posquit0/Awesome-CV/master/examples/coverletter.pdf&quot;&gt;PDF&lt;/a&gt;&lt;/p&gt; 
+&lt;table&gt; 
+ &lt;thead&gt; 
+  &lt;tr&gt; 
+   &lt;th style=&quot;text-align:center&quot;&gt;Without Sections&lt;/th&gt; 
+   &lt;th style=&quot;text-align:center&quot;&gt;With Sections&lt;/th&gt; 
+  &lt;/tr&gt; 
+ &lt;/thead&gt; 
+ &lt;tbody&gt; 
+  &lt;tr&gt; 
+   &lt;td style=&quot;text-align:center&quot;&gt;&lt;a href=&quot;https://raw.githubusercontent.com/posquit0/Awesome-CV/master/examples/coverletter.pdf&quot;&gt;&lt;img src=&quot;https://raw.githubusercontent.com/posquit0/Awesome-CV/master/examples/coverletter-0.png&quot; alt=&quot;Cover Letter(Traditional)&quot; /&gt;&lt;/a&gt;&lt;/td&gt; 
+   &lt;td style=&quot;text-align:center&quot;&gt;&lt;a href=&quot;https://raw.githubusercontent.com/posquit0/Awesome-CV/master/examples/coverletter.pdf&quot;&gt;&lt;img src=&quot;https://raw.githubusercontent.com/posquit0/Awesome-CV/master/examples/coverletter-1.png&quot; alt=&quot;Cover Letter(Awesome)&quot; /&gt;&lt;/a&gt;&lt;/td&gt; 
+  &lt;/tr&gt; 
+ &lt;/tbody&gt; 
+&lt;/table&gt; 
+&lt;h2&gt;Quick Start&lt;/h2&gt; 
+&lt;ul&gt; 
+ &lt;li&gt;&lt;a href=&quot;https://www.overleaf.com/latex/templates/awesome-cv/tvmzpvdjfqxp&quot;&gt;&lt;strong&gt;Edit Résumé on OverLeaf.com&lt;/strong&gt;&lt;/a&gt;&lt;/li&gt; 
+ &lt;li&gt;&lt;a href=&quot;https://www.overleaf.com/latex/templates/awesome-cv-cover-letter/pfzzjspkthbk&quot;&gt;&lt;strong&gt;Edit Cover Letter on OverLeaf.com&lt;/strong&gt;&lt;/a&gt;&lt;/li&gt; 
+&lt;/ul&gt; 
+&lt;p&gt;&lt;strong&gt;&lt;em&gt;Note:&lt;/em&gt; These gallery templates may contain older source code. For this repository&#39;s version, upload its files and follow the Overleaf instructions below.&lt;/strong&gt;&lt;/p&gt; 
+&lt;h2&gt;How to Use&lt;/h2&gt; 
+&lt;h4&gt;Requirements&lt;/h4&gt; 
+&lt;p&gt;Awesome CV uses &lt;strong&gt;LuaLaTeX with HarfBuzz&lt;/strong&gt;, driven by &lt;strong&gt;latexmk&lt;/strong&gt;. XeLaTeX and pdfLaTeX are not supported by this version of the class.&lt;/p&gt; 
+&lt;p&gt;Install a current full &lt;a href=&quot;https://tug.org/texlive/&quot;&gt;TeX Live&lt;/a&gt; distribution (or &lt;a href=&quot;https://tug.org/mactex/&quot;&gt;MacTeX&lt;/a&gt; on macOS), including &lt;code&gt;lualatex&lt;/code&gt;, &lt;code&gt;latexmk&lt;/code&gt;, and &lt;code&gt;fontawesome6&lt;/code&gt;. TeX Live 2026 is the recommended starting point. &lt;code&gt;latexmk&lt;/code&gt; also requires Perl, which is included with TeX Live on Windows. Make is optional.&lt;/p&gt; 
+&lt;p&gt;Install the &lt;strong&gt;Source Sans 3&lt;/strong&gt; and &lt;strong&gt;Roboto&lt;/strong&gt; font families, including Regular, Italic, Bold, Bold Italic, Light, and Light Italic. Use the static desktop OTF/TTF fonts from &lt;a href=&quot;https://github.com/adobe-fonts/source-sans/releases&quot;&gt;Source Sans 3&lt;/a&gt; and &lt;a href=&quot;https://github.com/googlefonts/roboto/releases&quot;&gt;Roboto&lt;/a&gt;; installing only a variable font may not provide the named faces required by the class. Fonts must be visible to LuaLaTeX under these family names. After installing fonts, run &lt;code&gt;luaotfload-tool --update&lt;/code&gt; if they are not found.&lt;/p&gt; 
+&lt;p&gt;Alternatively, place the static font files in the repository root. The included &lt;a href=&quot;https://raw.githubusercontent.com/posquit0/Awesome-CV/master/luaotfload.conf&quot;&gt;luaotfload.conf&lt;/a&gt; enables discovery of fonts in the working directory, including files uploaded to Overleaf.&lt;/p&gt; 
+&lt;p&gt;The &lt;a href=&quot;https://raw.githubusercontent.com/posquit0/Awesome-CV/master/Dockerfile&quot;&gt;Dockerfile&lt;/a&gt; provides TeX Live and the required fonts together. It is also used by CI, so Docker is the reference environment for reproducing builds locally.&lt;/p&gt; 
+&lt;h4&gt;Usage&lt;/h4&gt; 
+&lt;p&gt;Run commands from the &lt;strong&gt;repository root&lt;/strong&gt;, where &lt;code&gt;latexmkrc&lt;/code&gt; and &lt;code&gt;awesome-cv.cls&lt;/code&gt; are located. Paths in the examples are relative to this directory.&lt;/p&gt; 
+&lt;pre&gt;&lt;code class=&quot;language-bash&quot;&gt;latexmk
+&lt;/code&gt;&lt;/pre&gt; 
+&lt;p&gt;This builds the cover letter, CV, and résumé into &lt;code&gt;build/coverletter.pdf&lt;/code&gt;, &lt;code&gt;build/cv.pdf&lt;/code&gt;, and &lt;code&gt;build/resume.pdf&lt;/code&gt;. &lt;code&gt;make&lt;/code&gt; runs the same command. Generated PDFs, logs, and SyncTeX files stay in &lt;code&gt;build/&lt;/code&gt;; the committed PDFs in &lt;code&gt;examples/&lt;/code&gt; are previews and are not overwritten.&lt;/p&gt; 
+&lt;p&gt;To build one document, or rebuild it automatically while editing:&lt;/p&gt; 
+&lt;pre&gt;&lt;code class=&quot;language-bash&quot;&gt;latexmk examples/resume.tex
+latexmk -pvc examples/resume.tex
+&lt;/code&gt;&lt;/pre&gt; 
+&lt;p&gt;The existing &lt;code&gt;make resume.pdf&lt;/code&gt;, &lt;code&gt;make cv.pdf&lt;/code&gt;, and &lt;code&gt;make coverletter.pdf&lt;/code&gt; shortcuts also write to &lt;code&gt;build/&lt;/code&gt;. For your own document, run &lt;code&gt;latexmk your-cv.tex&lt;/code&gt; from the repository root; keep its input and image paths relative to that root.&lt;/p&gt; 
+&lt;p&gt;The shared &lt;a href=&quot;https://raw.githubusercontent.com/posquit0/Awesome-CV/master/latexmkrc&quot;&gt;latexmkrc&lt;/a&gt; selects LuaLaTeX, enables SyncTeX, stops on compilation errors, and lets latexmk rerun the compiler and track dependencies. Repeating a build without changes skips compilation.&lt;/p&gt; 
+&lt;p&gt;Use &lt;code&gt;make clean&lt;/code&gt; (or &lt;code&gt;latexmk -c&lt;/code&gt;) to remove the examples&#39; auxiliary files while keeping their PDFs. Use &lt;code&gt;make distclean&lt;/code&gt; (or &lt;code&gt;latexmk -C&lt;/code&gt;) to remove the generated example PDFs as well. To clean a custom document, pass its filename, for example &lt;code&gt;latexmk -C your-cv.tex&lt;/code&gt;.&lt;/p&gt; 
+&lt;h4&gt;Docker&lt;/h4&gt; 
+&lt;p&gt;From the repository root, build the environment and compile:&lt;/p&gt; 
+&lt;pre&gt;&lt;code class=&quot;language-bash&quot;&gt;docker build --tag awesome-cv .
+docker run --rm --user &quot;$(id -u):$(id -g)&quot; --volume &quot;$PWD:/doc&quot; awesome-cv
+&lt;/code&gt;&lt;/pre&gt; 
+&lt;p&gt;These commands work in a POSIX shell, including WSL on Windows. In PowerShell:&lt;/p&gt; 
+&lt;pre&gt;&lt;code class=&quot;language-powershell&quot;&gt;docker build --tag awesome-cv .
+docker run --rm --volume &quot;${PWD}:/doc&quot; awesome-cv
+&lt;/code&gt;&lt;/pre&gt; 
+&lt;p&gt;The image runs &lt;code&gt;make&lt;/code&gt; by default. To build one document, append &lt;code&gt;latexmk examples/resume.tex&lt;/code&gt; to &lt;code&gt;docker run&lt;/code&gt;. Outputs are written to the host&#39;s &lt;code&gt;build/&lt;/code&gt; directory. The image provides writable font and TeX caches for the non-root user used by the POSIX command and CI.&lt;/p&gt; 
+&lt;p&gt;The base image is pinned to a multi-platform digest, and additional Debian packages come from a dated snapshot. Rebuilding a checkout therefore uses the same TeX and font package sources. Native installations and Overleaf can differ from this baseline. CI uses Linux amd64; Docker on Apple Silicon uses the pinned arm64 image. To reproduce CI&#39;s architecture, add &lt;code&gt;--platform linux/amd64&lt;/code&gt; to both Docker commands (emulation may be slower).&lt;/p&gt; 
+&lt;p&gt;This pins the toolchain, not the bytes of every PDF: examples use &lt;code&gt;\today&lt;/code&gt;, and PDF metadata can include build timestamps. See &lt;a href=&quot;https://raw.githubusercontent.com/posquit0/Awesome-CV/master/docs/build-environment.md&quot;&gt;the build environment guide&lt;/a&gt; for version inspection and dependency updates.&lt;/p&gt; 
+&lt;h4&gt;Editors and Overleaf&lt;/h4&gt; 
+&lt;p&gt;For &lt;strong&gt;VS Code&lt;/strong&gt;, open the repository root as the workspace and install the recommended &lt;strong&gt;LaTeX Workshop&lt;/strong&gt; extension. The committed workspace settings run latexmk from that root, use &lt;code&gt;latexmkrc&lt;/code&gt;, and locate PDF/SyncTeX output in &lt;code&gt;build/&lt;/code&gt;. Open &lt;code&gt;examples/resume.tex&lt;/code&gt;, &lt;code&gt;examples/cv.tex&lt;/code&gt;, or &lt;code&gt;examples/coverletter.tex&lt;/code&gt; and run &lt;strong&gt;Build LaTeX project&lt;/strong&gt;. Compilation magic comments are disabled in this workspace so they cannot bypass the shared recipe.&lt;/p&gt; 
+&lt;p&gt;For other editors, configure &lt;code&gt;latexmk&lt;/code&gt; as the build command with the repository root as its working directory. The examples&#39; &lt;code&gt;TS-program&lt;/code&gt; comments identify LuaLaTeX for editors that use them; the full build settings live in &lt;code&gt;latexmkrc&lt;/code&gt;.&lt;/p&gt; 
+&lt;p&gt;For &lt;strong&gt;Overleaf&lt;/strong&gt;:&lt;/p&gt; 
+&lt;ol&gt; 
+ &lt;li&gt;Upload the repository contents, keeping &lt;code&gt;awesome-cv.cls&lt;/code&gt;, &lt;code&gt;latexmkrc&lt;/code&gt;, and &lt;code&gt;luaotfload.conf&lt;/code&gt; at the project root and preserving the &lt;code&gt;examples/&lt;/code&gt; directory.&lt;/li&gt; 
+ &lt;li&gt;Copy the desired main file, such as &lt;code&gt;examples/resume.tex&lt;/code&gt;, to &lt;code&gt;resume.tex&lt;/code&gt; at the project root and select that copy as the &lt;strong&gt;Main document&lt;/strong&gt;. Overleaf builds from the main file&#39;s directory, so a root-level main file keeps input, image, and configuration paths consistent.&lt;/li&gt; 
+ &lt;li&gt;Select &lt;strong&gt;LuaLaTeX&lt;/strong&gt; and a current available &lt;strong&gt;TeX Live&lt;/strong&gt; version in the compiler settings. Overleaf manages its own output location.&lt;/li&gt; 
+ &lt;li&gt;If the required font faces are unavailable, upload the static OTF/TTF files at the project root. &lt;code&gt;luaotfload.conf&lt;/code&gt; lets LuaLaTeX discover their family names. Overleaf&#39;s environment is managed separately from the Docker image.&lt;/li&gt; 
+&lt;/ol&gt; 
+&lt;p&gt;The root &lt;code&gt;awesome-cv.cls&lt;/code&gt; is the source of truth. &lt;code&gt;examples/awesome-cv.cls&lt;/code&gt; is a convenience symlink to it; it is not a second class to edit. If a ZIP tool or Windows checkout turns that symlink into a text file, omit the example-directory copy and keep the real class at the project root.&lt;/p&gt; 
+&lt;h4&gt;Contributing&lt;/h4&gt; 
+&lt;p&gt;Run &lt;code&gt;make test&lt;/code&gt; before submitting changes. The Docker image includes the PDF inspection dependency; append &lt;code&gt;make test&lt;/code&gt; to the Docker command above to run the same checks as CI. The suite checks page counts, text extraction, links, embedded fonts, compiler font warnings, and focused layout regressions. See &lt;a href=&quot;https://raw.githubusercontent.com/posquit0/Awesome-CV/master/tests/README.md&quot;&gt;the test guide&lt;/a&gt; for native prerequisites and coverage.&lt;/p&gt; 
+&lt;p&gt;CI uploads PDFs, compiler logs, a JSON report, and page images from &lt;code&gt;build/&lt;/code&gt; for review, including available diagnostics after a failure. Check the page images for layout changes; automated checks do not cover every visual detail. When changing build settings, keep &lt;code&gt;latexmkrc&lt;/code&gt;, the editor configuration, the Dockerfile, and these instructions aligned.&lt;/p&gt; 
+&lt;h2&gt;Credit&lt;/h2&gt; 
+&lt;p&gt;&lt;a href=&quot;https://www.latex-project.org&quot;&gt;&lt;strong&gt;LaTeX&lt;/strong&gt;&lt;/a&gt; is a fantastic typesetting program that a lot of people use these days, especially the math and computer science people in academia.&lt;/p&gt; 
+&lt;p&gt;&lt;a href=&quot;https://github.com/braniii/fontawesome&quot;&gt;&lt;strong&gt;FontAwesome6 LaTeX Package&lt;/strong&gt;&lt;/a&gt; is a LaTeX package that provides access to the &lt;a href=&quot;https://fontawesome.com/v6/icons&quot;&gt;Font Awesome 6&lt;/a&gt; icon set.&lt;/p&gt; 
+&lt;p&gt;&lt;a href=&quot;https://github.com/google/roboto&quot;&gt;&lt;strong&gt;Roboto&lt;/strong&gt;&lt;/a&gt; is the default font on Android and ChromeOS, and the recommended font for Google’s visual language, Material Design.&lt;/p&gt; 
+&lt;p&gt;&lt;a href=&quot;https://github.com/adobe-fonts/source-sans&quot;&gt;&lt;strong&gt;Source Sans 3&lt;/strong&gt;&lt;/a&gt; is a set of OpenType fonts that have been designed to work well in user interface (UI) environments.&lt;/p&gt; 
+&lt;h2&gt;Contact&lt;/h2&gt; 
+&lt;p&gt;You are free to take my &lt;code&gt;.tex&lt;/code&gt; file and modify it to create your own resume. Please don&#39;t use my resume for anything else without my permission, though!&lt;/p&gt; 
+&lt;p&gt;If you have any questions, feel free to join me at &lt;a href=&quot;irc://irc.freenode.net/posquit0&quot;&gt;&lt;code&gt;#posquit0&lt;/code&gt; on Freenode&lt;/a&gt; and ask away. Click &lt;a href=&quot;https://kiwiirc.com/client/irc.freenode.net/posquit0&quot;&gt;here&lt;/a&gt; to connect.&lt;/p&gt; 
+&lt;p&gt;Good luck!&lt;/p&gt; 
+&lt;h2&gt;Maintainers&lt;/h2&gt; 
+&lt;ul&gt; 
+ &lt;li&gt;&lt;a href=&quot;https://github.com/posquit0&quot;&gt;posquit0&lt;/a&gt;&lt;/li&gt; 
+ &lt;li&gt;&lt;a href=&quot;https://github.com/OJFord&quot;&gt;OJFord&lt;/a&gt;&lt;/li&gt; 
+&lt;/ul&gt; 
+&lt;h2&gt;See Also&lt;/h2&gt; 
+&lt;ul&gt; 
+ &lt;li&gt;&lt;a href=&quot;https://github.com/posquit0/hugo-awesome-identity&quot;&gt;Awesome Identity&lt;/a&gt; - A single-page Hugo theme to introduce yourself.&lt;/li&gt; 
+&lt;/ul&gt;</description>
+      
+      <media:content url="https://repository-images.githubusercontent.com/29420377/828160ad-6e8d-457e-adad-f2b759e67e2e" medium="image" />
+      
+    </item>
+    
+    <item>
+      <title>HoGentTIN/latex-hogent-bachproef</title>
+      <link>https://github.com/HoGentTIN/latex-hogent-bachproef</link>
+      <description>&lt;p&gt;Een LaTeX-sjabloon voor de Bachelorproef toegepaste informatica aan HoGent en voor het onderzoeksvoorstel.&lt;/p&gt;&lt;hr&gt;&lt;h1&gt;Bachelorproef toegepaste informatica&lt;/h1&gt; 
+&lt;p&gt;Deze repository bevat LaTeX sjablonen voor gebruik bij het opmaken van je bachelorproef toegepaste informatica:&lt;/p&gt; 
+&lt;ul&gt; 
+ &lt;li&gt;&lt;a href=&quot;https://raw.githubusercontent.com/HoGentTIN/latex-hogent-bachproef/main/voorstel/&quot;&gt;Het onderzoeksvoorstel&lt;/a&gt;&lt;/li&gt; 
+ &lt;li&gt;&lt;a href=&quot;https://raw.githubusercontent.com/HoGentTIN/latex-hogent-bachproef/main/bachproef/&quot;&gt;De bachelorproef zelf&lt;/a&gt;&lt;/li&gt; 
+ &lt;li&gt;&lt;a href=&quot;https://raw.githubusercontent.com/HoGentTIN/latex-hogent-bachproef/main/poster/&quot;&gt;Een poster&lt;/a&gt;&lt;/li&gt; 
+&lt;/ul&gt; 
+&lt;p&gt;&lt;strong&gt;LET OP.&lt;/strong&gt; Voor het academiejaar 2022-2023 zijn er nieuwe sjablonen gepubliceerd die conform zijn met de huidige huisstijl van HOGENT.&lt;/p&gt; 
+&lt;h2&gt;Aan de slag&lt;/h2&gt; 
+&lt;p&gt;Om deze sjablonen te gebruiken, kan je de repository downloaden via de groene knop rechtsboven deze pagina. Het is beter een ZIP te downloaden en zelf een Github repository te initialiseren dan deze repository te klonen. In het laatste geval neem je dan immers ook de gehele historiek van wijzigingen in het sjabloon zelf mee en dat is niet relevant voor jouw werk. Maak daarna een Github-repository voor jezelf aan (&lt;code&gt;git init .&lt;/code&gt;). Gebruik altijd een versiebeheersysteem om een LaTeX-document bij te houden! Creëer een Github-repository die je deelt met je promotor en/of andere belanghebbenden.&lt;/p&gt; 
+&lt;p&gt;Gebruik deze repository ook om andere artefacten/deelresultaten van je bachelorproef bij te houden, zoals nota&#39;s, ruwe resultaten, scripts/programmacode, enz. Gebruik bij voorkeur tekstgebaseerde bestandsformaten, bijvoorbeeld Markdown ipv Word-documenten of CSV (Comma Separated Values) ipv Excel-werkbladen.&lt;/p&gt; 
+&lt;h2&gt;Lettertypes&lt;/h2&gt; 
+&lt;p&gt;Je hebt de volgende lettertypes nodig. Ze zijn meegeleverd &lt;a href=&quot;https://raw.githubusercontent.com/HoGentTIN/latex-hogent-bachproef/main/fonts/&quot;&gt;in deze repository&lt;/a&gt;, dus je kan ze makkelijk installeren.&lt;/p&gt; 
+&lt;ul&gt; 
+ &lt;li&gt;Montserrat (officieel hoofdlettertype van de HOGENT huisstijl)&lt;/li&gt; 
+ &lt;li&gt;Fira Code (monogespatieerde tekst)&lt;/li&gt; 
+ &lt;li&gt;Fira Math (wiskundige formules)&lt;/li&gt; 
+&lt;/ul&gt; 
+&lt;p&gt;N.B. Lettertypes installeren kan je op zowel Windows, macOS als Linux door te dubbelklikken op het .otf-bestand en op de knop &quot;Installeren&quot; te klikken in het preview-venster. Je kan de bestanden ook kopiëren naar de directory met lettertypes: &lt;code&gt;C:\Windows\Fonts&lt;/code&gt; voor Windows, &lt;code&gt;/Library/Fonts&lt;/code&gt; of &lt;code&gt;~/Library/Fonts&lt;/code&gt; op macOS, &lt;code&gt;/usr/share/fonts&lt;/code&gt; of &lt;code&gt;~/.local/share/fonts&lt;/code&gt; op Linux.&lt;/p&gt; 
+&lt;h2&gt;LaTeX editor, bibliografie&lt;/h2&gt; 
+&lt;p&gt;Qua editors voor LaTeX zijn er verschillende keuzemogelijkheden. We raden &lt;a href=&quot;https://www.texstudio.org/&quot;&gt;TeXstudio&lt;/a&gt; aan en &lt;a href=&quot;https://www.jabref.org/&quot;&gt;Jabref&lt;/a&gt; voor het bijhouden van een bibliografische databank. Ook Visual Studio Code is een zeer goede LaTeX-editor (via de plugin LaTeX Workshop van James Yu).&lt;/p&gt; 
+&lt;h3&gt;TeXstudio configureren&lt;/h3&gt; 
+&lt;p&gt;Kies in het menu voor Options &amp;gt; Configure TeXstudio en pas volgende instellingen aan:&lt;/p&gt; 
+&lt;ul&gt; 
+ &lt;li&gt;Build: 
+  &lt;ul&gt; 
+   &lt;li&gt;Default compiler: &quot;xelatex&quot;&lt;/li&gt; 
+   &lt;li&gt;Default Bibliography Tool: &quot;Biber&quot;&lt;/li&gt; 
+  &lt;/ul&gt; &lt;/li&gt; 
+ &lt;li&gt;Commands: 
+  &lt;ul&gt; 
+   &lt;li&gt;Latexmk: &lt;code&gt;xelatex -shell-escape -synctex=1 -interaction=nonstopmode -file-line-error %&lt;/code&gt;&lt;/li&gt; 
+  &lt;/ul&gt; &lt;/li&gt; 
+ &lt;li&gt;Editor: 
+  &lt;ul&gt; 
+   &lt;li&gt;Indentation mode: Indent and Unindent Automatically&lt;/li&gt; 
+   &lt;li&gt;Replace Indentation Tab by Spaces: Aanvinken&lt;/li&gt; 
+   &lt;li&gt;Replace Tab in Text by spaces: Aanvinken&lt;/li&gt; 
+   &lt;li&gt;Replace Double Quotes: English Quotes: ‘‘’’&lt;/li&gt; 
+  &lt;/ul&gt; &lt;/li&gt; 
+&lt;/ul&gt; 
+&lt;p&gt;Tips:&lt;/p&gt; 
+&lt;ul&gt; 
+ &lt;li&gt;Gebruik functietoets &lt;strong&gt;F5&lt;/strong&gt; om het document te compileren en het resultaat te bekijken.&lt;/li&gt; 
+ &lt;li&gt;Als na compilatie de bibliografie niet zichtbaar is, probeer die dan expliciet te compileren met &lt;strong&gt;F8&lt;/strong&gt; en daarna opnieuw &lt;strong&gt;F5&lt;/strong&gt;&lt;/li&gt; 
+&lt;/ul&gt; 
+&lt;h3&gt;Jabref&lt;/h3&gt; 
+&lt;p&gt;Kies voor Options &amp;gt; Preferences en pas volgende instellingen aan:&lt;/p&gt; 
+&lt;ul&gt; 
+ &lt;li&gt;General: 
+  &lt;ul&gt; 
+   &lt;li&gt;Default encoding: UTF-8&lt;/li&gt; 
+   &lt;li&gt;Default library mode: biblatex&lt;/li&gt; 
+  &lt;/ul&gt; &lt;/li&gt; 
+ &lt;li&gt;File: 
+  &lt;ul&gt; 
+   &lt;li&gt;(optioneel) Main file directory: geef hier de directory waar je de PDFs van gevonden bronnen bijhoudt. Als je dezelfde bestandsnaam gebruikt als je BibtexKey, dan vindt JabRef de PDF en kan je die openen vanuit het overzicht.&lt;/li&gt; 
+  &lt;/ul&gt; &lt;/li&gt; 
+&lt;/ul&gt; 
+&lt;h2&gt;Bachelorproef in het Engels&lt;/h2&gt; 
+&lt;p&gt;Het bachelorproefsjabloon is voorzien op tekst in hetzij Nederlands, hetzij Engels. Wanneer je je bachelorproef in het Engels schrijft, pas je de instellingen van de documentclass aan. Nu staat er:&lt;/p&gt; 
+&lt;pre&gt;&lt;code class=&quot;language-latex&quot;&gt;\documentclass[dutch,dit,thesis]{hogentreport}
+&lt;/code&gt;&lt;/pre&gt; 
+&lt;p&gt;Je kan &lt;code&gt;dutch&lt;/code&gt; verwijderen of vervangen door &lt;code&gt;english&lt;/code&gt;.&lt;/p&gt; 
+&lt;p&gt;Aandachtspunten:&lt;/p&gt; 
+&lt;ul&gt; 
+ &lt;li&gt;Het voorblad blijft in het Nederlands (behalve je titel), en dit is ook de bedoeling&lt;/li&gt; 
+ &lt;li&gt;Pas de naam van het diploma aan (regel met commando&lt;code&gt;\degreesought{}&lt;/code&gt;) in &lt;em&gt;Bachelor in applied computer science&lt;/em&gt;.&lt;/li&gt; 
+ &lt;li&gt;Je moet in dit geval ook een Nederlandse vertaling van je samenvatting voorzien. Het sjabloon houdt daar ook rekening mee: 
+  &lt;ul&gt; 
+   &lt;li&gt;De samenvatting in de hoofdtaal van het document komt &lt;a href=&quot;https://github.com/HoGentTIN/bachproef-latex-sjabloon/raw/master/bachproef/samenvatting.tex#L40&quot;&gt;op lijn 40 van het LaTeX-bestand&lt;/a&gt;&lt;/li&gt; 
+   &lt;li&gt;De Nederlandse vertaling ervan komt &lt;a href=&quot;https://github.com/HoGentTIN/bachproef-latex-sjabloon/raw/master/bachproef/samenvatting.tex#L31&quot;&gt;op lijn 31&lt;/a&gt;&lt;/li&gt; 
+  &lt;/ul&gt; &lt;/li&gt; 
+&lt;/ul&gt; 
+&lt;h2&gt;Scripts voor compileren, Github Actions&lt;/h2&gt; 
+&lt;p&gt;LaTeX correct opzetten vraagt wat moeite en is in het bijzonder op Windows niet altijd even evident. Daarom hebben we enkele scripts voorzien die het proces automatiseren en de meest voorkomende fouten vermijden. Concreet wordt er een &lt;strong&gt;Docker container-image&lt;/strong&gt; gebouwd waarin alle nodige packages en lettertypes geïnstalleerd worden zodat de compilatie foutloos kan uitgevoerd worden.&lt;/p&gt; 
+&lt;p&gt;Dat impliceert dus dat je Docker moet geïnstalleerd hebben op jouw laptop!&lt;/p&gt; 
+&lt;ul&gt; 
+ &lt;li&gt;Windows, MacOS: &lt;a href=&quot;https://docs.docker.com/desktop/&quot;&gt;Docker Desktop&lt;/a&gt;&lt;/li&gt; 
+ &lt;li&gt;Ubuntu, Debian, enz.: De Docker engine uit de repositories van de distributie of &lt;a href=&quot;https://docs.docker.com/engine/install/ubuntu/&quot;&gt;de builds van Docker zelf&lt;/a&gt;&lt;/li&gt; 
+ &lt;li&gt;Fedora: installeer Podman uit de officiële repos&lt;/li&gt; 
+&lt;/ul&gt; 
+&lt;p&gt;Om je bachelorproef te compileren, voer je dan op Windows het volgende commando uit (in een CMD of PowerShell-console, in de directory met de scripts):&lt;/p&gt; 
+&lt;pre&gt;&lt;code class=&quot;language-console&quot;&gt;&amp;gt; make_thesis.bat
+&lt;/code&gt;&lt;/pre&gt; 
+&lt;p&gt;Op Mac of Linux (in een Bash-console):&lt;/p&gt; 
+&lt;pre&gt;&lt;code class=&quot;language-console&quot;&gt;$ ./make_thesis.sh
+&lt;/code&gt;&lt;/pre&gt; 
+&lt;p&gt;Om je bachelorproef&lt;em&gt;voorstel&lt;/em&gt; en poster te compileren zijn er gelijkaardige scripts (&lt;code&gt;make_voorstel.bat&lt;/code&gt;/&lt;code&gt;.sh&lt;/code&gt; en &lt;code&gt;make_poster.bat&lt;/code&gt;/&lt;code&gt;.sh&lt;/code&gt;).&lt;/p&gt; 
+&lt;p&gt;De resulterende PDF-bestanden vind je in de directory &lt;code&gt;output/&lt;/code&gt;, die aangemaakt wordt indien nodig.&lt;/p&gt; 
+&lt;p&gt;&lt;strong&gt;Let op!&lt;/strong&gt; Als je codefragmenten in je bachelorproef opneemt die opgemaakt worden met &lt;code&gt;minted&lt;/code&gt;, dan moet je in het hoofddocument zorgen dat de optie &lt;code&gt;outputdir&lt;/code&gt; van de &lt;code&gt;minted&lt;/code&gt;-package ingesteld wordt op &lt;code&gt;../output&lt;/code&gt;. Anders zal de compilatie mislukken. Je kan regel 24 uit commentaar halen (en regel 21 uitcommentariëren of verwijderen):&lt;/p&gt; 
+&lt;pre&gt;&lt;code class=&quot;language-latex&quot;&gt;\usepackage[section,outputdir=../output]{minted}
+&lt;/code&gt;&lt;/pre&gt; 
+&lt;p&gt;De eerste keer dat je dit script uitvoert, zal het compilatieproces langer duren: eerst moet immers een Docker-image gebouwd worden waarin de nodige packages geïnstalleerd zijn. Een eerste LaTeX-compilatie duurt ook vaak langer dan de volgende.&lt;/p&gt; 
+&lt;h3&gt;Automatische compilatie op Github Actions&lt;/h3&gt; 
+&lt;p&gt;Als je een Github-repository aanmaakt voor je bachelorproef (wat we sterk aanbevelen!), dan zal telkens je nieuwe tekst naar Github pusht, jouw bachelorproef automatisch gecompileerd worden. Dit is geconfigureerd in &lt;code&gt;.github/workflow/docker-tex-to-pdf.yml&lt;/code&gt;. Het compilatieproces wordt uitgevoerd op de Github-servers en de resulterende PDF- en logbestanden (voor troublehshooting) worden ter beschikking gehouden en kan je &lt;a href=&quot;https://docs.github.com/en/actions/managing-workflow-runs/downloading-workflow-artifacts&quot;&gt;downloaden&lt;/a&gt;.&lt;/p&gt; 
+&lt;p&gt;Deze &quot;artefacten&quot; worden niet onbeperkt bijgehouden: na 2 dagen worden de meesten verwijderd. Je kan vermijden dat een PDF verwijderd wordt door een tag toe te kennen aan de commit. De meest recente versie wordt ook bijgehouden (max. 90 dagen).&lt;/p&gt; 
+&lt;h2&gt;Vragen, fouten, verbeteringen&lt;/h2&gt; 
+&lt;p&gt;Bugs, vragen voor verbeteringen, enz. zijn welkom! Je kan die registreren via de Issues. Je kan zelf ook verbeteringen aanbrengen via Pull Requests.&lt;/p&gt; 
+&lt;h2&gt;Bijdragen&lt;/h2&gt; 
+&lt;ul&gt; 
+ &lt;li&gt;De vormgeving van het bachelorproefsjabloon is gebaseerd op het werk van &lt;a href=&quot;https://github.com/pvdk/hogent-latex-thesis&quot;&gt;Pieter van der Kloet&lt;/a&gt;. Dat sjabloon wordt nu &lt;a href=&quot;https://github.com/HoGentTIN/latex-hogent-report&quot;&gt;hier verder onderhouden&lt;/a&gt; door Bert Van Vreckem&lt;/li&gt; 
+ &lt;li&gt;Het sjabloon voor het bachelorproefvoorstel &lt;a href=&quot;https://github.com/HoGentTIN/latex-hogent-article&quot;&gt;wordt hier bijgehouden&lt;/a&gt;.&lt;/li&gt; 
+&lt;/ul&gt; 
+&lt;p&gt;Volgende personen hebben bijgedragen aan deze sjablonen:&lt;/p&gt; 
+&lt;ul&gt; 
+ &lt;li&gt;Bert Van Vreckem&lt;/li&gt; 
+ &lt;li&gt;Chantal Teerlinck&lt;/li&gt; 
+ &lt;li&gt;Jan Willem&lt;/li&gt; 
+ &lt;li&gt;Jens Buysse&lt;/li&gt; 
+ &lt;li&gt;Jeroen Maelbrancke&lt;/li&gt; 
+ &lt;li&gt;Jonas Verhofsté&lt;/li&gt; 
+ &lt;li&gt;Matts Devriendt&lt;/li&gt; 
+ &lt;li&gt;Niels Corneille&lt;/li&gt; 
+ &lt;li&gt;Patrick Van Brussel&lt;/li&gt; 
+ &lt;li&gt;Simon Rondelez&lt;/li&gt; 
+&lt;/ul&gt;</description>
+      
+      <media:content url="https://opengraph.githubassets.com/5e7d2fefa8ab9999ad134770f63133e952aac190baeb62f0d5336a66ae041671/HoGentTIN/latex-hogent-bachproef" medium="image" />
+      
+    </item>
+    
+    <item>
+      <title>riscv/riscv-isa-manual</title>
+      <link>https://github.com/riscv/riscv-isa-manual</link>
+      <description>&lt;p&gt;RISC-V Instruction Set Manual&lt;/p&gt;&lt;hr&gt;&lt;h1&gt;RISC-V Instruction Set Manual&lt;/h1&gt; 
+&lt;p&gt;&lt;a href=&quot;https://github.com/riscv/riscv-isa-manual/actions/workflows/isa-build.yml&quot;&gt;&lt;img src=&quot;https://github.com/riscv/riscv-isa-manual/actions/workflows/isa-build.yml/badge.svg?sanitize=true&quot; alt=&quot;RISC-V ISA Build&quot; /&gt;&lt;/a&gt;&lt;/p&gt; 
+&lt;p&gt;This repository contains the source files for the RISC-V Instruction Set Manual.&lt;/p&gt; 
+&lt;p&gt;This work is licensed under a &lt;a href=&quot;https://creativecommons.org/licenses/by/4.0/&quot;&gt;Creative Commons Attribution 4.0 International License&lt;/a&gt;. See the &lt;a href=&quot;https://raw.githubusercontent.com/riscv/riscv-isa-manual/main/LICENSE&quot;&gt;LICENSE&lt;/a&gt; file for details.&lt;/p&gt; 
+&lt;p&gt;The RISC-V Instruction Set Manual is organized into the following volumes:&lt;/p&gt; 
+&lt;ul&gt; 
+ &lt;li&gt;Volume I: Unprivileged Architecture&lt;/li&gt; 
+ &lt;li&gt;Volume II: Privileged Architecture&lt;/li&gt; 
+ &lt;li&gt;Volume III: Profiles&lt;/li&gt; 
+&lt;/ul&gt; 
+&lt;p&gt;The preface of each volume indicates the version of each standard that has been formally ratified by RISC-V International.&lt;/p&gt; 
+&lt;h2&gt;Official and Draft Versions&lt;/h2&gt; 
+&lt;ul&gt; 
+ &lt;li&gt;&lt;strong&gt;Official versions&lt;/strong&gt; of the specifications are available at the &lt;a href=&quot;https://riscv.org/specifications/&quot;&gt;RISC-V International website&lt;/a&gt;.&lt;/li&gt; 
+ &lt;li&gt;&lt;strong&gt;Compiled versions of the most recent drafts&lt;/strong&gt; of the specifications can be found on the &lt;a href=&quot;https://github.com/riscv/riscv-isa-manual/releases/latest&quot;&gt;GitHub releases page&lt;/a&gt;.&lt;/li&gt; 
+ &lt;li&gt;&lt;strong&gt;HTML snapshots of the latest commit&lt;/strong&gt; can be viewed at the following locations: 
+  &lt;ul&gt; 
+   &lt;li&gt;&lt;a href=&quot;https://riscv.github.io/riscv-isa-manual/snapshot/spec/#vol:unpriv&quot;&gt;Unprivileged spec&lt;/a&gt;&lt;/li&gt; 
+   &lt;li&gt;&lt;a href=&quot;https://riscv.github.io/riscv-isa-manual/snapshot/spec/#vol:priv&quot;&gt;Privileged spec&lt;/a&gt;&lt;/li&gt; 
+   &lt;li&gt;&lt;a href=&quot;https://riscv.github.io/riscv-isa-manual/snapshot/spec/#vol:profiles&quot;&gt;Profiles spec&lt;/a&gt;&lt;/li&gt; 
+  &lt;/ul&gt; &lt;/li&gt; 
+ &lt;li&gt;&lt;strong&gt;Older official versions&lt;/strong&gt; of the specifications are archived at the &lt;a href=&quot;https://github.com/riscv/riscv-isa-manual/releases/tag/archive&quot;&gt;GitHub releases archive&lt;/a&gt;.&lt;/li&gt; 
+&lt;/ul&gt; 
+&lt;p&gt;The canonical list of &lt;strong&gt;open-source RISC-V implementations&#39; marchid CSR values&lt;/strong&gt; is available in the &lt;a href=&quot;https://github.com/riscv/riscv-isa-manual/raw/main/marchid.md&quot;&gt;marchid.md file&lt;/a&gt;.&lt;/p&gt; 
+&lt;h2&gt;Contributing&lt;/h2&gt; 
+&lt;p&gt;See &lt;a href=&quot;https://raw.githubusercontent.com/riscv/riscv-isa-manual/main/CONTRIBUTING.md&quot;&gt;CONTRIBUTING.md&lt;/a&gt; for setup, build instructions, and contribution guidelines. If you would like to contribute to this documentation, please refer to the &lt;a href=&quot;https://github.com/riscv/docs-dev-guide&quot;&gt;Documentation Developer&#39;s Guide&lt;/a&gt;.&lt;/p&gt; 
+&lt;p&gt;The recommended method for building the PDF files is to use the Docker Image, as described in the &lt;a href=&quot;https://github.com/riscv/riscv-docs-base-container-image&quot;&gt;RISC-V Docs Base Container Image repository&lt;/a&gt;.&lt;/p&gt; 
+&lt;p&gt;Alternative build methods, such as local builds and GitHub Action builds, are also available and described in the Documentation Developer&#39;s Guide.&lt;/p&gt; 
+&lt;h2&gt;Images not rendered for EPUB files&lt;/h2&gt; 
+&lt;p&gt;If the eBook reader does not support embedded images, uncomment &lt;code&gt;:data-uri:&lt;/code&gt; line in &lt;code&gt;src/riscv-spec.adoc&lt;/code&gt;.&lt;/p&gt; 
+&lt;h3&gt;Known devices that cannot handle embedded images&lt;/h3&gt; 
+&lt;ul&gt; 
+ &lt;li&gt;PocketBook InkPad 3&lt;/li&gt; 
+&lt;/ul&gt; 
+&lt;h2&gt;Repo Activity&lt;/h2&gt; 
+&lt;p&gt;&lt;img src=&quot;https://repobeats.axiom.co/api/embed/ccec87dc4502f2ed7c216b670b5ed8efc33a1d4c.svg?sanitize=true&quot; alt=&quot;Repository activity dashboard showing contributions, issues, pull requests, pushes and top contributors&quot; title=&quot;Repobeats analytics image&quot; /&gt;&lt;/p&gt;</description>
+      
+      <media:content url="https://opengraph.githubassets.com/4bfa3f3cf751052b480a17498d72b17ece9722be4ecb1c9de72327e26bbf1893/riscv/riscv-isa-manual" medium="image" />
+      
+    </item>
+    
+    <item>
+      <title>YHPeter/Awesome-RAG-Evaluation</title>
+      <link>https://github.com/YHPeter/Awesome-RAG-Evaluation</link>
+      <description>&lt;p&gt;The official repository for the paper: Evaluation of Retrieval-Augmented Generation: A Survey.&lt;/p&gt;&lt;hr&gt;&lt;h1&gt;Awesome RAG Evaluation&lt;/h1&gt; 
+&lt;p align=&quot;center&quot;&gt; English | &lt;a href=&quot;https://raw.githubusercontent.com/YHPeter/Awesome-RAG-Evaluation/main/README_cn.md&quot;&gt; 简体中文 &lt;/a&gt;&lt;/p&gt; 
+&lt;p&gt;The official repository for the paper: &lt;em&gt;Evaluation of Retrieval-Augmented Generation: A Survey&lt;/em&gt; &lt;a href=&quot;https://arxiv.org/pdf/2405.07437&quot;&gt;Arxiv&lt;/a&gt;. This paper has been accepted by the &lt;a href=&quot;https://ccf.org.cn/BigData2024&quot;&gt;2024 CCF Big Data&lt;/a&gt;.&lt;/p&gt; 
+&lt;h3&gt;Abstract&lt;/h3&gt; 
+&lt;p&gt;Retrieval-Augmented Generation (RAG) has recently gained traction in natural language processing. Numerous studies and real-world applications are leveraging its ability to enhance generative models through external information retrieval. Evaluating these RAG systems, however, poses unique challenges due to their hybrid structure and reliance on dynamic knowledge sources. To better understand these challenges, we conduct &lt;strong&gt;A&lt;/strong&gt; &lt;strong&gt;U&lt;/strong&gt;nified &lt;strong&gt;E&lt;/strong&gt;valuation &lt;strong&gt;P&lt;/strong&gt;rocess &lt;strong&gt;o&lt;/strong&gt;f &lt;strong&gt;RA&lt;/strong&gt;G (&lt;em&gt;Auepora&lt;/em&gt;) and aim to provide a comprehensive overview of the evaluation and benchmarks of RAG systems. Specifically, we examine and compare several quantifiable metrics of the Retrieval and Generation components, such as relevance, accuracy, and faithfulness, within the current RAG benchmarks, encompassing the possible output and ground truth pairs. We then analyze the various datasets and metrics, discuss the limitations of current benchmarks, and suggest potential directions to advance the field of RAG benchmarks.&lt;/p&gt; 
+&lt;h3&gt;Analysis Framework for Evaluating RAG Systems&lt;/h3&gt; 
+&lt;!-- &lt;p align=&quot;center&quot;&gt;
+    &lt;img src=&quot;figures/rag-structure-2.png&quot; alt=&quot;drawing&quot; width=70% /&gt;
+&lt;/p&gt;
+
+* Figure 1. The structure of the RAG system with retrieval and generation components and corresponding four phrases: indexing, search, prompting, and inferencing. The pairs of EOs and GTs are highlighted in red and green, with brown dashed arrows. --&gt; 
+&lt;p align=&quot;center&quot;&gt; &lt;img src=&quot;https://raw.githubusercontent.com/YHPeter/Awesome-RAG-Evaluation/main/figures/aspect-display-4.png&quot; alt=&quot;drawing&quot; width=&quot;90%&quot; /&gt; &lt;/p&gt; 
+&lt;ul&gt; 
+ &lt;li&gt;The &lt;strong&gt;Target&lt;/strong&gt; modular of &lt;em&gt;Auepora&lt;/em&gt;. The retrieval and generation components are highlighted in red and green, respectively.&lt;/li&gt; 
+&lt;/ul&gt; 
+&lt;h3&gt;Reference Framework&lt;/h3&gt; 
+&lt;p align=&quot;center&quot;&gt; &lt;img src=&quot;https://raw.githubusercontent.com/YHPeter/Awesome-RAG-Evaluation/main/figures/relative-work-2.png&quot; alt=&quot;drawing&quot; width=&quot;80%&quot; /&gt; &lt;/p&gt; 
+&lt;table&gt; 
+ &lt;thead&gt; 
+  &lt;tr&gt; 
+   &lt;th&gt;Category&lt;/th&gt; 
+   &lt;th&gt;Framework&lt;/th&gt; 
+   &lt;th&gt;Webpage&lt;/th&gt; 
+   &lt;th&gt;Paper&lt;/th&gt; 
+  &lt;/tr&gt; 
+ &lt;/thead&gt; 
+ &lt;tbody&gt; 
+  &lt;tr&gt; 
+   &lt;td&gt;Tool&lt;/td&gt; 
+   &lt;td&gt;TruEra RAG Triad&lt;/td&gt; 
+   &lt;td&gt;&lt;a href=&quot;https://www.trulens.org/trulens_eval/getting_started/core_concepts/rag_triad&quot;&gt;https://www.trulens.org/trulens_eval/getting_started/core_concepts/rag_triad&lt;/a&gt;&lt;/td&gt; 
+   &lt;td&gt;-&lt;/td&gt; 
+  &lt;/tr&gt; 
+  &lt;tr&gt; 
+   &lt;td&gt;Tool&lt;/td&gt; 
+   &lt;td&gt;LangChain Bench.&lt;/td&gt; 
+   &lt;td&gt;&lt;a href=&quot;https://langchain-ai.github.io/langchain-benchmarks/notebooks/retrieval/langchain_docs_qa.html&quot;&gt;https://langchain-ai.github.io/langchain-benchmarks/notebooks/retrieval/langchain_docs_qa.html&lt;/a&gt;&lt;/td&gt; 
+   &lt;td&gt;-&lt;/td&gt; 
+  &lt;/tr&gt; 
+  &lt;tr&gt; 
+   &lt;td&gt;Tool&lt;/td&gt; 
+   &lt;td&gt;Databricks Eval&lt;/td&gt; 
+   &lt;td&gt;&lt;a href=&quot;https://www.databricks.com/blog/LLM-auto-eval-best-practices-RAG&quot;&gt;https://www.databricks.com/blog/LLM-auto-eval-best-practices-RAG&lt;/a&gt;&lt;/td&gt; 
+   &lt;td&gt;-&lt;/td&gt; 
+  &lt;/tr&gt; 
+  &lt;tr&gt; 
+   &lt;td&gt;Tool&lt;/td&gt; 
+   &lt;td&gt;RAG Playground&lt;/td&gt; 
+   &lt;td&gt;-&lt;/td&gt; 
+   &lt;td&gt;&lt;a href=&quot;https://arxiv.org/abs/2412.12322&quot;&gt;https://arxiv.org/abs/2412.12322&lt;/a&gt;&lt;/td&gt; 
+  &lt;/tr&gt; 
+  &lt;tr&gt; 
+   &lt;td&gt;Tool&lt;/td&gt; 
+   &lt;td&gt;RAG-LCC&lt;/td&gt; 
+   &lt;td&gt;&lt;a href=&quot;https://github.com/HarinezumIgel/RAG-LCC&quot;&gt;https://github.com/HarinezumIgel/RAG-LCC&lt;/a&gt;&lt;/td&gt; 
+   &lt;td&gt;-&lt;/td&gt; 
+  &lt;/tr&gt; 
+  &lt;tr&gt; 
+   &lt;td&gt;Benchmark&lt;/td&gt; 
+   &lt;td&gt;RAGAs&lt;/td&gt; 
+   &lt;td&gt;&lt;a href=&quot;https://github.com/explodinggradients/ragas&quot;&gt;https://github.com/explodinggradients/ragas&lt;/a&gt;&lt;/td&gt; 
+   &lt;td&gt;&lt;a href=&quot;https://aclanthology.org/2024.eacl-demo.16&quot;&gt;https://aclanthology.org/2024.eacl-demo.16&lt;/a&gt;&lt;/td&gt; 
+  &lt;/tr&gt; 
+  &lt;tr&gt; 
+   &lt;td&gt;Benchmark&lt;/td&gt; 
+   &lt;td&gt;RECALL&lt;/td&gt; 
+   &lt;td&gt;-&lt;/td&gt; 
+   &lt;td&gt;&lt;a href=&quot;https://arxiv.org/abs/2311.08147&quot;&gt;https://arxiv.org/abs/2311.08147&lt;/a&gt;&lt;/td&gt; 
+  &lt;/tr&gt; 
+  &lt;tr&gt; 
+   &lt;td&gt;Benchmark&lt;/td&gt; 
+   &lt;td&gt;ARES&lt;/td&gt; 
+   &lt;td&gt;&lt;a href=&quot;https://github.com/stanford-futuredata/ARES&quot;&gt;https://github.com/stanford-futuredata/ARES&lt;/a&gt;&lt;/td&gt; 
+   &lt;td&gt;&lt;a href=&quot;https://aclanthology.org/2024.naacl-long.20&quot;&gt;https://aclanthology.org/2024.naacl-long.20&lt;/a&gt;&lt;/td&gt; 
+  &lt;/tr&gt; 
+  &lt;tr&gt; 
+   &lt;td&gt;Benchmark&lt;/td&gt; 
+   &lt;td&gt;RGB&lt;/td&gt; 
+   &lt;td&gt;&lt;a href=&quot;https://github.com/chen700564/RGB&quot;&gt;https://github.com/chen700564/RGB&lt;/a&gt;&lt;/td&gt; 
+   &lt;td&gt;&lt;a href=&quot;https://dl.acm.org/doi/10.1609/aaai.v38i16.29728&quot;&gt;https://dl.acm.org/doi/10.1609/aaai.v38i16.29728&lt;/a&gt;&lt;/td&gt; 
+  &lt;/tr&gt; 
+  &lt;tr&gt; 
+   &lt;td&gt;Benchmark&lt;/td&gt; 
+   &lt;td&gt;MultiHop-RAG&lt;/td&gt; 
+   &lt;td&gt;&lt;a href=&quot;https://github.com/yixuantt/MultiHop-RAG&quot;&gt;https://github.com/yixuantt/MultiHop-RAG&lt;/a&gt;&lt;/td&gt; 
+   &lt;td&gt;&lt;a href=&quot;https://openreview.net/forum?id=t4eB3zYWBK#discussion&quot;&gt;https://openreview.net/forum?id=t4eB3zYWBK#discussion&lt;/a&gt;&lt;/td&gt; 
+  &lt;/tr&gt; 
+  &lt;tr&gt; 
+   &lt;td&gt;Benchmark&lt;/td&gt; 
+   &lt;td&gt;CRUD-RAG&lt;/td&gt; 
+   &lt;td&gt;&lt;a href=&quot;https://github.com/IAAR-Shanghai/CRUD_RAG&quot;&gt;https://github.com/IAAR-Shanghai/CRUD_RAG&lt;/a&gt;&lt;/td&gt; 
+   &lt;td&gt;&lt;a href=&quot;https://dl.acm.org/doi/10.1145/3701228&quot;&gt;https://dl.acm.org/doi/10.1145/3701228&lt;/a&gt;&lt;/td&gt; 
+  &lt;/tr&gt; 
+  &lt;tr&gt; 
+   &lt;td&gt;Benchmark&lt;/td&gt; 
+   &lt;td&gt;MedRAGBench&lt;/td&gt; 
+   &lt;td&gt;&lt;a href=&quot;https://github.com/Teddy-XiongGZ/MedRAG&quot;&gt;https://github.com/Teddy-XiongGZ/MedRAG&lt;/a&gt;&lt;/td&gt; 
+   &lt;td&gt;&lt;a href=&quot;https://aclanthology.org/2024.findings-acl.372&quot;&gt;https://aclanthology.org/2024.findings-acl.372&lt;/a&gt;&lt;/td&gt; 
+  &lt;/tr&gt; 
+  &lt;tr&gt; 
+   &lt;td&gt;Benchmark&lt;/td&gt; 
+   &lt;td&gt;FeB4RAG&lt;/td&gt; 
+   &lt;td&gt;&lt;a href=&quot;https://github.com/ielab/FeB4RAG&quot;&gt;https://github.com/ielab/FeB4RAG&lt;/a&gt;&lt;/td&gt; 
+   &lt;td&gt;&lt;a href=&quot;https://dl.acm.org/doi/10.1145/3626772.3657853&quot;&gt;https://dl.acm.org/doi/10.1145/3626772.3657853&lt;/a&gt;&lt;/td&gt; 
+  &lt;/tr&gt; 
+  &lt;tr&gt; 
+   &lt;td&gt;Benchmark&lt;/td&gt; 
+   &lt;td&gt;CDQA&lt;/td&gt; 
+   &lt;td&gt;&lt;a href=&quot;https://github.com/Alibaba-NLP/CDQA&quot;&gt;https://github.com/Alibaba-NLP/CDQA&lt;/a&gt;&lt;/td&gt; 
+   &lt;td&gt;&lt;a href=&quot;https://aclanthology.org/2025.coling-main.695&quot;&gt;https://aclanthology.org/2025.coling-main.695&lt;/a&gt;&lt;/td&gt; 
+  &lt;/tr&gt; 
+  &lt;tr&gt; 
+   &lt;td&gt;Benchmark&lt;/td&gt; 
+   &lt;td&gt;DomainRAG&lt;/td&gt; 
+   &lt;td&gt;&lt;a href=&quot;https://github.com/ShootingWong/DomainRAG&quot;&gt;https://github.com/ShootingWong/DomainRAG&lt;/a&gt;&lt;/td&gt; 
+   &lt;td&gt;&lt;a href=&quot;https://arxiv.org/abs/2406.05654v2&quot;&gt;https://arxiv.org/abs/2406.05654v2&lt;/a&gt;&lt;/td&gt; 
+  &lt;/tr&gt; 
+  &lt;tr&gt; 
+   &lt;td&gt;Benchmark&lt;/td&gt; 
+   &lt;td&gt;ReEval&lt;/td&gt; 
+   &lt;td&gt;&lt;a href=&quot;https://autodebug-llm.github.io&quot;&gt;https://autodebug-llm.github.io&lt;/a&gt;&lt;/td&gt; 
+   &lt;td&gt;&lt;a href=&quot;https://aclanthology.org/2024.findings-naacl.85&quot;&gt;https://aclanthology.org/2024.findings-naacl.85&lt;/a&gt;&lt;/td&gt; 
+  &lt;/tr&gt; 
+  &lt;tr&gt; 
+   &lt;td&gt;Benchmark&lt;/td&gt; 
+   &lt;td&gt;RAGBench&lt;/td&gt; 
+   &lt;td&gt;&lt;a href=&quot;https://huggingface.co/datasets/rungalileo/ragbench&quot;&gt;https://huggingface.co/datasets/rungalileo/ragbench&lt;/a&gt;&lt;/td&gt; 
+   &lt;td&gt;&lt;a href=&quot;https://arxiv.org/abs/2407.11005&quot;&gt;https://arxiv.org/abs/2407.11005&lt;/a&gt;&lt;/td&gt; 
+  &lt;/tr&gt; 
+  &lt;tr&gt; 
+   &lt;td&gt;Benchmark&lt;/td&gt; 
+   &lt;td&gt;OmniEval&lt;/td&gt; 
+   &lt;td&gt;&lt;a href=&quot;https://github.com/RUC-NLPIR/OmniEval&quot;&gt;https://github.com/RUC-NLPIR/OmniEval&lt;/a&gt;&lt;/td&gt; 
+   &lt;td&gt;&lt;a href=&quot;https://arxiv.org/abs/2412.13018&quot;&gt;https://arxiv.org/abs/2412.13018&lt;/a&gt;&lt;/td&gt; 
+  &lt;/tr&gt; 
+  &lt;tr&gt; 
+   &lt;td&gt;Benchmark&lt;/td&gt; 
+   &lt;td&gt;MTRAG&lt;/td&gt; 
+   &lt;td&gt;&lt;a href=&quot;https://github.com/ibm/mt-rag-benchmark&quot;&gt;https://github.com/ibm/mt-rag-benchmark&lt;/a&gt;&lt;/td&gt; 
+   &lt;td&gt;&lt;a href=&quot;https://arxiv.org/abs/2501.03468&quot;&gt;https://arxiv.org/abs/2501.03468&lt;/a&gt;&lt;/td&gt; 
+  &lt;/tr&gt; 
+  &lt;tr&gt; 
+   &lt;td&gt;Benchmark&lt;/td&gt; 
+   &lt;td&gt;LegalBench-RAG&lt;/td&gt; 
+   &lt;td&gt;&lt;a href=&quot;https://github.com/zeroentropy-ai/legalbenchrag&quot;&gt;https://github.com/zeroentropy-ai/legalbenchrag&lt;/a&gt;&lt;/td&gt; 
+   &lt;td&gt;&lt;a href=&quot;https://arxiv.org/abs/2408.10343&quot;&gt;https://arxiv.org/abs/2408.10343&lt;/a&gt;&lt;/td&gt; 
+  &lt;/tr&gt; 
+  &lt;tr&gt; 
+   &lt;td&gt;Benchmark&lt;/td&gt; 
+   &lt;td&gt;eRAG&lt;/td&gt; 
+   &lt;td&gt;&lt;a href=&quot;https://github.com/alirezasalemi7/eRAG&quot;&gt;https://github.com/alirezasalemi7/eRAG&lt;/a&gt;&lt;/td&gt; 
+   &lt;td&gt;&lt;a href=&quot;https://dl.acm.org/doi/10.1145/3626772.3657957&quot;&gt;https://dl.acm.org/doi/10.1145/3626772.3657957&lt;/a&gt;&lt;/td&gt; 
+  &lt;/tr&gt; 
+  &lt;tr&gt; 
+   &lt;td&gt;Benchmark&lt;/td&gt; 
+   &lt;td&gt;CoFE-RAG&lt;/td&gt; 
+   &lt;td&gt;-&lt;/td&gt; 
+   &lt;td&gt;&lt;a href=&quot;https://arxiv.org/abs/2410.12248&quot;&gt;https://arxiv.org/abs/2410.12248&lt;/a&gt;&lt;/td&gt; 
+  &lt;/tr&gt; 
+  &lt;tr&gt; 
+   &lt;td&gt;Benchmark&lt;/td&gt; 
+   &lt;td&gt;U-NIAH&lt;/td&gt; 
+   &lt;td&gt;&lt;a href=&quot;https://github.com/Tongji-KGLLM/U-NIAH&quot;&gt;https://github.com/Tongji-KGLLM/U-NIAH&lt;/a&gt;&lt;/td&gt; 
+   &lt;td&gt;&lt;a href=&quot;https://arxiv.org/abs/2503.00353&quot;&gt;https://arxiv.org/abs/2503.00353&lt;/a&gt;&lt;/td&gt; 
+  &lt;/tr&gt; 
+  &lt;tr&gt; 
+   &lt;td&gt;Benchmark&lt;/td&gt; 
+   &lt;td&gt;CoURAGE&lt;/td&gt; 
+   &lt;td&gt;-&lt;/td&gt; 
+   &lt;td&gt;&lt;a href=&quot;https://link.springer.com/chapter/10.1007/978-3-031-70242-6_37&quot;&gt;https://link.springer.com/chapter/10.1007/978-3-031-70242-6_37&lt;/a&gt;&lt;/td&gt; 
+  &lt;/tr&gt; 
+  &lt;tr&gt; 
+   &lt;td&gt;Benchmark&lt;/td&gt; 
+   &lt;td&gt;RAGEval&lt;/td&gt; 
+   &lt;td&gt;&lt;a href=&quot;https://github.com/OpenBMB/RAGEval&quot;&gt;https://github.com/OpenBMB/RAGEval&lt;/a&gt;&lt;/td&gt; 
+   &lt;td&gt;&lt;a href=&quot;https://arxiv.org/abs/2408.01262&quot;&gt;https://arxiv.org/abs/2408.01262&lt;/a&gt;&lt;/td&gt; 
+  &lt;/tr&gt; 
+  &lt;tr&gt; 
+   &lt;td&gt;Benchmark&lt;/td&gt; 
+   &lt;td&gt;OCRRAG&lt;/td&gt; 
+   &lt;td&gt;&lt;a href=&quot;https://github.com/opendatalab/OHR-Bench&quot;&gt;https://github.com/opendatalab/OHR-Bench&lt;/a&gt;&lt;/td&gt; 
+   &lt;td&gt;&lt;a href=&quot;https://arxiv.org/abs/2412.02592&quot;&gt;https://arxiv.org/abs/2412.02592&lt;/a&gt;&lt;/td&gt; 
+  &lt;/tr&gt; 
+  &lt;tr&gt; 
+   &lt;td&gt;Benchmark&lt;/td&gt; 
+   &lt;td&gt;ArabicRAGEval&lt;/td&gt; 
+   &lt;td&gt;-&lt;/td&gt; 
+   &lt;td&gt;&lt;a href=&quot;https://arxiv.org/abs/2403.18350&quot;&gt;https://arxiv.org/abs/2403.18350&lt;/a&gt;&lt;/td&gt; 
+  &lt;/tr&gt; 
+  &lt;tr&gt; 
+   &lt;td&gt;Benchmark&lt;/td&gt; 
+   &lt;td&gt;FairnessRAG&lt;/td&gt; 
+   &lt;td&gt;-&lt;/td&gt; 
+   &lt;td&gt;&lt;a href=&quot;https://aclanthology.org/2025.coling-main.669&quot;&gt;https://aclanthology.org/2025.coling-main.669&lt;/a&gt;&lt;/td&gt; 
+  &lt;/tr&gt; 
+  &lt;tr&gt; 
+   &lt;td&gt;Benchmark&lt;/td&gt; 
+   &lt;td&gt;TelecomRAGEval&lt;/td&gt; 
+   &lt;td&gt;-&lt;/td&gt; 
+   &lt;td&gt;&lt;a href=&quot;https://arxiv.org/abs/2407.12873&quot;&gt;https://arxiv.org/abs/2407.12873&lt;/a&gt;&lt;/td&gt; 
+  &lt;/tr&gt; 
+  &lt;tr&gt; 
+   &lt;td&gt;Benchmark&lt;/td&gt; 
+   &lt;td&gt;CRAG&lt;/td&gt; 
+   &lt;td&gt;&lt;a href=&quot;https://github.com/facebookresearch/CRAG&quot;&gt;https://github.com/facebookresearch/CRAG&lt;/a&gt;&lt;/td&gt; 
+   &lt;td&gt;&lt;a href=&quot;https://proceedings.neurips.cc/paper_files/paper/2024/hash/1435d2d0fca85a84d83ddcb754f58c29-Abstract-Datasets_and_Benchmarks_Track.html&quot;&gt;https://proceedings.neurips.cc/paper_files/paper/2024/hash/1435d2d0fca85a84d83ddcb754f58c29-Abstract-Datasets_and_Benchmarks_Track.html&lt;/a&gt;&lt;/td&gt; 
+  &lt;/tr&gt; 
+  &lt;tr&gt; 
+   &lt;td&gt;Benchmark&lt;/td&gt; 
+   &lt;td&gt;FreshLLMs&lt;/td&gt; 
+   &lt;td&gt;&lt;a href=&quot;https://github.com/freshllms/freshqa&quot;&gt;https://github.com/freshllms/freshqa&lt;/a&gt;&lt;/td&gt; 
+   &lt;td&gt;&lt;a href=&quot;https://aclanthology.org/2024.findings-acl.813&quot;&gt;https://aclanthology.org/2024.findings-acl.813&lt;/a&gt;&lt;/td&gt; 
+  &lt;/tr&gt; 
+  &lt;tr&gt; 
+   &lt;td&gt;Benchmark&lt;/td&gt; 
+   &lt;td&gt;InstructRAG&lt;/td&gt; 
+   &lt;td&gt;&lt;a href=&quot;https://followrag.github.io&quot;&gt;https://followrag.github.io&lt;/a&gt;&lt;/td&gt; 
+   &lt;td&gt;&lt;a href=&quot;https://arxiv.org/abs/2410.09584&quot;&gt;https://arxiv.org/abs/2410.09584&lt;/a&gt;&lt;/td&gt; 
+  &lt;/tr&gt; 
+  &lt;tr&gt; 
+   &lt;td&gt;Benchmark&lt;/td&gt; 
+   &lt;td&gt;SCARF&lt;/td&gt; 
+   &lt;td&gt;&lt;a href=&quot;https://github.com/Eustema-S-p-A/SCARF&quot;&gt;https://github.com/Eustema-S-p-A/SCARF&lt;/a&gt;&lt;/td&gt; 
+   &lt;td&gt;&lt;a href=&quot;https://arxiv.org/pdf/2504.07803&quot;&gt;https://arxiv.org/pdf/2504.07803&lt;/a&gt;&lt;/td&gt; 
+  &lt;/tr&gt; 
+  &lt;tr&gt; 
+   &lt;td&gt;Benchmark&lt;/td&gt; 
+   &lt;td&gt;CoFaithfulQA&lt;/td&gt; 
+   &lt;td&gt;&lt;a href=&quot;https://huggingface.co/datasets/chengpingan/CoFaithfulQA&quot;&gt;https://huggingface.co/datasets/chengpingan/CoFaithfulQA&lt;/a&gt;&lt;/td&gt; 
+   &lt;td&gt;&lt;a href=&quot;https://openreview.net/forum?id=CyUq9D99vE&quot;&gt;https://openreview.net/forum?id=CyUq9D99vE&lt;/a&gt;&lt;/td&gt; 
+  &lt;/tr&gt; 
+  &lt;tr&gt; 
+   &lt;td&gt;Benchmark&lt;/td&gt; 
+   &lt;td&gt;Biomedical Search Benchmark&lt;/td&gt; 
+   &lt;td&gt;&lt;a href=&quot;https://www.arca.inc/blog/biomedical-search-benchmark&quot;&gt;https://www.arca.inc/blog/biomedical-search-benchmark&lt;/a&gt;&lt;/td&gt; 
+   &lt;td&gt;-&lt;/td&gt; 
+  &lt;/tr&gt; 
+  &lt;tr&gt; 
+   &lt;td&gt;Benchmark&lt;/td&gt; 
+   &lt;td&gt;KB Arena&lt;/td&gt; 
+   &lt;td&gt;&lt;a href=&quot;https://github.com/xmpuspus/kb-arena&quot;&gt;https://github.com/xmpuspus/kb-arena&lt;/a&gt;&lt;/td&gt; 
+   &lt;td&gt;&lt;a href=&quot;https://doi.org/10.5281/zenodo.20319678&quot;&gt;https://doi.org/10.5281/zenodo.20319678&lt;/a&gt;&lt;/td&gt; 
+  &lt;/tr&gt; 
+  &lt;tr&gt; 
+   &lt;td&gt;Benchmark&lt;/td&gt; 
+   &lt;td&gt;CoFaithfulQA&lt;/td&gt; 
+   &lt;td&gt;&lt;a href=&quot;https://huggingface.co/datasets/chengpingan/CoFaithfulQA&quot;&gt;https://huggingface.co/datasets/chengpingan/CoFaithfulQA&lt;/a&gt;&lt;/td&gt; 
+   &lt;td&gt;&lt;a href=&quot;https://proceedings.neurips.cc/paper_files/paper/2025/hash/90d1e515d74686ad148b469a3cecbbaa-Abstract-Conference.html&quot;&gt;https://proceedings.neurips.cc/paper_files/paper/2025/hash/90d1e515d74686ad148b469a3cecbbaa-Abstract-Conference.html&lt;/a&gt;&lt;/td&gt; 
+  &lt;/tr&gt; 
+  &lt;tr&gt; 
+   &lt;td&gt;Benchmark&lt;/td&gt; 
+   &lt;td&gt;OverSearchQA&lt;/td&gt; 
+   &lt;td&gt;&lt;a href=&quot;https://github.com/apple/ml-over-searching&quot;&gt;https://github.com/apple/ml-over-searching&lt;/a&gt;&lt;/td&gt; 
+   &lt;td&gt;&lt;a href=&quot;https://aclanthology.org/2026.eacl-long.361/&quot;&gt;https://aclanthology.org/2026.eacl-long.361/&lt;/a&gt;&lt;/td&gt; 
+  &lt;/tr&gt; 
+  &lt;tr&gt; 
+   &lt;td&gt;Benchmark&lt;/td&gt; 
+   &lt;td&gt;TalkingDB Telecom Acronyms&lt;/td&gt; 
+   &lt;td&gt;&lt;a href=&quot;https://github.com/TalkingDB/talkingdb-benchmarks/tree/main/telecom-acronyms&quot;&gt;https://github.com/TalkingDB/talkingdb-benchmarks/tree/main/telecom-acronyms&lt;/a&gt;&lt;/td&gt; 
+   &lt;td&gt;-&lt;/td&gt; 
+  &lt;/tr&gt; 
+ &lt;/tbody&gt; 
+&lt;/table&gt; 
+&lt;!-- | Research | FiD-Light | - | https://doi.org/10.1145/3539618.3591687 | --&gt; 
+&lt;!-- | Research | Diversity Reranker | https://towardsdatascience.com/enhancing-rag-pipelines-in-haystack-45f14e2bc9f5 | - | --&gt; 
+&lt;!-- | Benchmark | NoMIRACL | https://github.com/project-miracl/nomiracl  | https://arxiv.org/abs/2312.11361 | --&gt; 
+&lt;!-- | Benchmark | FaaF | https://github.com/vasiliskatr/faaf | https://arxiv.org/pdf/2403.03888 --&gt; 
+&lt;!-- ### LLMs Learderboard
+[LMSYS Chatbot Arena Leaderboard](https://huggingface.co/spaces/lmsys/chatbot-arena-leaderboard): https://arxiv.org/abs/2306.05685v4
+[AlpacaEval Leaderboard](https://tatsu-lab.github.io/alpaca_eval/): https://arxiv.org/abs/2305.14387
+[SuperCLUE](https://superclueai.com/): https://arxiv.org/abs/2307.15020 --&gt; 
+&lt;h3&gt;Citation&lt;/h3&gt; 
+&lt;p&gt;If you find this paper or repository helpful, please consider citing our work:&lt;/p&gt; 
+&lt;pre&gt;&lt;code&gt;@InProceedings{Yu2025,
+    author    = {Yu, Hao and Gan, Aoran and Zhang, Kai and Tong, Shiwei and Liu, Qi and Liu, Zhaofeng},
+    booktitle = {Big Data},
+    title     = {Evaluation of&amp;nbsp;Retrieval-Augmented Generation: A Survey},
+    year      = {2025},
+    address   = {Singapore},
+    editor    = {Zhu, Wenwu and Xiong, Hui and Cheng, Xiuzhen and Cui, Lizhen and Dou, Zhicheng and Dong, Junyu and Pang, Shanchen and Wang, Li and Kong, Lanju and Chen, Zhenxiang},
+    pages     = {102--120},
+    publisher = {Springer Nature Singapore},
+    isbn      = {978-981-96-1024-2},
+}
+@misc{gan2025retrievalaugmentedgenerationevaluation,
+    title={Retrieval Augmented Generation Evaluation in the Era of Large Language Models: A Comprehensive Survey}, 
+    author={Aoran Gan and Hao Yu and Kai Zhang and Qi Liu and Wenyu Yan and Zhenya Huang and Shiwei Tong and Guoping Hu},
+    year={2025},
+    eprint={2504.14891},
+    archivePrefix={arXiv},
+    primaryClass={cs.CL},
+    url={https://arxiv.org/abs/2504.14891}, 
+}
+&lt;/code&gt;&lt;/pre&gt; 
+&lt;p&gt;Citation for benchmarks: &lt;a href=&quot;https://raw.githubusercontent.com/YHPeter/Awesome-RAG-Evaluation/main/benchmarks.bib&quot;&gt;benchmarks.bib&lt;/a&gt;&lt;/p&gt; 
+&lt;h3&gt;Call for Contributions&lt;/h3&gt; 
+&lt;p&gt;We welcome contributions to this repository, including new benchmarks, datasets, and evaluation metrics. If you have any suggestions or would like to collaborate, please open an issue or pull request.&lt;/p&gt; 
+&lt;h3&gt;Changelog&lt;/h3&gt; 
+&lt;ul&gt; 
+ &lt;li&gt;2024-05-11: Initial release of the paper and repository.&lt;/li&gt; 
+ &lt;li&gt;2024-06-25: Acceptance of the paper by the 2024 CCF Big Data.&lt;/li&gt; 
+ &lt;li&gt;2024-06-30: Add two benchmarks: DomainRAG and ReEval.&lt;/li&gt; 
+ &lt;li&gt;2024-07-03: Update Arxiv version to v2.&lt;/li&gt; 
+ &lt;li&gt;2024-07-16: Add multiple new benchmarks and research papers to the reference table. Update existing paper links.&lt;/li&gt; 
+ &lt;li&gt;2025-04-21: Add new benchmarks for RAG system.&lt;/li&gt; 
+ &lt;li&gt;2026-05-24: Add KB Arena benchmark (compares 9 retrieval architectures with statistical IR metrics).&lt;/li&gt; 
+&lt;/ul&gt;</description>
+      
+      <media:content url="https://opengraph.githubassets.com/f8332eabe13f29b9735c6da5ae969735c85d46137958e1467663b32bd30d879e/YHPeter/Awesome-RAG-Evaluation" medium="image" />
+      
+    </item>
+    
+    <item>
+      <title>SalamLang/Salam</title>
+      <link>https://github.com/SalamLang/Salam</link>
+      <description>&lt;p&gt;Salam is a general-purpose and systems programming language designed for efficient software development, featuring a built-in domain-specific language. https://www.salamlang.ir&lt;/p&gt;&lt;hr&gt;&lt;div align=&quot;center&quot;&gt; 
+ &lt;p&gt; &lt;img width=&quot;150&quot; src=&quot;https://raw.githubusercontent.com/SalamLang/Salam/main/design/logo/logo-box.svg?sanitize=true&quot; alt=&quot;The Salam Programming Language - زبان برنامه نویسی سلام&quot; /&gt; &lt;/p&gt; 
+ &lt;h1&gt;Salam Programming Language&lt;/h1&gt; 
+ &lt;p&gt;Salam is a general-purpose and systems programming language designed for efficient software development, featuring a built-in &lt;a href=&quot;https://en.wikipedia.org/wiki/Domain-specific_language&quot;&gt;domain-specific language (DSL)&lt;/a&gt;&lt;/p&gt; 
+ &lt;p&gt;&lt;a href=&quot;https://discord.gg/HfY3QHDPdv&quot;&gt;&lt;img src=&quot;https://dcbadge.limes.pink/api/server/https://discord.gg/HfY3QHDPdv&quot; alt=&quot;Discord&quot; /&gt;&lt;/a&gt; &lt;a href=&quot;https://github.com/SalamLang/Salam/releases&quot;&gt;&lt;img src=&quot;https://img.shields.io/github/v/release/salamlang/salam?style=for-the-badge&amp;amp;color=007ACC&quot; alt=&quot;GitHub Release&quot; /&gt;&lt;/a&gt; &lt;a href=&quot;https://github.com/SalamLang/Salam&quot;&gt;&lt;img src=&quot;https://img.shields.io/github/repo-size/salamlang/salam?style=for-the-badge&amp;amp;color=444444&quot; alt=&quot;GitHub repository size&quot; /&gt;&lt;/a&gt;&lt;/p&gt; 
+ &lt;p&gt;&lt;a href=&quot;https://en.salamlang.ir/&quot;&gt;&lt;img src=&quot;https://img.shields.io/badge/Website-English-1A1A1A?style=for-the-badge&amp;amp;labelColor=333333&amp;amp;color=FF5C00&quot; alt=&quot;Website&quot; /&gt;&lt;/a&gt; &lt;a href=&quot;https://www.salamlang.ir/&quot;&gt;&lt;img src=&quot;https://img.shields.io/badge/Website-Persian-1A1A1A?style=for-the-badge&amp;amp;labelColor=333333&amp;amp;color=FF5C00&quot; alt=&quot;Website&quot; /&gt;&lt;/a&gt; &lt;a href=&quot;https://editor.salamlang.ir/&quot;&gt;&lt;img src=&quot;https://img.shields.io/badge/Salam-Playground-1A1A1A?style=for-the-badge&amp;amp;labelColor=333333&amp;amp;color=00FFCC&quot; alt=&quot;Salam Programming Language Playground&quot; /&gt;&lt;/a&gt;&lt;/p&gt; 
+ &lt;p&gt;&lt;a href=&quot;https://trendshift.io/repositories/281016?utm_source=trendshift-badge&amp;amp;utm_medium=badge&amp;amp;utm_campaign=badge-trendshift-281016&quot; target=&quot;_blank&quot; rel=&quot;noopener noreferrer&quot;&gt;&lt;img src=&quot;https://trendshift.io/api/badge/trendshift/repositories/281016/daily?language=TeX&quot; alt=&quot;SalamLang/Salam | Trendshift&quot; width=&quot;250&quot; height=&quot;55&quot; /&gt;&lt;/a&gt;&lt;/p&gt; 
+ &lt;hr /&gt; 
+&lt;/div&gt; 
+&lt;p&gt;&lt;a href=&quot;https://github.com/SalamLang/Salam/actions/workflows/compiler-release.yml&quot;&gt;&lt;img src=&quot;https://github.com/SalamLang/Salam/actions/workflows/compiler-release.yml/badge.svg?sanitize=true&quot; alt=&quot;Compiler - Build &amp;amp; Release&quot; /&gt;&lt;/a&gt; &lt;a href=&quot;https://github.com/SalamLang/Salam/actions/workflows/editor-playground-deploy.yml&quot;&gt;&lt;img src=&quot;https://github.com/SalamLang/Salam/actions/workflows/editor-playground-deploy.yml/badge.svg?sanitize=true&quot; alt=&quot;Editor - Playground (WebAssembly)&quot; /&gt;&lt;/a&gt; &lt;a href=&quot;https://github.com/SalamLang/Salam/actions/workflows/dependabot/dependabot-updates&quot;&gt;&lt;img src=&quot;https://github.com/SalamLang/Salam/actions/workflows/dependabot/dependabot-updates/badge.svg?sanitize=true&quot; alt=&quot;Dependabot Updates&quot; /&gt;&lt;/a&gt; &lt;a href=&quot;https://github.com/SalamLang/Salam/actions/workflows/pages/pages-build-deployment&quot;&gt;&lt;img src=&quot;https://github.com/SalamLang/Salam/actions/workflows/pages/pages-build-deployment/badge.svg?sanitize=true&quot; alt=&quot;GitHub Pages Build Deployment&quot; /&gt;&lt;/a&gt; &lt;a href=&quot;https://marketplace.visualstudio.com/items?itemName=salamlanguage.salam-programming-language&quot;&gt;&lt;img src=&quot;https://vsmarketplacebadges.dev/version/salamlanguage.salam-programming-language.svg?label=VS%20Code%20Marketplace%20Version&quot; alt=&quot;VS Code Marketplace Version&quot; /&gt;&lt;/a&gt; &lt;a href=&quot;https://marketplace.visualstudio.com/items?itemName=salamlanguage.salam-programming-language&quot;&gt;&lt;img src=&quot;https://vsmarketplacebadges.dev/installs/salamlanguage.salam-programming-language.svg?label=VS%20Code%20Marketplace%20Installs&quot; alt=&quot;VS Code Marketplace Installs&quot; /&gt;&lt;/a&gt;&lt;/p&gt; 
+&lt;hr /&gt; 
+&lt;div align=&quot;center&quot;&gt; 
+ &lt;h2&gt;✨ Introducing Salam&lt;/h2&gt; 
+&lt;/div&gt; 
+&lt;p&gt;&lt;strong&gt;Salam Language&lt;/strong&gt;, inspired by the word &lt;em&gt;salam&lt;/em&gt; (سلام), meaning &lt;em&gt;peace&lt;/em&gt;, is engineered for exceptional efficiency, reliability, and modern software development. Designed from the ground up to balance low-level control with developer productivity, Salam eliminates the unnecessary syntactic friction often found in systems engineering. By prioritizing a clean, scannable, and intuitive architecture, it lowers the cognitive barrier to entry, fostering an accessible and inclusive environment for building high-performance software.&lt;/p&gt; 
+&lt;h3&gt;Supported Languages&lt;/h3&gt; 
+&lt;ul&gt; 
+ &lt;li&gt;&lt;strong&gt;English&lt;/strong&gt;: Fully supported and ready for use.&lt;/li&gt; 
+ &lt;li&gt;&lt;strong&gt;Persian (فارسی)&lt;/strong&gt;: Fully supported and ready for use.&lt;/li&gt; 
+&lt;/ul&gt; 
+&lt;h3&gt;Why Choose Salam?&lt;/h3&gt; 
+&lt;ul&gt; 
+ &lt;li&gt;🌍 &lt;strong&gt;Localized for Persian Speakers&lt;/strong&gt;: Write and read code in your native language.&lt;/li&gt; 
+ &lt;li&gt;🧑‍🎓 &lt;strong&gt;Beginner-Friendly&lt;/strong&gt;: Salam makes programming approachable for everyone, including students and new developers.&lt;/li&gt; 
+ &lt;li&gt;💻 &lt;strong&gt;Powerful Tools&lt;/strong&gt;: Easy to use, but with robust capabilities for all your coding needs.&lt;/li&gt; 
+&lt;/ul&gt; 
+&lt;h3&gt;Key Features&lt;/h3&gt; 
+&lt;ul&gt; 
+ &lt;li&gt;✏️ Intuitive scripting and code compilation.&lt;/li&gt; 
+ &lt;li&gt;🚀 Docker support for seamless development.&lt;/li&gt; 
+ &lt;li&gt;🔧 Linting and code checks for best practices.&lt;/li&gt; 
+ &lt;li&gt;🔄 Built-in commands for versioning and updates.&lt;/li&gt; 
+&lt;/ul&gt; 
+&lt;h2&gt;Quick Installing&lt;/h2&gt; 
+&lt;p&gt;&lt;strong&gt;GNU-Linux/Mac:&lt;/strong&gt;&lt;/p&gt; 
+&lt;pre&gt;&lt;code class=&quot;language-bash&quot;&gt;{ curl -fsSL https://raw.githubusercontent.com/SalamLang/Salam/refs/heads/main/install.sh || wget -qO- https://raw.githubusercontent.com/SalamLang/Salam/refs/heads/main/install.sh; } | sh
+&lt;/code&gt;&lt;/pre&gt; 
+&lt;p&gt;The installer detects your OS and architecture and adds Salam to your PATH; open a new terminal afterwards.&lt;/p&gt; 
+&lt;p&gt;&lt;strong&gt;Linux and macOS: building programs needs the system C toolchain&lt;/strong&gt; (a linker and the C library development files). Minimal systems and slim containers often lack it:&lt;/p&gt; 
+&lt;table&gt; 
+ &lt;thead&gt; 
+  &lt;tr&gt; 
+   &lt;th&gt;System&lt;/th&gt; 
+   &lt;th&gt;Install&lt;/th&gt; 
+  &lt;/tr&gt; 
+ &lt;/thead&gt; 
+ &lt;tbody&gt; 
+  &lt;tr&gt; 
+   &lt;td&gt;Debian, Ubuntu&lt;/td&gt; 
+   &lt;td&gt;&lt;code&gt;apt install gcc libc6-dev&lt;/code&gt;&lt;/td&gt; 
+  &lt;/tr&gt; 
+  &lt;tr&gt; 
+   &lt;td&gt;Fedora, RHEL&lt;/td&gt; 
+   &lt;td&gt;&lt;code&gt;dnf install gcc glibc-devel&lt;/code&gt;&lt;/td&gt; 
+  &lt;/tr&gt; 
+  &lt;tr&gt; 
+   &lt;td&gt;Arch Linux&lt;/td&gt; 
+   &lt;td&gt;&lt;code&gt;pacman -S gcc&lt;/code&gt;&lt;/td&gt; 
+  &lt;/tr&gt; 
+  &lt;tr&gt; 
+   &lt;td&gt;openSUSE&lt;/td&gt; 
+   &lt;td&gt;&lt;code&gt;zypper install gcc glibc-devel&lt;/code&gt;&lt;/td&gt; 
+  &lt;/tr&gt; 
+  &lt;tr&gt; 
+   &lt;td&gt;Alpine&lt;/td&gt; 
+   &lt;td&gt;&lt;code&gt;apk add build-base&lt;/code&gt;&lt;/td&gt; 
+  &lt;/tr&gt; 
+  &lt;tr&gt; 
+   &lt;td&gt;macOS&lt;/td&gt; 
+   &lt;td&gt;&lt;code&gt;xcode-select --install&lt;/code&gt;&lt;/td&gt; 
+  &lt;/tr&gt; 
+ &lt;/tbody&gt; 
+&lt;/table&gt; 
+&lt;p&gt;Options go after &lt;code&gt;sh -s --&lt;/code&gt;, for example &lt;code&gt;... | sh -s -- --dir ./bin --version 0.7.4&lt;/code&gt;. The shell installer takes &lt;code&gt;--dir DIR&lt;/code&gt;, &lt;code&gt;--version X.Y.Z&lt;/code&gt;, &lt;code&gt;--os NAME&lt;/code&gt;, &lt;code&gt;--arch NAME&lt;/code&gt;, &lt;code&gt;--platform NAME&lt;/code&gt;, &lt;code&gt;--no-modify-path&lt;/code&gt;, &lt;code&gt;--no-color&lt;/code&gt; and &lt;code&gt;--help&lt;/code&gt;; run it with &lt;code&gt;--help&lt;/code&gt; for the full list.&lt;/p&gt; 
+&lt;p&gt;&lt;strong&gt;Downloads from Iran and other restricted networks.&lt;/strong&gt; Where &lt;a href=&quot;http://github.com&quot;&gt;github.com&lt;/a&gt; or &lt;a href=&quot;http://release-assets.githubusercontent.com&quot;&gt;release-assets.githubusercontent.com&lt;/a&gt; time out, nothing needs to be configured: the installers, &lt;code&gt;salam upgrade&lt;/code&gt; and &lt;code&gt;salam upgrade-std&lt;/code&gt; try the mirror at &lt;code&gt;https://cdn.salamlang.ir/releases/&lt;/code&gt; first (about 8 seconds to connect, no long stall) and fall back to the same file on GitHub on any failure: a timeout, DNS, TLS, a missing file, or a wrong size or checksum. The mirror copies GitHub&#39;s names, so &lt;code&gt;https://github.com/SalamLang/Salam/releases/download/&amp;lt;tag&amp;gt;/&amp;lt;asset&amp;gt;&lt;/code&gt; is &lt;code&gt;https://cdn.salamlang.ir/releases/&amp;lt;tag&amp;gt;/&amp;lt;asset&amp;gt;&lt;/code&gt;, the newest release is the one line in &lt;code&gt;https://cdn.salamlang.ir/releases/latest&lt;/code&gt;, and &lt;code&gt;releases/index.json&lt;/code&gt; lists tags, assets, sizes and sha256 values. The mirror is served by the Salam project, not by GitHub; the trust model is HTTPS plus the published &lt;code&gt;.sha256&lt;/code&gt; file beside every asset (the installers reject a mirror copy that does not match it and fetch from GitHub instead). New releases reach the mirror within about 15 minutes. &lt;code&gt;SALAM_NO_CDN=1&lt;/code&gt; turns the mirror off and &lt;code&gt;SALAM_CDN=https://other.example&lt;/code&gt; points at another one (only https is accepted, never plain http; an empty &lt;code&gt;SALAM_CDN&lt;/code&gt; also turns it off; on Windows use &lt;code&gt;SALAM_CDN=off&lt;/code&gt;). Not mirrored: Linux distribution and package-manager channels, &lt;code&gt;salam add&lt;/code&gt; / &lt;code&gt;salam install&lt;/code&gt; packages from other repositories (those come from their own hosts), and the installer script itself on the first line above, which is fetched from &lt;a href=&quot;http://raw.githubusercontent.com&quot;&gt;raw.githubusercontent.com&lt;/a&gt;. Where that is blocked too, fetch &lt;code&gt;https://cdn.salamlang.ir/install.sh&lt;/code&gt; (or &lt;code&gt;install.ps1&lt;/code&gt;) instead.&lt;/p&gt; 
+&lt;p&gt;&lt;strong&gt;Windows&lt;/strong&gt; (Command Prompt or PowerShell, the same line works in both):&lt;/p&gt; 
+&lt;pre&gt;&lt;code class=&quot;language-bat&quot;&gt;powershell -NoProfile -ExecutionPolicy Bypass -Command &quot;irm https://raw.githubusercontent.com/SalamLang/Salam/refs/heads/main/install.ps1 | iex&quot;
+&lt;/code&gt;&lt;/pre&gt; 
+&lt;blockquote&gt; 
+ &lt;p&gt;Got &lt;code&gt;Could not create SSL/TLS secure channel&lt;/code&gt;? That&#39;s PowerShell&#39;s default protocol list missing TLS 1.2, common on older Windows Server builds. Enable it as part of the command:&lt;/p&gt; 
+ &lt;pre&gt;&lt;code class=&quot;language-bat&quot;&gt;powershell -NoProfile -ExecutionPolicy Bypass -Command &quot;[Net.ServicePointManager]::SecurityProtocol = 3072; irm https://raw.githubusercontent.com/SalamLang/Salam/refs/heads/main/install.ps1 | iex&quot;
+&lt;/code&gt;&lt;/pre&gt; 
+ &lt;p&gt;Still failing? Skip PowerShell&#39;s downloader and use the &lt;code&gt;cmd.exe&lt;/code&gt; installer below - it goes through Windows&#39; own &lt;code&gt;curl.exe&lt;/code&gt;/&lt;code&gt;certutil&lt;/code&gt;, which negotiate TLS independently of .NET.&lt;/p&gt; 
+&lt;/blockquote&gt; 
+&lt;p&gt;To pass options, run the fetched script as a script block instead of piping it - a bare &lt;code&gt;irm ... 0.7.4 | iex&lt;/code&gt; does not work, since that &quot;0.7.4&quot; is parsed as an argument to &lt;code&gt;Invoke-RestMethod&lt;/code&gt;, not to the installer:&lt;/p&gt; 
+&lt;pre&gt;&lt;code class=&quot;language-bat&quot;&gt;powershell -NoProfile -ExecutionPolicy Bypass -Command &quot;&amp;amp; ([scriptblock]::Create((irm https://raw.githubusercontent.com/SalamLang/Salam/refs/heads/main/install.ps1))) --dir C:\Tools\Salam --version 0.7.4&quot;
+&lt;/code&gt;&lt;/pre&gt; 
+&lt;p&gt;Or set the matching environment variable first, in PowerShell with &lt;code&gt;$env:SALAM_VERSION = &quot;0.7.4&quot;&lt;/code&gt; or in Command Prompt with &lt;code&gt;set SALAM_VERSION=0.7.4&lt;/code&gt;, and then run the plain command above.&lt;/p&gt; 
+&lt;p&gt;Or from &lt;code&gt;cmd.exe&lt;/code&gt;:&lt;/p&gt; 
+&lt;pre&gt;&lt;code class=&quot;language-bat&quot;&gt;curl -fsSLo &quot;%TEMP%\salam-install.bat&quot; https://raw.githubusercontent.com/SalamLang/Salam/refs/heads/main/install.bat &amp;amp;&amp;amp; &quot;%TEMP%\salam-install.bat&quot; --version 0.7.4
+&lt;/code&gt;&lt;/pre&gt; 
+&lt;h2&gt;🧩 Editor Support&lt;/h2&gt; 
+&lt;h3&gt;&lt;a href=&quot;https://code.visualstudio.com/&quot;&gt;Visual Studio Code&lt;/a&gt;&lt;/h3&gt; 
+&lt;p&gt;Install the official Salam Language extension from the &lt;a href=&quot;https://marketplace.visualstudio.com/&quot;&gt;Visual Studio Code Marketplace&lt;/a&gt; for syntax highlighting and language support.&lt;/p&gt; 
+&lt;p&gt;&lt;a href=&quot;https://marketplace.visualstudio.com/items?itemName=salamlanguage.salam-programming-language&quot;&gt;&lt;img src=&quot;https://vsmarketplacebadges.dev/version/salamlanguage.salam-programming-language.svg?label=Install%20on%20VS%20Code&quot; alt=&quot;Install on VS Code&quot; /&gt;&lt;/a&gt;&lt;/p&gt; 
+&lt;h3&gt;Everything else&lt;/h3&gt; 
+&lt;p&gt;&lt;a href=&quot;https://raw.githubusercontent.com/SalamLang/Salam/main/extensions/&quot;&gt;&lt;code&gt;extensions/&lt;/code&gt;&lt;/a&gt; has integrations for eleven editors, each with its own installation instructions:&lt;/p&gt; 
+&lt;table&gt; 
+ &lt;thead&gt; 
+  &lt;tr&gt; 
+   &lt;th&gt;&lt;/th&gt; 
+   &lt;th&gt;&lt;/th&gt; 
+   &lt;th&gt;&lt;/th&gt; 
+  &lt;/tr&gt; 
+ &lt;/thead&gt; 
+ &lt;tbody&gt; 
+  &lt;tr&gt; 
+   &lt;td&gt;&lt;a href=&quot;https://raw.githubusercontent.com/SalamLang/Salam/main/extensions/vscode&quot;&gt;VS Code&lt;/a&gt;&lt;/td&gt; 
+   &lt;td&gt;&lt;a href=&quot;https://raw.githubusercontent.com/SalamLang/Salam/main/extensions/vim&quot;&gt;Vim &amp;amp; Neovim&lt;/a&gt;&lt;/td&gt; 
+   &lt;td&gt;&lt;a href=&quot;https://raw.githubusercontent.com/SalamLang/Salam/main/extensions/sublime&quot;&gt;Sublime Text&lt;/a&gt;&lt;/td&gt; 
+  &lt;/tr&gt; 
+  &lt;tr&gt; 
+   &lt;td&gt;&lt;a href=&quot;https://raw.githubusercontent.com/SalamLang/Salam/main/extensions/emacs&quot;&gt;Emacs&lt;/a&gt;&lt;/td&gt; 
+   &lt;td&gt;&lt;a href=&quot;https://raw.githubusercontent.com/SalamLang/Salam/main/extensions/jetbrains&quot;&gt;JetBrains IDEs&lt;/a&gt;&lt;/td&gt; 
+   &lt;td&gt;&lt;a href=&quot;https://raw.githubusercontent.com/SalamLang/Salam/main/extensions/kate&quot;&gt;Kate &amp;amp; KDevelop&lt;/a&gt;&lt;/td&gt; 
+  &lt;/tr&gt; 
+  &lt;tr&gt; 
+   &lt;td&gt;&lt;a href=&quot;https://raw.githubusercontent.com/SalamLang/Salam/main/extensions/geany&quot;&gt;Geany&lt;/a&gt;&lt;/td&gt; 
+   &lt;td&gt;&lt;a href=&quot;https://raw.githubusercontent.com/SalamLang/Salam/main/extensions/gtksourceview&quot;&gt;gedit &amp;amp; GNOME&lt;/a&gt;&lt;/td&gt; 
+   &lt;td&gt;&lt;a href=&quot;https://raw.githubusercontent.com/SalamLang/Salam/main/extensions/notepadpp&quot;&gt;Notepad++&lt;/a&gt;&lt;/td&gt; 
+  &lt;/tr&gt; 
+  &lt;tr&gt; 
+   &lt;td&gt;&lt;a href=&quot;https://raw.githubusercontent.com/SalamLang/Salam/main/extensions/nano&quot;&gt;GNU nano&lt;/a&gt;&lt;/td&gt; 
+   &lt;td&gt;&lt;a href=&quot;https://raw.githubusercontent.com/SalamLang/Salam/main/extensions/micro&quot;&gt;micro&lt;/a&gt;&lt;/td&gt; 
+   &lt;td&gt;&lt;/td&gt; 
+  &lt;/tr&gt; 
+ &lt;/tbody&gt; 
+&lt;/table&gt; 
+&lt;p&gt;All of them highlight the English and Persian keyword packs, and the word lists are generated from the compiler&#39;s own tables so they cannot drift. The richer plugins also run, build, check and format through the compiler.&lt;/p&gt; 
+&lt;h2&gt;🚇 Built with Salam&lt;/h2&gt; 
+&lt;p&gt;&lt;a href=&quot;https://github.com/BaseMax/salam-ssh-tunnel&quot;&gt;&lt;strong&gt;Salam Tunnel&lt;/strong&gt;&lt;/a&gt; is a desktop app written entirely in Salam. It routes a whole computer through an SSH server with one button, and draws its window with the page language. It is a larger example of native UI, background work, processes and the &lt;code&gt;std/net&lt;/code&gt; packages.&lt;/p&gt; 
+&lt;h2&gt;🛠️ The Compiler (&lt;code&gt;salam&lt;/code&gt;)&lt;/h2&gt; 
+&lt;p&gt;Salam is statically typed and compiled. It has &lt;strong&gt;five generators&lt;/strong&gt;, each one a different way to run the same &lt;strong&gt;general&lt;/strong&gt; language. Four of them produce a native executable or another target, and the fifth runs the program directly. Embedded &lt;strong&gt;&lt;code&gt;page:&lt;/code&gt;&lt;/strong&gt; blocks compile to HTML/CSS/JS.&lt;/p&gt; 
+&lt;table&gt; 
+ &lt;thead&gt; 
+  &lt;tr&gt; 
+   &lt;th&gt;Generator&lt;/th&gt; 
+   &lt;th&gt;Flag or command&lt;/th&gt; 
+   &lt;th&gt;How it works&lt;/th&gt; 
+  &lt;/tr&gt; 
+ &lt;/thead&gt; 
+ &lt;tbody&gt; 
+  &lt;tr&gt; 
+   &lt;td&gt;LLVM&lt;/td&gt; 
+   &lt;td&gt;&lt;code&gt;--backend=llvm&lt;/code&gt;, &lt;code&gt;salam llvm --jit&lt;/code&gt;&lt;/td&gt; 
+   &lt;td&gt;LLVM IR, optimized and linked in-process when the compiler has LLVM linked in. &lt;code&gt;--jit&lt;/code&gt; runs that IR at once through &lt;code&gt;lli&lt;/code&gt;, with no artifact&lt;/td&gt; 
+  &lt;/tr&gt; 
+  &lt;tr&gt; 
+   &lt;td&gt;C&lt;/td&gt; 
+   &lt;td&gt;&lt;code&gt;--backend=c&lt;/code&gt;&lt;/td&gt; 
+   &lt;td&gt;C source handed to a C compiler (the first of &lt;code&gt;clang&lt;/code&gt;, &lt;code&gt;gcc&lt;/code&gt;, &lt;code&gt;tcc&lt;/code&gt; or &lt;code&gt;cc&lt;/code&gt; it finds, a bundled one before the system one, or any &lt;code&gt;--cc=PATH&lt;/code&gt;)&lt;/td&gt; 
+  &lt;/tr&gt; 
+  &lt;tr&gt; 
+   &lt;td&gt;Native&lt;/td&gt; 
+   &lt;td&gt;&lt;code&gt;--backend=native&lt;/code&gt;&lt;/td&gt; 
+   &lt;td&gt;the compiler&#39;s own code generator writes the machine code and the object file, and its own linker links them (see below)&lt;/td&gt; 
+  &lt;/tr&gt; 
+  &lt;tr&gt; 
+   &lt;td&gt;JavaScript&lt;/td&gt; 
+   &lt;td&gt;&lt;code&gt;salam build --platform=js&lt;/code&gt;&lt;/td&gt; 
+   &lt;td&gt;browser-ready JavaScript, or one self-contained &lt;code&gt;.html&lt;/code&gt; page when the output name ends in &lt;code&gt;.html&lt;/code&gt;&lt;/td&gt; 
+  &lt;/tr&gt; 
+  &lt;tr&gt; 
+   &lt;td&gt;Interpreter&lt;/td&gt; 
+   &lt;td&gt;&lt;code&gt;salam run --backend=vm&lt;/code&gt; or &lt;code&gt;tree&lt;/code&gt;&lt;/td&gt; 
+   &lt;td&gt;a bytecode VM with a garbage collector (&lt;code&gt;vm&lt;/code&gt;) or the older tree walker (&lt;code&gt;tree&lt;/code&gt;), no C toolchain needed; only &lt;code&gt;salam run&lt;/code&gt; interprets&lt;/td&gt; 
+  &lt;/tr&gt; 
+ &lt;/tbody&gt; 
+&lt;/table&gt; 
+&lt;p&gt;With no &lt;code&gt;--backend&lt;/code&gt;, the compiler uses the native backend on a Windows on Arm host, LLVM when it has LLVM linked in (the release builds for Linux, macOS and Windows x86-64 do), and the C backend otherwise. &lt;code&gt;--cc=PATH&lt;/code&gt; implies the C backend.&lt;/p&gt; 
+&lt;p&gt;Salam is implemented in Salam. The compiler, the standard library and the tooling are written in Salam and built by Salam itself, so Salam is designed, implemented and powered by Salam.&lt;/p&gt; 
+&lt;h3&gt;Build&lt;/h3&gt; 
+&lt;p&gt;The compiler is written in Salam and lives in &lt;a href=&quot;https://raw.githubusercontent.com/SalamLang/Salam/main/compiler/&quot;&gt;&lt;code&gt;compiler/&lt;/code&gt;&lt;/a&gt;, with the standard library in &lt;a href=&quot;https://raw.githubusercontent.com/SalamLang/Salam/main/std/&quot;&gt;&lt;code&gt;std/&lt;/code&gt;&lt;/a&gt;. Building it needs an existing &lt;code&gt;salam&lt;/code&gt; (a release from the installer above is enough) as the seed:&lt;/p&gt; 
+&lt;pre&gt;&lt;code class=&quot;language-sh&quot;&gt;sh tools/bash/build-selfhost.sh                    # seed: the salam on PATH  -&amp;gt;  ./salam
+sh tools/bash/build-selfhost.sh --seed=/path/to/salam --output=/tmp/salam
+sh compiler/tools/bash/bootstrap.sh &quot;$(command -v salam)&quot;   # three stages and a fixpoint check, in build/selfhost
+&lt;/code&gt;&lt;/pre&gt; 
+&lt;p&gt;&lt;code&gt;build-selfhost.sh&lt;/code&gt; writes &lt;code&gt;salam&lt;/code&gt; into the current directory and points the build at this checkout&#39;s &lt;code&gt;std/&lt;/code&gt;. The result has no LLVM linked in, so it defaults to the native backend on x86-64 and AArch64 (C elsewhere). To link LLVM in, build &lt;code&gt;libsalam_llvm.a&lt;/code&gt; with &lt;code&gt;std/llvm/native/build.sh&lt;/code&gt; and pass its directory as &lt;code&gt;--llvm=DIR&lt;/code&gt;; &lt;code&gt;.github/workflows/compiler-release.yml&lt;/code&gt; has the full release recipe, sysroots included.&lt;/p&gt; 
+&lt;h3&gt;Usage&lt;/h3&gt; 
+&lt;pre&gt;&lt;code class=&quot;language-sh&quot;&gt;# general language -&amp;gt; native executable
+salam build app.salam                          # -&amp;gt; app (app.exe on Windows)
+salam build app.salam --output=myapp           # then ./myapp
+salam run app.salam                            # build and run, keep nothing
+salam run app.salam -- one two                 # arguments after -- go to the program
+salam run app.salam --backend=vm             # run with the interpreter, no C toolchain
+salam build app.salam --backend=c --emit-c     # write the generated C and stop
+salam obj app.salam                            # compile to an object file only
+
+# type-check without building (exit 1 on errors; --error-format=json for tools)
+salam check app.salam
+
+# run the tests (*_test.salam files, test_ functions)
+salam test
+
+# inspect any stage (general or page)
+salam inspect app.salam --emit-tokens | --emit-ast | --emit-symbol
+salam inspect app.salam --log-level=trace
+salam build app.salam -DDEBUG                  # conditional-compilation flag
+
+# format source in place
+salam format app.salam                         # reformat one file
+salam format                                   # reformat every .salam under the cwd, recursively
+salam format compiler/ tests/                  # reformat given files and/or directories
+salam format --check                           # report files that need formatting (exit 1 if any)
+salam format app.salam --tabs                  # indent with tabs (convert spaces to tabs)
+salam format compiler/ --indent=2              # indent with 2 spaces per level
+salam format page.salam --lang=fa              # Persian source
+
+# REPLs
+salam cli       # general
+salam page      # page DSL
+&lt;/code&gt;&lt;/pre&gt; 
+&lt;p&gt;&lt;code&gt;salam help&lt;/code&gt; lists every command and option.&lt;/p&gt; 
+&lt;p&gt;Hello, World:&lt;/p&gt; 
+&lt;pre&gt;&lt;code class=&quot;language-salam&quot;&gt;func main:
+    println &quot;Hello, World!&quot;
+end
+&lt;/code&gt;&lt;/pre&gt; 
+&lt;h3&gt;New projects&lt;/h3&gt; 
+&lt;p&gt;&lt;code&gt;salam new NAME&lt;/code&gt; makes a folder with &lt;code&gt;main.salam&lt;/code&gt;, &lt;code&gt;salam.toml&lt;/code&gt; and a &lt;code&gt;.gitignore&lt;/code&gt;; &lt;code&gt;salam new NAME --desktop&lt;/code&gt; makes a desktop app with a web interface (see &lt;a href=&quot;https://raw.githubusercontent.com/SalamLang/Salam/main/docs/DESKTOP.md&quot;&gt;docs/DESKTOP.md&lt;/a&gt;). &lt;code&gt;salam init [DIR]&lt;/code&gt; writes a project into DIR (the current folder by default) when it is empty; &lt;code&gt;.git&lt;/code&gt;, &lt;code&gt;.gitignore&lt;/code&gt;, &lt;code&gt;.DS_Store&lt;/code&gt;, &lt;code&gt;README*&lt;/code&gt; and &lt;code&gt;LICENSE*&lt;/code&gt; (the last two in any letter case) do not count, and an existing file is kept. When it holds any other file or folder, the project goes into a new subfolder named after the project. In a terminal &lt;code&gt;init&lt;/code&gt; asks for the name, a description, the type (&lt;code&gt;cli&lt;/code&gt;, &lt;code&gt;http&lt;/code&gt; or &lt;code&gt;dsl&lt;/code&gt;, the page language), the platforms, the design system (&lt;code&gt;shadcn&lt;/code&gt; or &lt;code&gt;none&lt;/code&gt;) and the web mode (&lt;code&gt;page&lt;/code&gt;, &lt;code&gt;spa&lt;/code&gt; or &lt;code&gt;ssr&lt;/code&gt;), shows a summary and writes a starter project with a readme; the answers go into &lt;code&gt;[project]&lt;/code&gt; and &lt;code&gt;[design]&lt;/code&gt; in &lt;code&gt;salam.toml&lt;/code&gt;. The flags &lt;code&gt;--name=&lt;/code&gt;, &lt;code&gt;--description=&lt;/code&gt;, &lt;code&gt;--type=&lt;/code&gt;, &lt;code&gt;--platforms=a,b|all&lt;/code&gt;, &lt;code&gt;--design=&lt;/code&gt; and &lt;code&gt;--web=&lt;/code&gt; answer questions up front, and &lt;code&gt;-y&lt;/code&gt; accepts the defaults, so scripts never wait for input. &lt;code&gt;--lang=fa&lt;/code&gt; writes a Persian project.&lt;/p&gt; 
+&lt;pre&gt;&lt;code class=&quot;language-sh&quot;&gt;salam new hello                                # hello/main.salam, hello/salam.toml
+cd hello &amp;amp;&amp;amp; salam run
+salam init -y --type=dsl --platforms=web,linux # a page project in the current folder
+&lt;/code&gt;&lt;/pre&gt; 
+&lt;h3&gt;Building for web, mobile and desktop&lt;/h3&gt; 
+&lt;p&gt;One &lt;code&gt;page:&lt;/code&gt; program targets every platform. &lt;code&gt;salam build&lt;/code&gt; and &lt;code&gt;salam run&lt;/code&gt; take &lt;code&gt;--platform=web|js|android|ios|linux|macos|windows&lt;/code&gt;, and &lt;code&gt;salam build&lt;/code&gt; also &lt;code&gt;--platform=all&lt;/code&gt; for every platform a project lists in &lt;code&gt;salam.toml&lt;/code&gt;. &lt;code&gt;--arch=x86_64|aarch64|i686|arm|riscv64&lt;/code&gt; picks the CPU for Linux, macOS and windows; &lt;code&gt;--target=TRIPLE&lt;/code&gt; spells the whole target out and wins over both.&lt;/p&gt; 
+&lt;pre&gt;&lt;code class=&quot;language-sh&quot;&gt;salam build page.salam --platform=web          # page.html (+ page.css/.js when needed)
+salam build page.salam --platform=web --inline # one self-contained page.html
+salam build . --platform=web                   # every page in the folder, one shared style.css
+salam run --platform=web                       # serve the project, reload the browser on every save
+salam build app.salam --platform=js            # app.js (app.html with -o app.html)
+salam build --platform=android                 # build/android (needs the Android SDK, NDK and a JDK)
+salam build --platform=ios                     # build/ios (needs a Mac with Xcode)
+salam build --platform=linux --arch=aarch64    # static Linux executable for another CPU
+salam run --platform=macos                     # on a Mac: open a page project in a native window
+salam build --platform=all                     # every platform listed in salam.toml
+&lt;/code&gt;&lt;/pre&gt; 
+&lt;p&gt;With no &lt;code&gt;--platform&lt;/code&gt;, a project made by &lt;code&gt;salam init --type=dsl&lt;/code&gt; builds the first platform it lists, and &lt;code&gt;salam run&lt;/code&gt; serves &lt;code&gt;web&lt;/code&gt; when it is listed. The old commands &lt;code&gt;salam js&lt;/code&gt;, &lt;code&gt;salam web&lt;/code&gt;, &lt;code&gt;salam page build&lt;/code&gt; and &lt;code&gt;salam app&lt;/code&gt; are gone. Options for the Android and iOS app builder go after &lt;code&gt;--&lt;/code&gt;, for example &lt;code&gt;salam build --platform=android app.salam -o out -- --abi x86_64&lt;/code&gt;. See &lt;a href=&quot;https://raw.githubusercontent.com/SalamLang/Salam/main/docs/MOBILE.md&quot;&gt;docs/MOBILE.md&lt;/a&gt;, &lt;a href=&quot;https://raw.githubusercontent.com/SalamLang/Salam/main/docs/DESKTOP.md&quot;&gt;docs/DESKTOP.md&lt;/a&gt; and &lt;a href=&quot;https://raw.githubusercontent.com/SalamLang/Salam/main/docs/GETTING_STARTED.md&quot;&gt;docs/GETTING_STARTED.md&lt;/a&gt;. The defaults for the design, the installers, the Windows executable and the phone apps live in &lt;code&gt;salam.toml&lt;/code&gt;; every key is listed in &lt;a href=&quot;https://raw.githubusercontent.com/SalamLang/Salam/main/docs/PROJECT_FILE.md&quot;&gt;docs/PROJECT_FILE.md&lt;/a&gt;.&lt;/p&gt; 
+&lt;h3&gt;Packages&lt;/h3&gt; 
+&lt;p&gt;The standard library ships with the compiler (&lt;code&gt;import net.http&lt;/code&gt;, &lt;code&gt;import encoding.json&lt;/code&gt;) and needs no install. Other packages are GitHub repositories recorded in &lt;code&gt;salam.toml&lt;/code&gt; and &lt;code&gt;salam.lock&lt;/code&gt;:&lt;/p&gt; 
+&lt;pre&gt;&lt;code class=&quot;language-sh&quot;&gt;salam search json                              # standard library and registry
+salam add github.com/owner/repo                # newest release; or ...@v1.2.0
+salam update                                   # newest releases with the same major version
+salam deps                                     # download and verify what salam.lock lists
+salam remove github.com/owner/repo
+salam install github.com/owner/repo            # build a program into ~/.salam/bin
+&lt;/code&gt;&lt;/pre&gt; 
+&lt;p&gt;See &lt;a href=&quot;https://raw.githubusercontent.com/SalamLang/Salam/main/docs/PACKAGES.md&quot;&gt;docs/PACKAGES.md&lt;/a&gt;. &lt;code&gt;salam upgrade&lt;/code&gt; updates the compiler, the standard library and the bundled tools to the newest release.&lt;/p&gt; 
+&lt;h3&gt;Editor support&lt;/h3&gt; 
+&lt;p&gt;&lt;code&gt;salam lsp&lt;/code&gt; is a language server on stdin and stdout (diagnostics, hover, completion, go to definition, rename, formatting and quick fixes); the editor plugins under &lt;a href=&quot;https://raw.githubusercontent.com/SalamLang/Salam/main/extensions/&quot;&gt;&lt;code&gt;extensions/&lt;/code&gt;&lt;/a&gt; start it, and &lt;a href=&quot;https://raw.githubusercontent.com/SalamLang/Salam/main/docs/LSP.md&quot;&gt;docs/LSP.md&lt;/a&gt; lists what it covers. &lt;code&gt;salam dap&lt;/code&gt; is the debug adapter behind F5 in Visual Studio Code.&lt;/p&gt; 
+&lt;h3&gt;Cross-compilation&lt;/h3&gt; 
+&lt;p&gt;Pass a full target triple with &lt;code&gt;--target=&amp;lt;triple&amp;gt;&lt;/code&gt; to &lt;code&gt;build&lt;/code&gt; or &lt;code&gt;obj&lt;/code&gt;. A &lt;code&gt;--target&lt;/code&gt; build goes through the LLVM backend, or through the native backend with &lt;code&gt;--backend=native&lt;/code&gt;. The output name follows the target&#39;s conventions (&lt;code&gt;.exe&lt;/code&gt; for Windows, &lt;code&gt;.obj&lt;/code&gt; for MSVC objects, none for ELF), and &lt;code&gt;--output&lt;/code&gt; overrides it as usual, except that a Windows target still gets &lt;code&gt;.exe&lt;/code&gt; appended to a name that lacks it, so the binary stays launchable there.&lt;/p&gt; 
+&lt;pre&gt;&lt;code class=&quot;language-sh&quot;&gt;# Windows executable from Linux (MinGW target)
+salam build main.salam --target=x86_64-w64-windows-gnu --output=app.exe
+
+# static Linux executables for other architectures
+salam build main.salam --target=aarch64-linux-musl
+salam build main.salam --target=arm-linux-musleabihf
+
+# WebAssembly (WASI)
+salam build main.salam --target=wasm32-wasi --output=app.wasm
+
+# a target-specific object file
+salam obj main.salam --target=x86_64-pc-windows-msvc      # -&amp;gt; main.obj
+&lt;/code&gt;&lt;/pre&gt; 
+&lt;p&gt;The target is fully wired through the pipeline: the OS/arch predefined macros (&lt;code&gt;SALAM_OS_WINDOWS&lt;/code&gt;, &lt;code&gt;SALAM_ARCH_X64&lt;/code&gt;, …) describe the &lt;strong&gt;target&lt;/strong&gt;, so &lt;code&gt;if SALAM_OS_WINDOWS:&lt;/code&gt; selects the right branch, and &lt;code&gt;link dynamic|static| framework &quot;...&quot;&lt;/code&gt; directives are passed to the cross-linker (e.g. &lt;code&gt;link dynamic &quot;user32&quot;&lt;/code&gt; → &lt;code&gt;-luser32&lt;/code&gt;).&lt;/p&gt; 
+&lt;p&gt;&lt;strong&gt;Prerequisites.&lt;/strong&gt; The Linux x86-64 release compiler has LLVM, LLD and sysroots linked in (musl for x86-64, aarch64, i686 and armhf, MinGW-w64 for x86-64 and i686, and wasm32-wasi), so cross-compiling to those targets needs nothing else installed; the Windows x86-64 one also embeds LLVM, LLD and MinGW-w64 and musl sysroots. A compiler without LLVM drives the system toolchain instead: &lt;code&gt;clang&lt;/code&gt;/&lt;code&gt;llc&lt;/code&gt; 22, &lt;code&gt;lld&lt;/code&gt;, and a &lt;strong&gt;sysroot&lt;/strong&gt; (the target&#39;s CRT, system import libraries and headers):&lt;/p&gt; 
+&lt;pre&gt;&lt;code class=&quot;language-sh&quot;&gt;sudo apt install clang lld llvm        # toolchain (or an official LLVM release)
+&lt;/code&gt;&lt;/pre&gt; 
+&lt;p&gt;Sysroots are found in &lt;code&gt;$SALAM_SYSROOTS&lt;/code&gt;, then in a &lt;code&gt;sysroots/&lt;/code&gt; directory next to the compiler or its standard library (or &lt;code&gt;../share/salam/sysroots&lt;/code&gt;, &lt;code&gt;../lib/salam/sysroots&lt;/code&gt;). They are named by toolchain, not by the raw triple: &lt;code&gt;&amp;lt;arch&amp;gt;-w64-mingw32/&lt;/code&gt; for &lt;code&gt;*-windows-gnu&lt;/code&gt; (e.g. &lt;code&gt;x86_64-w64-mingw32/&lt;/code&gt;) and &lt;code&gt;&amp;lt;arch&amp;gt;-linux-musl/&lt;/code&gt; for &lt;code&gt;*-linux-musl&lt;/code&gt; (e.g. &lt;code&gt;x86_64-linux-musl/&lt;/code&gt;). &lt;code&gt;tools/bash/stage-sysroots.sh --out=DIR&lt;/code&gt; stages them from installed MinGW and musl packages.&lt;/p&gt; 
+&lt;blockquote&gt; 
+ &lt;p&gt;&lt;strong&gt;MSVC / macOS targets.&lt;/strong&gt; Automatic sysroot discovery handles MinGW (&lt;code&gt;*-windows-gnu&lt;/code&gt;) and musl (&lt;code&gt;*-linux-musl&lt;/code&gt;). Microsoft&#39;s and Apple&#39;s SDKs are not redistributable, so for &lt;code&gt;*-windows-msvc&lt;/code&gt; you supply a sysroot yourself (e.g. &lt;a href=&quot;https://github.com/Jake-Shadle/xwin&quot;&gt;&lt;code&gt;xwin&lt;/code&gt;&lt;/a&gt;) and drive &lt;code&gt;clang&lt;/code&gt; through &lt;code&gt;salam llvm&lt;/code&gt;. On Linux, prefer the &lt;code&gt;-windows-gnu&lt;/code&gt; (MinGW) triple. For macOS, &lt;code&gt;--backend=native&lt;/code&gt; writes Mach-O for &lt;code&gt;x86_64-apple-macos&lt;/code&gt; and &lt;code&gt;arm64-apple-macos&lt;/code&gt; and links it with the built-in linker, with or without an SDK; see &lt;a href=&quot;https://raw.githubusercontent.com/SalamLang/Salam/main/docs/NATIVE_LINKER.md&quot;&gt;docs/NATIVE_LINKER.md&lt;/a&gt;.&lt;/p&gt; 
+&lt;/blockquote&gt; 
+&lt;h3&gt;Bare-metal kernels&lt;/h3&gt; 
+&lt;p&gt;A &lt;code&gt;*-none&lt;/code&gt; or &lt;code&gt;*-salamos*&lt;/code&gt; target builds without an operating system: no libc, no crt files and no syscalls. The compiler links its small freestanding runtime and accepts a boot stub and a linker script:&lt;/p&gt; 
+&lt;pre&gt;&lt;code class=&quot;language-sh&quot;&gt;salam build kernel.salam --target=i686-unknown-none \
+    --entry=_start --linker-script=linker.ld \
+    --link-object=boot.o --output=kernel.elf
+&lt;/code&gt;&lt;/pre&gt; 
+&lt;p&gt;&lt;code&gt;println&lt;/code&gt; still works through COM1, the VGA text buffer and the QEMU debug console, and &lt;code&gt;std/baremetal&lt;/code&gt; adds port I/O, &lt;code&gt;Halt&lt;/code&gt;, &lt;code&gt;Panic&lt;/code&gt;, direct VGA writes and a heap. &lt;code&gt;tests/kernel/&lt;/code&gt; is a complete bootable Multiboot example; see &lt;a href=&quot;https://raw.githubusercontent.com/SalamLang/Salam/main/docs/FREESTANDING.md&quot;&gt;docs/FREESTANDING.md&lt;/a&gt;.&lt;/p&gt; 
+&lt;h3&gt;Native code generator and linker&lt;/h3&gt; 
+&lt;p&gt;&lt;code&gt;--backend=native&lt;/code&gt; compiles straight to machine code and writes the object file itself (ELF, COFF or Mach-O), with no assembler, C compiler or LLVM library involved. Salam&#39;s own native linker then produces the executable, so the generator and the linker are both part of Salam. It targets x86-64, i686, AArch64, 32-bit ARM and RISC-V 64 on Linux, x86-64, i686 and AArch64 on Windows, and x86-64 and arm64 on macOS. By default (&lt;code&gt;--linker=auto&lt;/code&gt;) the compiler&#39;s own linker links the result whenever it can find every input; &lt;code&gt;--linker=system&lt;/code&gt; hands the link to &lt;code&gt;cc&lt;/code&gt; or the MinGW &lt;code&gt;gcc&lt;/code&gt; instead.&lt;/p&gt; 
+&lt;pre&gt;&lt;code class=&quot;language-sh&quot;&gt;salam build main.salam --backend=native
+salam build main.salam --backend=native --target=x86_64-w64-windows-gnu
+salam build main.salam --backend=native --target=aarch64-linux-musl
+salam build main.salam --backend=native --emit-asm    # also writes main.s
+&lt;/code&gt;&lt;/pre&gt; 
+&lt;p&gt;It shares llvmgen&#39;s lowering with the LLVM backend, so it covers the whole language and standard library, and it has its own optimizer (inlining, SROA, mem2reg, constant folding, jump threading, linear-scan register allocation). It is the default backend on x86-64 and AArch64 hosts. See &lt;a href=&quot;https://raw.githubusercontent.com/SalamLang/Salam/main/docs/NATIVE_BACKEND.md&quot;&gt;docs/NATIVE_BACKEND.md&lt;/a&gt; for how it works and how to test it, and &lt;a href=&quot;https://raw.githubusercontent.com/SalamLang/Salam/main/docs/NATIVE_LINKER.md&quot;&gt;docs/NATIVE_LINKER.md&lt;/a&gt; for the linker.&lt;/p&gt; 
+&lt;h2&gt;🐳 &lt;a href=&quot;https://www.docker.com/&quot;&gt;Docker&lt;/a&gt; &amp;amp; &lt;a href=&quot;https://docs.docker.com/compose/&quot;&gt;Docker Compose&lt;/a&gt;&lt;/h2&gt; 
+&lt;p&gt;&lt;a href=&quot;https://raw.githubusercontent.com/SalamLang/Salam/main/docker/&quot;&gt;&lt;code&gt;docker/&lt;/code&gt;&lt;/a&gt; builds the runtime image published on Docker Hub as &lt;code&gt;basemax/salam&lt;/code&gt;, for &lt;code&gt;linux/amd64&lt;/code&gt;, &lt;code&gt;linux/arm64&lt;/code&gt;, &lt;code&gt;linux/arm/v7&lt;/code&gt; and &lt;code&gt;linux/386&lt;/code&gt;. It is Debian &lt;code&gt;trixie-slim&lt;/code&gt; with a &lt;strong&gt;released&lt;/strong&gt; compiler bundle (&lt;code&gt;salam&lt;/code&gt; plus &lt;code&gt;std/&lt;/code&gt;, installed by &lt;code&gt;docker/install.sh&lt;/code&gt; under &lt;code&gt;/opt/salam&lt;/code&gt;) and &lt;code&gt;tcc&lt;/code&gt; with the libc headers for the C backend. &lt;code&gt;salam&lt;/code&gt; is the entrypoint and &lt;code&gt;/work&lt;/code&gt; the working directory:&lt;/p&gt; 
+&lt;pre&gt;&lt;code class=&quot;language-sh&quot;&gt;docker run --rm -v &quot;$PWD&quot;:/work basemax/salam build app.salam --output=app
+docker run --rm -v &quot;$PWD&quot;:/work basemax/salam run app.salam
+&lt;/code&gt;&lt;/pre&gt; 
+&lt;p&gt;To build the image yourself:&lt;/p&gt; 
+&lt;pre&gt;&lt;code class=&quot;language-sh&quot;&gt;docker build -t salam docker                                   # newest release
+docker build -t salam --build-arg SALAM_VERSION=0.7.4 docker   # a chosen release
+&lt;/code&gt;&lt;/pre&gt; 
+&lt;p&gt;&lt;a href=&quot;https://raw.githubusercontent.com/SalamLang/Salam/main/docker/docker-compose.yml&quot;&gt;&lt;code&gt;docker/docker-compose.yml&lt;/code&gt;&lt;/a&gt; builds the same image and mounts the repository root at &lt;code&gt;/work&lt;/code&gt;, so the shared &lt;code&gt;tests/&lt;/code&gt; are reachable:&lt;/p&gt; 
+&lt;pre&gt;&lt;code class=&quot;language-sh&quot;&gt;docker compose -f docker/docker-compose.yml run --rm salam build tests/en/basics/hello.salam --output=hello
+docker compose -f docker/docker-compose.yml run --rm salam build page.salam --platform=web --inline
+&lt;/code&gt;&lt;/pre&gt; 
+&lt;p&gt;The image runs a released compiler, not the one in your checkout. To rebuild &lt;code&gt;./salam&lt;/code&gt; from your checkout on every change, run &lt;a href=&quot;https://raw.githubusercontent.com/SalamLang/Salam/main/tools/bash/docker-dev.sh&quot;&gt;&lt;code&gt;tools/bash/docker-dev.sh&lt;/code&gt;&lt;/a&gt; on the host: it needs &lt;a href=&quot;https://eradman.com/entrproject/&quot;&gt;&lt;code&gt;entr&lt;/code&gt;&lt;/a&gt; and a seed &lt;code&gt;salam&lt;/code&gt;, watches &lt;code&gt;compiler/&lt;/code&gt; and &lt;code&gt;std/&lt;/code&gt;, and reruns &lt;code&gt;tools/bash/build-selfhost.sh&lt;/code&gt;.&lt;/p&gt; 
+&lt;h3&gt;Books (XeLaTeX)&lt;/h3&gt; 
+&lt;p&gt;The tutorial books have their own image under &lt;a href=&quot;https://raw.githubusercontent.com/SalamLang/Salam/main/books/docker/&quot;&gt;&lt;code&gt;books/docker/&lt;/code&gt;&lt;/a&gt; so you can typeset them without installing a local TeX distribution. One &lt;strong&gt;common&lt;/strong&gt; &lt;a href=&quot;https://tug.org/xetex/&quot;&gt;XeLaTeX&lt;/a&gt; image builds &lt;strong&gt;both&lt;/strong&gt; languages: it is based on the full &lt;a href=&quot;https://tug.org/texlive/&quot;&gt;TeX Live&lt;/a&gt; scheme, which already bundles &lt;a href=&quot;https://ctan.org/pkg/xepersian&quot;&gt;&lt;code&gt;xepersian&lt;/code&gt;&lt;/a&gt; (for the heavier right-to-left Persian book), &lt;code&gt;polyglossia&lt;/code&gt; + &lt;code&gt;tcolorbox&lt;/code&gt; (for the lighter English book) and Latin Modern. The &lt;code&gt;books/&lt;/code&gt; tree is bind-mounted, so the generated PDFs are written back to the host at &lt;code&gt;books/&amp;lt;lang&amp;gt;/intro-programming/book.pdf&lt;/code&gt;:&lt;/p&gt; 
+&lt;pre&gt;&lt;code class=&quot;language-sh&quot;&gt;docker compose -f books/docker/docker-compose.yml run --rm books        # both
+docker compose -f books/docker/docker-compose.yml run --rm books en     # English only
+docker compose -f books/docker/docker-compose.yml run --rm books fa     # Persian only
+&lt;/code&gt;&lt;/pre&gt; 
+&lt;p&gt;Or with plain Docker (build once, then run against the mounted &lt;code&gt;books/&lt;/code&gt; tree):&lt;/p&gt; 
+&lt;pre&gt;&lt;code class=&quot;language-sh&quot;&gt;docker build -t salam-books books/docker
+docker run --rm -v &quot;$PWD/books&quot;:/books salam-books all
+&lt;/code&gt;&lt;/pre&gt; 
+&lt;h2&gt;🚀 &lt;a href=&quot;https://bun.sh/&quot;&gt;Bun&lt;/a&gt; Workspaces: Multi-App Development &amp;amp; Static Site Guide&lt;/h2&gt; 
+&lt;h3&gt;🚀 1. Quickstart Execution Guide&lt;/h3&gt; 
+&lt;p&gt;To kick off your entire localized monorepo environment simultaneously, run the following steps from your root directory.&lt;/p&gt; 
+&lt;ul&gt; 
+ &lt;li&gt;Install workspace links and cached instances:&lt;/li&gt; 
+&lt;/ul&gt; 
+&lt;pre&gt;&lt;code class=&quot;language-bash&quot;&gt;bun install
+&lt;/code&gt;&lt;/pre&gt; 
+&lt;ul&gt; 
+ &lt;li&gt;Boot up all servers concurrently:&lt;/li&gt; 
+&lt;/ul&gt; 
+&lt;pre&gt;&lt;code class=&quot;language-bash&quot;&gt;bun run dev:all
+&lt;/code&gt;&lt;/pre&gt; 
+&lt;p&gt;Your terminal window will display interleaved logs, cleanly prefixed by their respective package origins:&lt;/p&gt; 
+&lt;pre&gt;&lt;code class=&quot;language-text&quot;&gt;Salam % bun run dev:all
+$ bun run --filter=&#39;*&#39; --parallel dev
+@workspace/editor:dev        |
+@workspace/editor:dev        |   VITE v8.1.3  ready in 65 ms
+@workspace/editor:dev        |
+@workspace/editor:dev        |   ➜  Local:   http://127.0.0.1:55001/
+@workspace/runner:dev        |
+@workspace/runner:dev        |  ⛅️ wrangler 4.107.0
+@workspace/runner:dev        | ────────────────────
+@workspace/runner:dev        | ⎔ Starting local server...
+@workspace/runner:dev        | [wrangler:info] Ready on http://localhost:8787
+@workspace/runner:dev        | [wrangler:info] GET / 200 OK (7ms)
+&lt;/code&gt;&lt;/pre&gt; 
+&lt;hr /&gt; 
+&lt;h3&gt;📁 2. Monorepo Architecture &amp;amp; Core Setup&lt;/h3&gt; 
+&lt;p&gt;To configure the workspace, structure your repository directory tree alphabetically as follows:&lt;/p&gt; 
+&lt;pre&gt;&lt;code class=&quot;language-text&quot;&gt;salam-monorepo/
+├── bunfig.toml
+├── package.json
+├── editor/
+├── extensions/
+│   └── vscode/
+└── runner/
+&lt;/code&gt;&lt;/pre&gt; 
+&lt;h4&gt;Root Configuration Files&lt;/h4&gt; 
+&lt;h5&gt;&lt;code&gt;package.json&lt;/code&gt; (Workspace Root)&lt;/h5&gt; 
+&lt;p&gt;This file defines the workspaces in strict alphabetical order and leverages Bun&#39;s parallel filtering mechanics. It also centralizes shared dependency versions via Bun&#39;s workspace &lt;code&gt;catalog&lt;/code&gt; and exposes root scripts for local development, builds, Wrangler type generation, and dependency updates.&lt;/p&gt; 
+&lt;pre&gt;&lt;code class=&quot;language-json&quot;&gt;{
+  &quot;name&quot;: &quot;salam-monorepo&quot;,
+  &quot;private&quot;: true,
+  &quot;workspaces&quot;: {
+    &quot;packages&quot;: [
+      &quot;editor&quot;,
+      &quot;extensions/vscode&quot;,
+      &quot;runner&quot;
+    ],
+    &quot;catalog&quot;: {
+      &quot;react&quot;: &quot;^19.2.7&quot;,
+      &quot;react-dom&quot;: &quot;^19.2.7&quot;,
+      &quot;tailwindcss&quot;: &quot;^4.3.2&quot;,
+      &quot;@tailwindcss/vite&quot;: &quot;^4.3.2&quot;,
+      &quot;@vitejs/plugin-react&quot;: &quot;^6.0.3&quot;,
+      &quot;vite&quot;: &quot;^8.1.3&quot;,
+      &quot;typescript&quot;: &quot;^6.0.3&quot;,
+      &quot;wrangler&quot;: &quot;^4.107.0&quot;,
+      &quot;@types/bun&quot;: &quot;latest&quot;,
+      &quot;@types/node&quot;: &quot;^26.1.0&quot;,
+      &quot;@types/react&quot;: &quot;^19.2.17&quot;,
+      &quot;@types/react-dom&quot;: &quot;^19.2.3&quot;
+    }
+  },
+  &quot;scripts&quot;: {
+    &quot;dev:all&quot;: &quot;bun run --filter=&#39;*&#39; --parallel --if-present dev&quot;,
+    &quot;dev:editor&quot;: &quot;bun run --filter=&#39;@workspace/editor&#39; dev&quot;,
+    &quot;docs:myst&quot;: &quot;bun run myst start&quot;,
+    &quot;dev:runner&quot;: &quot;bun run --filter=&#39;@workspace/runner&#39; dev&quot;,
+    &quot;build:all&quot;: &quot;bun run --filter=&#39;*&#39; --if-present build&quot;,
+    &quot;build:myst&quot;: &quot;bun run myst build --html&quot;,
+    &quot;update:deps&quot;: &quot;bun update -i -r&quot;,
+    &quot;clean&quot;: &quot;rm -rf node_modules **/node_modules .bun-cache&quot;,
+    &quot;generate&quot;: &quot;bun run --filter=&#39;@workspace/runner&#39; generate&quot;,
+    &quot;typecheck&quot;: &quot;bun run --filter=&#39;@workspace/runner&#39; typecheck&quot;
+  },
+  &quot;devDependencies&quot;: {
+    &quot;@biomejs/biome&quot;: &quot;^2.5.6&quot;,
+    &quot;@tailwindcss/vite&quot;: &quot;catalog:&quot;,
+    &quot;@vitejs/plugin-react&quot;: &quot;catalog:&quot;,
+    &quot;mystmd&quot;: &quot;^1.10.1&quot;,
+    &quot;vite&quot;: &quot;catalog:&quot;
+  }
+}
+&lt;/code&gt;&lt;/pre&gt; 
+&lt;p&gt;Useful root commands:&lt;/p&gt; 
+&lt;ul&gt; 
+ &lt;li&gt;&lt;code&gt;bun run dev:all&lt;/code&gt;: start every workspace that exposes a &lt;code&gt;dev&lt;/code&gt; script&lt;/li&gt; 
+ &lt;li&gt;&lt;code&gt;bun run dev:editor&lt;/code&gt; and &lt;code&gt;bun run dev:runner&lt;/code&gt;: start one workspace at a time&lt;/li&gt; 
+ &lt;li&gt;&lt;code&gt;bun run build:all&lt;/code&gt;: run every workspace &lt;code&gt;build&lt;/code&gt; script that exists&lt;/li&gt; 
+ &lt;li&gt;&lt;code&gt;bun run docs:myst&lt;/code&gt;: start the &lt;a href=&quot;https://mystmd.org/&quot;&gt;MyST&lt;/a&gt; documentation dev server&lt;/li&gt; 
+ &lt;li&gt;&lt;code&gt;bun run build:myst&lt;/code&gt;: build the MyST documentation to static HTML (&lt;code&gt;_build/html/&lt;/code&gt;)&lt;/li&gt; 
+ &lt;li&gt;&lt;code&gt;bun run generate&lt;/code&gt;: refresh Cloudflare Wrangler types for &lt;code&gt;runner/&lt;/code&gt;&lt;/li&gt; 
+ &lt;li&gt;&lt;code&gt;bun run typecheck&lt;/code&gt;: regenerate Wrangler types and run the &lt;code&gt;runner/&lt;/code&gt; TypeScript check&lt;/li&gt; 
+ &lt;li&gt;&lt;code&gt;bun run update:deps&lt;/code&gt;: interactively update dependencies across the workspace&lt;/li&gt; 
+&lt;/ul&gt; 
+&lt;h5&gt;&lt;code&gt;bunfig.toml&lt;/code&gt; (Workspace Root)&lt;/h5&gt; 
+&lt;p&gt;Forces Bun to persistently treat execution environments with development-first behaviors.&lt;/p&gt; 
+&lt;pre&gt;&lt;code class=&quot;language-toml&quot;&gt;[development]
+development = true
+&lt;/code&gt;&lt;/pre&gt; 
+&lt;hr /&gt; 
+&lt;h3&gt;🔄 3. Global Monorepo Package Updates&lt;/h3&gt; 
+&lt;p&gt;To manage and upgrade your external dependencies across all application subdirectories together without navigating into individual package folders, trigger your custom root shortcut:&lt;/p&gt; 
+&lt;pre&gt;&lt;code class=&quot;language-bash&quot;&gt;bun run update:deps
+&lt;/code&gt;&lt;/pre&gt; 
+&lt;h4&gt;Explaining the Flags Behind the Script (&lt;code&gt;bun update -i -r&lt;/code&gt;)&lt;/h4&gt; 
+&lt;ul&gt; 
+ &lt;li&gt;&lt;strong&gt;&lt;code&gt;-i&lt;/code&gt; (&lt;code&gt;--interactive&lt;/code&gt;)&lt;/strong&gt;: Spawns an interactive Terminal User Interface (TUI) mapping out all out-of-date assets. Use your Arrow keys and spacebar to selectively pick packages to upgrade, or toggle &lt;code&gt;l&lt;/code&gt; to force a package beyond its defined &lt;a href=&quot;https://semver.org/&quot;&gt;SemVer&lt;/a&gt; range to its absolute &lt;code&gt;--latest&lt;/code&gt; release.&lt;/li&gt; 
+ &lt;li&gt;&lt;strong&gt;&lt;code&gt;-r&lt;/code&gt; (&lt;code&gt;--recursive&lt;/code&gt;)&lt;/strong&gt;: Forces Bun&#39;s resolution engine to sweep across all items listed under your &lt;code&gt;workspaces&lt;/code&gt; field (&lt;code&gt;editor&lt;/code&gt;, &lt;code&gt;runner&lt;/code&gt;, etc.) instead of executing purely inside the main directory.&lt;/li&gt; 
+&lt;/ul&gt; 
+&lt;p&gt;When initialized, Bun appends a &lt;strong&gt;Workspace&lt;/strong&gt; column to your terminal output grid so you can verify exactly where every target module upgrade is bound before writing the changes to disk.&lt;/p&gt; 
+&lt;hr /&gt; 
+&lt;h3&gt;📚 4. MyST Documentation&lt;/h3&gt; 
+&lt;p&gt;The repository ships a &lt;a href=&quot;https://mystmd.org/&quot;&gt;MyST (Markedly Structured Text)&lt;/a&gt; docs site powered by &lt;a href=&quot;https://mystmd.org/guide&quot;&gt;&lt;code&gt;mystmd&lt;/code&gt;&lt;/a&gt;. Source content comes from &lt;code&gt;books/&lt;/code&gt; (TeX book files) and &lt;code&gt;.md&lt;/code&gt; files across the repository.&lt;/p&gt; 
+&lt;h4&gt;Configuration Files&lt;/h4&gt; 
+&lt;ul&gt; 
+ &lt;li&gt;&lt;strong&gt;&lt;a href=&quot;https://raw.githubusercontent.com/SalamLang/Salam/main/myst.yml&quot;&gt;&lt;code&gt;myst.yml&lt;/code&gt;&lt;/a&gt;&lt;/strong&gt; - MyST project config (site template, repository link, and custom style file).&lt;/li&gt; 
+ &lt;li&gt;&lt;strong&gt;&lt;a href=&quot;https://raw.githubusercontent.com/SalamLang/Salam/main/.readthedocs.yaml&quot;&gt;&lt;code&gt;.readthedocs.yaml&lt;/code&gt;&lt;/a&gt;&lt;/strong&gt; - &lt;a href=&quot;https://readthedocs.org/&quot;&gt;Read the Docs&lt;/a&gt; build config used to host the generated documentation.&lt;/li&gt; 
+ &lt;li&gt;&lt;strong&gt;&lt;code&gt;_build/&lt;/code&gt;&lt;/strong&gt; - generated static output directory from &lt;code&gt;myst build --html&lt;/code&gt; (including &lt;code&gt;_build/html/&lt;/code&gt;), ignored by Git in &lt;a href=&quot;https://raw.githubusercontent.com/SalamLang/Salam/main/.gitignore&quot;&gt;&lt;code&gt;.gitignore&lt;/code&gt;&lt;/a&gt;.&lt;/li&gt; 
+&lt;/ul&gt; 
+&lt;h4&gt;Running the Documentation Locally&lt;/h4&gt; 
+&lt;pre&gt;&lt;code class=&quot;language-bash&quot;&gt;# Install workspace dependencies (includes mystmd)
+bun install
+
+# Start the live-reload docs server
+bun run docs:myst
+
+# Build the static HTML output to _build/html/
+bun run build:myst
+&lt;/code&gt;&lt;/pre&gt; 
+&lt;p&gt;The dev server (&lt;code&gt;myst start&lt;/code&gt;) watches &lt;code&gt;books/&lt;/code&gt; and &lt;code&gt;.md&lt;/code&gt; files across the repository and rebuilds on changes. Read the Docs uses &lt;code&gt;.readthedocs.yaml&lt;/code&gt; to autobuild and deploy the site.&lt;/p&gt; 
+&lt;h2&gt;🤝 Contributing&lt;/h2&gt; 
+&lt;p&gt;We welcome contributions from the community!&lt;/p&gt; 
+&lt;ul&gt; 
+ &lt;li&gt;📖 Read our &lt;a href=&quot;https://raw.githubusercontent.com/SalamLang/Salam/main/CONTRIBUTING.md&quot;&gt;Contributing Guide&lt;/a&gt;.&lt;/li&gt; 
+ &lt;li&gt;🌟 Follow our &lt;a href=&quot;https://raw.githubusercontent.com/SalamLang/Salam/main/CODE_OF_CONDUCT.md&quot;&gt;Code of Conduct&lt;/a&gt;.&lt;/li&gt; 
+&lt;/ul&gt; 
+&lt;p&gt;Together, let’s make coding accessible to all.&lt;/p&gt; 
+&lt;hr /&gt; 
+&lt;h2&gt;🔍 Joining Code Reviews&lt;/h2&gt; 
+&lt;p&gt;&lt;strong&gt;Everyone is welcome, and encouraged, to participate in code reviews.&lt;/strong&gt; You do not need to be a core maintainer to review a pull request. In fact, reviewing PRs is one of the most impactful ways to contribute to Salam, and we want to make it as approachable as possible.&lt;/p&gt; 
+&lt;blockquote&gt; 
+ &lt;p&gt;💡 &lt;strong&gt;Code review is harder than writing code.&lt;/strong&gt; Reading someone else&#39;s work, understanding their intent, spotting edge cases, and communicating feedback kindly and clearly takes real skill. If you are doing it, thank you; it matters enormously.&lt;/p&gt; 
+&lt;/blockquote&gt; 
+&lt;h3&gt;How a GitHub PR Review Works&lt;/h3&gt; 
+&lt;p&gt;Open any pull request, then click the &lt;strong&gt;Files changed&lt;/strong&gt; tab to see a diff of every file that was modified.&lt;/p&gt; 
+&lt;h4&gt;Leaving an inline comment&lt;/h4&gt; 
+&lt;ol&gt; 
+ &lt;li&gt;Hover over any line number in the diff; a blue &lt;strong&gt;&lt;code&gt;+&lt;/code&gt;&lt;/strong&gt; button appears.&lt;/li&gt; 
+ &lt;li&gt;Click it to open a comment box for that specific line or block.&lt;/li&gt; 
+ &lt;li&gt;Write your thought, then click &lt;strong&gt;Start a review&lt;/strong&gt; (not &quot;Add single comment&quot;) so all your notes are batched together.&lt;/li&gt; 
+&lt;/ol&gt; 
+&lt;h4&gt;Suggesting a code change&lt;/h4&gt; 
+&lt;p&gt;Inside an inline comment you can propose an exact replacement using a fenced suggestion block:&lt;/p&gt; 
+&lt;pre&gt;&lt;code class=&quot;language-markdown&quot;&gt;```suggestion
+your replacement code here
+```
+&lt;/code&gt;&lt;/pre&gt; 
+&lt;p&gt;The author can accept your suggestion with a single click, no manual editing required.&lt;/p&gt; 
+&lt;h4&gt;Submitting the review&lt;/h4&gt; 
+&lt;p&gt;When you have finished reading all the files:&lt;/p&gt; 
+&lt;ol&gt; 
+ &lt;li&gt;Click the green &lt;strong&gt;Review changes&lt;/strong&gt; button (top right of the diff).&lt;/li&gt; 
+ &lt;li&gt;Write an overall summary comment.&lt;/li&gt; 
+ &lt;li&gt;Choose one of three outcomes: 
+  &lt;ul&gt; 
+   &lt;li&gt;💬 &lt;strong&gt;Comment&lt;/strong&gt; - share thoughts without formally approving or blocking. Great for questions, first-timer feedback, or discussion starters.&lt;/li&gt; 
+   &lt;li&gt;✅ &lt;strong&gt;Approve&lt;/strong&gt; - you are satisfied with the changes. This is the &lt;strong&gt;green tick&lt;/strong&gt; that moves a PR toward merging. Only approve if you have read the changes carefully.&lt;/li&gt; 
+   &lt;li&gt;🚫 &lt;strong&gt;Request changes&lt;/strong&gt; - something needs to be fixed before the PR can merge. Be specific and constructive.&lt;/li&gt; 
+  &lt;/ul&gt; &lt;/li&gt; 
+ &lt;li&gt;Click &lt;strong&gt;Submit review&lt;/strong&gt;.&lt;/li&gt; 
+&lt;/ol&gt; 
+&lt;h4&gt;Tips for great reviews&lt;/h4&gt; 
+&lt;ul&gt; 
+ &lt;li&gt;&lt;strong&gt;A simple comment is perfectly fine.&lt;/strong&gt; If you are new to reviewing, just leaving a thoughtful question or noting something you learned is genuinely valuable. You don&#39;t have to approve or block.&lt;/li&gt; 
+ &lt;li&gt;&lt;strong&gt;Be kind and specific.&lt;/strong&gt; Point to the exact line, explain &lt;em&gt;why&lt;/em&gt; something may be a concern, and suggest an alternative when you can.&lt;/li&gt; 
+ &lt;li&gt;&lt;strong&gt;Assume good intent.&lt;/strong&gt; The author put effort into this. Phrase feedback as questions (&quot;Could this be…?&quot;) rather than commands (&quot;Change this to…&quot;).&lt;/li&gt; 
+ &lt;li&gt;&lt;strong&gt;First-timer PRs deserve extra warmth.&lt;/strong&gt; If a contributor&#39;s bio or commit history shows they are new, a short encouraging note goes a long way.&lt;/li&gt; 
+ &lt;li&gt;&lt;strong&gt;Approve when you mean it.&lt;/strong&gt; The green checkmark signals trust. Reserve it for changes you have genuinely read and feel confident about.&lt;/li&gt; 
+&lt;/ul&gt; 
+&lt;h3&gt;Growing with the Community&lt;/h3&gt; 
+&lt;p&gt;Consistent reviewers and contributors are noticed. Active participation in reviews, issues, and discussions is how community members become trusted collaborators. Over time, standout contributors may be invited to join the &lt;strong&gt;Salam core team&lt;/strong&gt; and take on additional responsibilities:&lt;/p&gt; 
+&lt;ul&gt; 
+ &lt;li&gt;🏷️ &lt;strong&gt;Triage role&lt;/strong&gt; - help label, categorise, and prioritise incoming issues and pull requests.&lt;/li&gt; 
+ &lt;li&gt;🛡️ &lt;strong&gt;Discord / Telegram moderator&lt;/strong&gt; - help keep real-time channels welcoming and on-topic.&lt;/li&gt; 
+ &lt;li&gt;🔑 &lt;strong&gt;Maintainer access&lt;/strong&gt; - merge PRs, manage releases, and help shape the roadmap.&lt;/li&gt; 
+&lt;/ul&gt; 
+&lt;h3&gt;💬 Real-Time Community&lt;/h3&gt; 
+&lt;p&gt;The Salam core team lives in our real-time channels. Join us to ask questions, share ideas, discuss reviews in progress, or just say hello:&lt;/p&gt; 
+&lt;table&gt; 
+ &lt;thead&gt; 
+  &lt;tr&gt; 
+   &lt;th&gt;Platform&lt;/th&gt; 
+   &lt;th&gt;Link&lt;/th&gt; 
+  &lt;/tr&gt; 
+ &lt;/thead&gt; 
+ &lt;tbody&gt; 
+  &lt;tr&gt; 
+   &lt;td&gt;&lt;strong&gt;Discord&lt;/strong&gt;&lt;/td&gt; 
+   &lt;td&gt;&lt;a href=&quot;https://discord.gg/HfY3QHDPdv&quot;&gt;discord.gg/HfY3QHDPdv&lt;/a&gt;&lt;/td&gt; 
+  &lt;/tr&gt; 
+  &lt;tr&gt; 
+   &lt;td&gt;&lt;strong&gt;Telegram&lt;/strong&gt;&lt;/td&gt; 
+   &lt;td&gt;&lt;a href=&quot;https://t.me/SalamProgrammingLanguage&quot;&gt;t.me/SalamProgrammingLanguage&lt;/a&gt;&lt;/td&gt; 
+  &lt;/tr&gt; 
+ &lt;/tbody&gt; 
+&lt;/table&gt; 
+&lt;p&gt;These spaces are open to everyone, from curious newcomers to experienced systems programmers. The more voices the better.&lt;/p&gt; 
+&lt;hr /&gt; 
+&lt;h2&gt;📖 Glossary&lt;/h2&gt; 
+&lt;p&gt;Terms used across this readme, the &lt;a href=&quot;https://raw.githubusercontent.com/SalamLang/Salam/main/CONTRIBUTING.md&quot;&gt;Contributing Guide&lt;/a&gt;, and the &lt;a href=&quot;https://raw.githubusercontent.com/SalamLang/Salam/main/editor/README.md&quot;&gt;editor readme&lt;/a&gt;.&lt;/p&gt; 
+&lt;table&gt; 
+ &lt;thead&gt; 
+  &lt;tr&gt; 
+   &lt;th&gt;Term&lt;/th&gt; 
+   &lt;th&gt;Definition&lt;/th&gt; 
+  &lt;/tr&gt; 
+ &lt;/thead&gt; 
+ &lt;tbody&gt; 
+  &lt;tr&gt; 
+   &lt;td&gt;&lt;strong&gt;&lt;a href=&quot;https://en.wikipedia.org/wiki/Abstract_syntax_tree&quot;&gt;AST (Abstract Syntax Tree)&lt;/a&gt;&lt;/strong&gt;&lt;/td&gt; 
+   &lt;td&gt;Tree representation of parsed source code. Each node represents a construct (expression, statement, declaration). The Salam compiler builds an AST before semantic analysis and code generation.&lt;/td&gt; 
+  &lt;/tr&gt; 
+  &lt;tr&gt; 
+   &lt;td&gt;&lt;strong&gt;&lt;a href=&quot;https://biomejs.dev/&quot;&gt;Biome&lt;/a&gt;&lt;/strong&gt;&lt;/td&gt; 
+   &lt;td&gt;Fast JavaScript/TypeScript linter and formatter. Run as a prek hook (&lt;code&gt;biome-check&lt;/code&gt;).&lt;/td&gt; 
+  &lt;/tr&gt; 
+  &lt;tr&gt; 
+   &lt;td&gt;&lt;strong&gt;&lt;a href=&quot;https://bun.sh/&quot;&gt;Bun&lt;/a&gt;&lt;/strong&gt;&lt;/td&gt; 
+   &lt;td&gt;JavaScript runtime, package manager, and bundler. Used in the Salam monorepo to manage workspaces and run dev servers.&lt;/td&gt; 
+  &lt;/tr&gt; 
+  &lt;tr&gt; 
+   &lt;td&gt;&lt;strong&gt;&lt;a href=&quot;https://en.wikipedia.org/wiki/Application_binary_interface&quot;&gt;C ABI&lt;/a&gt;&lt;/strong&gt;&lt;/td&gt; 
+   &lt;td&gt;C Application Binary Interface, the low-level contract for how functions are called and data is laid out in memory. Salam&#39;s FFI and &lt;code&gt;extern&lt;/code&gt; declarations rely on the C ABI.&lt;/td&gt; 
+  &lt;/tr&gt; 
+  &lt;tr&gt; 
+   &lt;td&gt;&lt;strong&gt;&lt;a href=&quot;https://en.wikipedia.org/wiki/Continuous_integration&quot;&gt;CI (Continuous Integration)&lt;/a&gt;&lt;/strong&gt;&lt;/td&gt; 
+   &lt;td&gt;Automated pipeline that builds, tests, and lints every pull request. Salam uses GitHub Actions for CI.&lt;/td&gt; 
+  &lt;/tr&gt; 
+  &lt;tr&gt; 
+   &lt;td&gt;&lt;strong&gt;&lt;a href=&quot;https://clang.llvm.org/&quot;&gt;Clang&lt;/a&gt;&lt;/strong&gt;&lt;/td&gt; 
+   &lt;td&gt;LLVM-based C compiler. One of the C compilers the C backend can use (&lt;code&gt;--cc=clang&lt;/code&gt;), and the tool a compiler without LLVM linked in uses for &lt;code&gt;--target&lt;/code&gt; builds.&lt;/td&gt; 
+  &lt;/tr&gt; 
+  &lt;tr&gt; 
+   &lt;td&gt;&lt;strong&gt;&lt;a href=&quot;https://workers.cloudflare.com/&quot;&gt;Cloudflare Workers&lt;/a&gt;&lt;/strong&gt;&lt;/td&gt; 
+   &lt;td&gt;Serverless compute platform that runs JavaScript/TypeScript at the edge. The &lt;code&gt;runner/&lt;/code&gt; workspace deploys to Cloudflare Workers via Wrangler.&lt;/td&gt; 
+  &lt;/tr&gt; 
+  &lt;tr&gt; 
+   &lt;td&gt;&lt;strong&gt;&lt;a href=&quot;https://en.wikipedia.org/wiki/Code_generation_(compiler)&quot;&gt;Codegen&lt;/a&gt;&lt;/strong&gt;&lt;/td&gt; 
+   &lt;td&gt;Code-generation backend. Transforms the compiler&#39;s AST and type information into target output (C source, LLVM IR, machine code, or JavaScript).&lt;/td&gt; 
+  &lt;/tr&gt; 
+  &lt;tr&gt; 
+   &lt;td&gt;&lt;strong&gt;&lt;a href=&quot;https://github.com/codespell-project/codespell&quot;&gt;Codespell&lt;/a&gt;&lt;/strong&gt;&lt;/td&gt; 
+   &lt;td&gt;Spell checker for source code and documentation. Run as a prek hook to catch typos.&lt;/td&gt; 
+  &lt;/tr&gt; 
+  &lt;tr&gt; 
+   &lt;td&gt;&lt;strong&gt;defer&lt;/strong&gt;&lt;/td&gt; 
+   &lt;td&gt;Salam keyword that schedules a statement or block to run at the end of the enclosing scope, regardless of how the scope is exited.&lt;/td&gt; 
+  &lt;/tr&gt; 
+  &lt;tr&gt; 
+   &lt;td&gt;&lt;strong&gt;&lt;a href=&quot;https://www.docker.com/&quot;&gt;Docker&lt;/a&gt;&lt;/strong&gt;&lt;/td&gt; 
+   &lt;td&gt;Container platform. The &lt;code&gt;basemax/salam&lt;/code&gt; image runs a released Salam compiler in an isolated, reproducible environment.&lt;/td&gt; 
+  &lt;/tr&gt; 
+  &lt;tr&gt; 
+   &lt;td&gt;&lt;strong&gt;&lt;a href=&quot;https://docs.docker.com/compose/&quot;&gt;Docker Compose&lt;/a&gt;&lt;/strong&gt;&lt;/td&gt; 
+   &lt;td&gt;Tool for defining and running multi-container Docker applications. Salam provides a &lt;code&gt;docker-compose.yml&lt;/code&gt; in &lt;code&gt;docker/&lt;/code&gt; with one &lt;code&gt;salam&lt;/code&gt; service that mounts the repository at &lt;code&gt;/work&lt;/code&gt;.&lt;/td&gt; 
+  &lt;/tr&gt; 
+  &lt;tr&gt; 
+   &lt;td&gt;&lt;strong&gt;&lt;a href=&quot;https://github.com/thlorenz/doctoc&quot;&gt;doctoc&lt;/a&gt;&lt;/strong&gt;&lt;/td&gt; 
+   &lt;td&gt;Tool that auto-generates a Table of Contents inside Markdown files. The TOC blocks in this readme and the Contributing Guide are maintained by doctoc.&lt;/td&gt; 
+  &lt;/tr&gt; 
+  &lt;tr&gt; 
+   &lt;td&gt;&lt;strong&gt;&lt;a href=&quot;https://en.wikipedia.org/wiki/Domain-specific_language&quot;&gt;DSL (Domain-Specific Language)&lt;/a&gt;&lt;/strong&gt;&lt;/td&gt; 
+   &lt;td&gt;A language tailored to a specific problem domain. Salam includes a built-in layout DSL that compiles &lt;code&gt;.salam&lt;/code&gt; files to HTML, CSS, and JavaScript.&lt;/td&gt; 
+  &lt;/tr&gt; 
+  &lt;tr&gt; 
+   &lt;td&gt;&lt;strong&gt;&lt;a href=&quot;https://emscripten.org/&quot;&gt;Emscripten&lt;/a&gt;&lt;/strong&gt;&lt;/td&gt; 
+   &lt;td&gt;LLVM-based toolchain that compiles C/C++ to WebAssembly. Used to build &lt;code&gt;salam-wa.wasm&lt;/code&gt; and &lt;code&gt;salam-wa.js&lt;/code&gt; for the web playground.&lt;/td&gt; 
+  &lt;/tr&gt; 
+  &lt;tr&gt; 
+   &lt;td&gt;&lt;strong&gt;&lt;a href=&quot;https://eradman.com/entrproject/&quot;&gt;entr&lt;/a&gt;&lt;/strong&gt;&lt;/td&gt; 
+   &lt;td&gt;Utility that re-runs a command whenever watched files change. Used by &lt;code&gt;tools/bash/docker-dev.sh&lt;/code&gt; to rebuild the compiler on source edits.&lt;/td&gt; 
+  &lt;/tr&gt; 
+  &lt;tr&gt; 
+   &lt;td&gt;&lt;strong&gt;&lt;a href=&quot;https://en.wikipedia.org/wiki/Foreign_function_interface&quot;&gt;FFI (Foreign Function Interface)&lt;/a&gt;&lt;/strong&gt;&lt;/td&gt; 
+   &lt;td&gt;Mechanism for calling functions written in another language (typically C). Salam supports FFI via &lt;code&gt;extern&lt;/code&gt; declarations.&lt;/td&gt; 
+  &lt;/tr&gt; 
+  &lt;tr&gt; 
+   &lt;td&gt;&lt;strong&gt;&lt;a href=&quot;https://docs.github.com/en/pull-requests/collaborating-with-pull-requests/working-with-forks/fork-a-repo&quot;&gt;Fork&lt;/a&gt;&lt;/strong&gt;&lt;/td&gt; 
+   &lt;td&gt;A personal copy of a repository on GitHub. Contributors fork &lt;code&gt;SalamLang/Salam&lt;/code&gt;, work in their fork, then open a pull request back to the original.&lt;/td&gt; 
+  &lt;/tr&gt; 
+  &lt;tr&gt; 
+   &lt;td&gt;&lt;strong&gt;&lt;a href=&quot;https://gcc.gnu.org/&quot;&gt;GCC&lt;/a&gt;&lt;/strong&gt;&lt;/td&gt; 
+   &lt;td&gt;GNU Compiler Collection. One of the C compilers the C backend can use (&lt;code&gt;--cc=gcc&lt;/code&gt;).&lt;/td&gt; 
+  &lt;/tr&gt; 
+  &lt;tr&gt; 
+   &lt;td&gt;&lt;strong&gt;&lt;a href=&quot;https://github.com/gitleaks/gitleaks&quot;&gt;Gitleaks&lt;/a&gt;&lt;/strong&gt;&lt;/td&gt; 
+   &lt;td&gt;Secret-detection tool run as a prek audit hook to prevent accidental commits of API keys or credentials.&lt;/td&gt; 
+  &lt;/tr&gt; 
+  &lt;tr&gt; 
+   &lt;td&gt;&lt;strong&gt;&lt;a href=&quot;https://docs.github.com/en/actions&quot;&gt;GitHub Actions&lt;/a&gt;&lt;/strong&gt;&lt;/td&gt; 
+   &lt;td&gt;Salam&#39;s CI/CD platform. Workflows are defined in &lt;code&gt;.github/workflows/&lt;/code&gt;.&lt;/td&gt; 
+  &lt;/tr&gt; 
+  &lt;tr&gt; 
+   &lt;td&gt;&lt;strong&gt;Layout DSL&lt;/strong&gt;&lt;/td&gt; 
+   &lt;td&gt;Salam&#39;s built-in sublanguage for describing UIs. &lt;code&gt;page:&lt;/code&gt; blocks, built with &lt;code&gt;salam build --platform=web&lt;/code&gt;, compile to HTML, CSS, and JavaScript, or run in a native window with &lt;code&gt;--ui=native&lt;/code&gt;.&lt;/td&gt; 
+  &lt;/tr&gt; 
+  &lt;tr&gt; 
+   &lt;td&gt;&lt;strong&gt;&lt;a href=&quot;https://en.wikipedia.org/wiki/Lexical_analysis&quot;&gt;Lexer&lt;/a&gt;&lt;/strong&gt;&lt;/td&gt; 
+   &lt;td&gt;First stage of the compiler pipeline: reads source text and produces a stream of tokens.&lt;/td&gt; 
+  &lt;/tr&gt; 
+  &lt;tr&gt; 
+   &lt;td&gt;&lt;strong&gt;&lt;a href=&quot;https://llvm.org/&quot;&gt;LLVM&lt;/a&gt;&lt;/strong&gt;&lt;/td&gt; 
+   &lt;td&gt;Low Level Virtual Machine, a compiler infrastructure project. Salam uses it with &lt;code&gt;--backend=llvm&lt;/code&gt;, and wherever the default native backend does not apply, when the compiler has LLVM 22 linked in, as the Linux, macOS and Windows x86-64 releases do.&lt;/td&gt; 
+  &lt;/tr&gt; 
+  &lt;tr&gt; 
+   &lt;td&gt;&lt;strong&gt;&lt;a href=&quot;https://github.com/igorshubovych/markdownlint-cli&quot;&gt;Markdownlint&lt;/a&gt;&lt;/strong&gt;&lt;/td&gt; 
+   &lt;td&gt;Linter for Markdown files. Enforces consistent style in &lt;code&gt;README.md&lt;/code&gt;, &lt;code&gt;CONTRIBUTING.md&lt;/code&gt;, and other docs.&lt;/td&gt; 
+  &lt;/tr&gt; 
+  &lt;tr&gt; 
+   &lt;td&gt;&lt;strong&gt;&lt;a href=&quot;https://musl.libc.org/&quot;&gt;musl&lt;/a&gt;&lt;/strong&gt;&lt;/td&gt; 
+   &lt;td&gt;A small C standard library. Salam embeds musl sysroots for static Linux cross builds (&lt;code&gt;--target=*-linux-musl&lt;/code&gt;), and the &lt;code&gt;linux-x86_64-musl&lt;/code&gt; release is a fully static compiler built against it.&lt;/td&gt; 
+  &lt;/tr&gt; 
+  &lt;tr&gt; 
+   &lt;td&gt;&lt;strong&gt;&lt;a href=&quot;https://mystmd.org/&quot;&gt;MyST (Markedly Structured Text)&lt;/a&gt;&lt;/strong&gt;&lt;/td&gt; 
+   &lt;td&gt;Documentation toolchain that extends Markdown with roles, directives, and cross-references for technical writing. Configured via &lt;code&gt;myst.yml&lt;/code&gt;; driven by the &lt;code&gt;mystmd&lt;/code&gt; package (scripts &lt;code&gt;docs:myst&lt;/code&gt; and &lt;code&gt;build:myst&lt;/code&gt;).&lt;/td&gt; 
+  &lt;/tr&gt; 
+  &lt;tr&gt; 
+   &lt;td&gt;&lt;strong&gt;&lt;a href=&quot;https://www.npmjs.com/&quot;&gt;npm&lt;/a&gt;&lt;/strong&gt;&lt;/td&gt; 
+   &lt;td&gt;Node Package Manager. Used alongside Bun for package management in the Salam monorepo.&lt;/td&gt; 
+  &lt;/tr&gt; 
+  &lt;tr&gt; 
+   &lt;td&gt;&lt;strong&gt;&lt;a href=&quot;https://en.wikipedia.org/wiki/Parsing&quot;&gt;Parser&lt;/a&gt;&lt;/strong&gt;&lt;/td&gt; 
+   &lt;td&gt;Second stage of the compiler pipeline: consumes the token stream from the lexer and builds an AST.&lt;/td&gt; 
+  &lt;/tr&gt; 
+  &lt;tr&gt; 
+   &lt;td&gt;&lt;strong&gt;&lt;a href=&quot;https://docs.github.com/en/pull-requests&quot;&gt;PR (Pull Request)&lt;/a&gt;&lt;/strong&gt;&lt;/td&gt; 
+   &lt;td&gt;A GitHub mechanism for proposing changes: a contributor opens a PR from a feature branch, reviewers comment, and a maintainer merges it.&lt;/td&gt; 
+  &lt;/tr&gt; 
+  &lt;tr&gt; 
+   &lt;td&gt;&lt;strong&gt;&lt;a href=&quot;https://prek.j178.dev/&quot;&gt;prek&lt;/a&gt;&lt;/strong&gt;&lt;/td&gt; 
+   &lt;td&gt;Git hook manager used by Salam. Hooks are defined in &lt;code&gt;prek.toml&lt;/code&gt; (standard and manual stages) and &lt;code&gt;prek-audit.toml&lt;/code&gt; (security-focused audit checks).&lt;/td&gt; 
+  &lt;/tr&gt; 
+  &lt;tr&gt; 
+   &lt;td&gt;&lt;strong&gt;prek-audit.toml&lt;/strong&gt;&lt;/td&gt; 
+   &lt;td&gt;prek configuration file for security-focused audit hooks. Run separately with &lt;code&gt;prek run --all-files --config prek-audit.toml&lt;/code&gt;.&lt;/td&gt; 
+  &lt;/tr&gt; 
+  &lt;tr&gt; 
+   &lt;td&gt;&lt;strong&gt;&lt;a href=&quot;https://prettier.io/&quot;&gt;Prettier&lt;/a&gt;&lt;/strong&gt;&lt;/td&gt; 
+   &lt;td&gt;Opinionated code formatter for JavaScript, TypeScript, CSS, and JSON. Run as a prek hook.&lt;/td&gt; 
+  &lt;/tr&gt; 
+  &lt;tr&gt; 
+   &lt;td&gt;&lt;strong&gt;&lt;a href=&quot;https://react.dev/&quot;&gt;React&lt;/a&gt;&lt;/strong&gt;&lt;/td&gt; 
+   &lt;td&gt;JavaScript library for building user interfaces with a component model. Used in the &lt;code&gt;editor/&lt;/code&gt; workspace.&lt;/td&gt; 
+  &lt;/tr&gt; 
+  &lt;tr&gt; 
+   &lt;td&gt;&lt;strong&gt;&lt;a href=&quot;https://readthedocs.org/&quot;&gt;Read the Docs&lt;/a&gt;&lt;/strong&gt;&lt;/td&gt; 
+   &lt;td&gt;Free documentation hosting platform. Salam&#39;s MyST docs are automatically built and published there via &lt;code&gt;.readthedocs.yaml&lt;/code&gt;.&lt;/td&gt; 
+  &lt;/tr&gt; 
+  &lt;tr&gt; 
+   &lt;td&gt;&lt;strong&gt;&lt;a href=&quot;https://en.wikipedia.org/wiki/Read%E2%80%93eval%E2%80%93print_loop&quot;&gt;REPL&lt;/a&gt;&lt;/strong&gt;&lt;/td&gt; 
+   &lt;td&gt;Read-Eval-Print Loop, an interactive session where you type expressions and see results immediately. &lt;code&gt;salam cli&lt;/code&gt; starts a general REPL; &lt;code&gt;salam page&lt;/code&gt; starts a page REPL.&lt;/td&gt; 
+  &lt;/tr&gt; 
+  &lt;tr&gt; 
+   &lt;td&gt;&lt;strong&gt;&lt;a href=&quot;https://en.wikipedia.org/wiki/Right-to-left_script&quot;&gt;RTL (Right-to-Left)&lt;/a&gt;&lt;/strong&gt;&lt;/td&gt; 
+   &lt;td&gt;Text direction used by Arabic and Persian scripts. The Salam web playground supports RTL and switches direction when the Persian language is selected.&lt;/td&gt; 
+  &lt;/tr&gt; 
+  &lt;tr&gt; 
+   &lt;td&gt;&lt;strong&gt;&lt;a href=&quot;https://en.wikipedia.org/wiki/Semantic_analysis_(compilers)&quot;&gt;Semantic Analyzer&lt;/a&gt;&lt;/strong&gt;&lt;/td&gt; 
+   &lt;td&gt;Third stage of the compiler pipeline: resolves names, checks types, and validates the AST before code generation.&lt;/td&gt; 
+  &lt;/tr&gt; 
+  &lt;tr&gt; 
+   &lt;td&gt;&lt;strong&gt;&lt;a href=&quot;https://semver.org/&quot;&gt;SemVer (Semantic Versioning)&lt;/a&gt;&lt;/strong&gt;&lt;/td&gt; 
+   &lt;td&gt;Version numbering scheme (&lt;code&gt;MAJOR.MINOR.PATCH&lt;/code&gt;). Used by Bun&#39;s interactive update tooling and GitHub releases.&lt;/td&gt; 
+  &lt;/tr&gt; 
+  &lt;tr&gt; 
+   &lt;td&gt;&lt;strong&gt;&lt;a href=&quot;https://github.com/mvdan/sh&quot;&gt;shfmt&lt;/a&gt;&lt;/strong&gt;&lt;/td&gt; 
+   &lt;td&gt;Shell script formatter. Run as a prek manual-stage hook to normalise indentation and style in &lt;code&gt;.sh&lt;/code&gt; files.&lt;/td&gt; 
+  &lt;/tr&gt; 
+  &lt;tr&gt; 
+   &lt;td&gt;&lt;strong&gt;&lt;a href=&quot;https://github.com/super-linter/super-linter&quot;&gt;Super-Linter&lt;/a&gt;&lt;/strong&gt;&lt;/td&gt; 
+   &lt;td&gt;GitHub Actions workflow that runs a broad set of language-specific linters across the repository in CI.&lt;/td&gt; 
+  &lt;/tr&gt; 
+  &lt;tr&gt; 
+   &lt;td&gt;&lt;strong&gt;&lt;a href=&quot;https://tailwindcss.com/&quot;&gt;Tailwind CSS&lt;/a&gt;&lt;/strong&gt;&lt;/td&gt; 
+   &lt;td&gt;Utility-first CSS framework. Used in the Salam monorepo workspaces; integrated via the &lt;code&gt;@tailwindcss/vite&lt;/code&gt; plugin.&lt;/td&gt; 
+  &lt;/tr&gt; 
+  &lt;tr&gt; 
+   &lt;td&gt;&lt;strong&gt;&lt;a href=&quot;https://bellard.org/tcc/&quot;&gt;TCC (Tiny C Compiler)&lt;/a&gt;&lt;/strong&gt;&lt;/td&gt; 
+   &lt;td&gt;Lightweight, fast C compiler. The C backend&#39;s default C compiler, bundled with the Windows x86-64 and i686 releases.&lt;/td&gt; 
+  &lt;/tr&gt; 
+  &lt;tr&gt; 
+   &lt;td&gt;&lt;strong&gt;&lt;a href=&quot;https://en.wikipedia.org/wiki/Interpreter_(computing)&quot;&gt;Tree-walking interpreter&lt;/a&gt;&lt;/strong&gt;&lt;/td&gt; 
+   &lt;td&gt;An interpreter that evaluates the AST directly without first compiling to native code. Used by the web playground and via &lt;code&gt;salam run --backend=vm&lt;/code&gt; for pure-compute programs.&lt;/td&gt; 
+  &lt;/tr&gt; 
+  &lt;tr&gt; 
+   &lt;td&gt;&lt;strong&gt;&lt;a href=&quot;https://en.wikipedia.org/wiki/Text-based_user_interface&quot;&gt;TUI (Terminal User Interface)&lt;/a&gt;&lt;/strong&gt;&lt;/td&gt; 
+   &lt;td&gt;Interactive, keyboard-driven interface rendered in the terminal. Bun&#39;s &lt;code&gt;bun update -i&lt;/code&gt; flag opens a TUI for selecting which packages to upgrade.&lt;/td&gt; 
+  &lt;/tr&gt; 
+  &lt;tr&gt; 
+   &lt;td&gt;&lt;strong&gt;&lt;a href=&quot;https://www.typescriptlang.org/&quot;&gt;TypeScript&lt;/a&gt;&lt;/strong&gt;&lt;/td&gt; 
+   &lt;td&gt;Typed superset of JavaScript that compiles to plain JavaScript. Used in the &lt;code&gt;runner/&lt;/code&gt; workspace.&lt;/td&gt; 
+  &lt;/tr&gt; 
+  &lt;tr&gt; 
+   &lt;td&gt;&lt;strong&gt;&lt;a href=&quot;https://en.wikipedia.org/wiki/Upstream_(software_development)&quot;&gt;Upstream&lt;/a&gt;&lt;/strong&gt;&lt;/td&gt; 
+   &lt;td&gt;The original &lt;code&gt;SalamLang/Salam&lt;/code&gt; repository. Contributors add it as a Git remote (&lt;code&gt;git remote add upstream …&lt;/code&gt;) to keep their fork in sync.&lt;/td&gt; 
+  &lt;/tr&gt; 
+  &lt;tr&gt; 
+   &lt;td&gt;&lt;strong&gt;&lt;a href=&quot;https://en.wikipedia.org/wiki/Virtual_file_system&quot;&gt;Virtual filesystem&lt;/a&gt;&lt;/strong&gt;&lt;/td&gt; 
+   &lt;td&gt;Emscripten&#39;s in-browser filesystem layer. &lt;code&gt;build-wasm.sh&lt;/code&gt; preloads the &lt;code&gt;std/&lt;/code&gt; directory into it so import resolution and the layout schema work when running Salam in the browser.&lt;/td&gt; 
+  &lt;/tr&gt; 
+  &lt;tr&gt; 
+   &lt;td&gt;&lt;strong&gt;&lt;a href=&quot;https://vite.dev/&quot;&gt;Vite&lt;/a&gt;&lt;/strong&gt;&lt;/td&gt; 
+   &lt;td&gt;Frontend build tool and dev server. Used in the Salam monorepo to serve the editor workspace.&lt;/td&gt; 
+  &lt;/tr&gt; 
+  &lt;tr&gt; 
+   &lt;td&gt;&lt;strong&gt;&lt;a href=&quot;https://webassembly.org/&quot;&gt;WebAssembly (Wasm)&lt;/a&gt;&lt;/strong&gt;&lt;/td&gt; 
+   &lt;td&gt;Portable binary instruction format that runs at near-native speed in modern browsers. Salam&#39;s web playground is powered by a Wasm build of the compiler produced by Emscripten.&lt;/td&gt; 
+  &lt;/tr&gt; 
+  &lt;tr&gt; 
+   &lt;td&gt;&lt;strong&gt;&lt;a href=&quot;https://developers.cloudflare.com/workers/wrangler/&quot;&gt;Wrangler&lt;/a&gt;&lt;/strong&gt;&lt;/td&gt; 
+   &lt;td&gt;Cloudflare&#39;s CLI for building and deploying Workers. The &lt;code&gt;runner/&lt;/code&gt; workspace uses Wrangler for local development (&lt;code&gt;wrangler dev&lt;/code&gt;) and CI type generation.&lt;/td&gt; 
+  &lt;/tr&gt; 
+  &lt;tr&gt; 
+   &lt;td&gt;&lt;strong&gt;&lt;a href=&quot;https://github.com/adrienverge/yamllint&quot;&gt;yamllint&lt;/a&gt;&lt;/strong&gt;&lt;/td&gt; 
+   &lt;td&gt;YAML linter. Run as a prek hook to validate &lt;code&gt;.yml&lt;/code&gt; workflow and configuration files.&lt;/td&gt; 
+  &lt;/tr&gt; 
+ &lt;/tbody&gt; 
+&lt;/table&gt; 
+&lt;h2&gt;Licence&lt;/h2&gt; 
+&lt;p&gt;Salam is licensed under the &lt;strong&gt;GNU General Public License v3.0&lt;/strong&gt;. See &lt;a href=&quot;https://raw.githubusercontent.com/SalamLang/Salam/main/LICENSE&quot;&gt;LICENSE&lt;/a&gt;.&lt;/p&gt; 
+&lt;p&gt;One directory is deliberately excepted:&lt;/p&gt; 
+&lt;table&gt; 
+ &lt;thead&gt; 
+  &lt;tr&gt; 
+   &lt;th&gt;Path&lt;/th&gt; 
+   &lt;th&gt;Licence&lt;/th&gt; 
+  &lt;/tr&gt; 
+ &lt;/thead&gt; 
+ &lt;tbody&gt; 
+  &lt;tr&gt; 
+   &lt;td&gt;Everything not listed below&lt;/td&gt; 
+   &lt;td&gt;GPL-3.0&lt;/td&gt; 
+  &lt;/tr&gt; 
+  &lt;tr&gt; 
+   &lt;td&gt;&lt;a href=&quot;https://raw.githubusercontent.com/SalamLang/Salam/main/extensions/vscode/&quot;&gt;&lt;code&gt;extensions/vscode/&lt;/code&gt;&lt;/a&gt;&lt;/td&gt; 
+   &lt;td&gt;MIT, see &lt;a href=&quot;https://raw.githubusercontent.com/SalamLang/Salam/main/extensions/vscode/LICENSE&quot;&gt;extensions/vscode/LICENSE&lt;/a&gt;&lt;/td&gt; 
+  &lt;/tr&gt; 
+ &lt;/tbody&gt; 
+&lt;/table&gt; 
+&lt;p&gt;The Visual Studio Code extension, and in particular the TextMate grammar it ships at &lt;code&gt;extensions/vscode/syntaxes/salam.tmLanguage.json&lt;/code&gt;, is MIT so that other projects can vendor it. Syntax highlighting is only useful if editors, code-hosting sites and documentation tools can embed it, and several will not accept a copyleft grammar. &lt;a href=&quot;https://github.com/github-linguist/linguist&quot;&gt;GitHub Linguist&lt;/a&gt;, for example, accepts grammar dependencies only under permissive licences.&lt;/p&gt; 
+&lt;p&gt;The files the extension actually publishes are all editor data with no GPL dependency. Its &lt;code&gt;src/&lt;/code&gt; and &lt;code&gt;scripts/&lt;/code&gt; are written in Salam and import the standard library, so they are GPL-derived when built, and &lt;a href=&quot;https://raw.githubusercontent.com/SalamLang/Salam/main/extensions/vscode/.vscodeignore&quot;&gt;&lt;code&gt;.vscodeignore&lt;/code&gt;&lt;/a&gt; keeps both out of the published &lt;code&gt;.vsix&lt;/code&gt;. See &lt;a href=&quot;https://raw.githubusercontent.com/SalamLang/Salam/main/extensions/vscode/README.md#licence&quot;&gt;extensions/vscode/README.md&lt;/a&gt; for the detail.&lt;/p&gt; 
+&lt;p&gt;Keeping the exception inside the monorepo means the grammar stays generated from the compiler&#39;s own keyword tables and cannot drift out of step with the language.&lt;/p&gt; 
+&lt;hr /&gt; 
+&lt;p&gt;© 2024-2026 Salam Language Team&lt;/p&gt;</description>
+      
+      <media:content url="https://opengraph.githubassets.com/30562a51d9e8242968a31e99a01ce1a6a0c1cab2180afe9cc45c282fb2b4ab41/SalamLang/Salam" medium="image" />
+      
+    </item>
+    
+    <item>
+      <title>billryan/resume</title>
+      <link>https://github.com/billryan/resume</link>
+      <description>&lt;p&gt;An elegant \LaTeX\ résumé template. 大陆镜像 https://gods.coding.net/p/resume/git&lt;/p&gt;&lt;hr&gt;&lt;h1&gt;Résumé&lt;/h1&gt; 
+&lt;p&gt;Hit branch &lt;a href=&quot;https://github.com/billryan/resume/tree/zh_CN&quot;&gt;zh_CN&lt;/a&gt; if you want a Simplified Chinese résumé.&lt;/p&gt; 
+&lt;p&gt;中文用户请前往 &lt;a href=&quot;https://github.com/billryan/resume/tree/zh_CN&quot;&gt;zh_CN&lt;/a&gt; 分支。&lt;/p&gt; 
+&lt;p&gt;An elegant \LaTeX\ résumé template, compiled with \XeLaTeX. Inspired by&lt;/p&gt; 
+&lt;ul&gt; 
+ &lt;li&gt;&lt;a href=&quot;https://github.com/zachscrivena/simple-resume-cv&quot;&gt;zachscrivena/simple-resume-cv&lt;/a&gt;&lt;/li&gt; 
+ &lt;li&gt;&lt;a href=&quot;https://www.ctan.org/pkg/res&quot;&gt;res&lt;/a&gt;&lt;/li&gt; 
+ &lt;li&gt;&lt;a href=&quot;http://www.jianxu.net/en/files/JianXu_CV.pdf&quot;&gt;JianXu&#39;s CV&lt;/a&gt;&lt;/li&gt; 
+ &lt;li&gt;&lt;a href=&quot;http://www.stat.berkeley.edu/~paciorek/computingTips/Latex_template_creating_CV_.html&quot;&gt;paciorek&#39;s CV/Resume template&lt;/a&gt;&lt;/li&gt; 
+ &lt;li&gt;&lt;a href=&quot;https://www.sharelatex.com/blog/2011/03/27/how-to-write-a-latex-class-file-and-design-your-own-cv.html&quot;&gt;How to write a LaTeX class file and design your own CV (Part 1) - ShareLaTeX&lt;/a&gt;&lt;/li&gt; 
+&lt;/ul&gt; 
+&lt;h2&gt;Features&lt;/h2&gt; 
+&lt;ul&gt; 
+ &lt;li&gt;Easy to further customize or extend&lt;/li&gt; 
+ &lt;li&gt;Full support for unicode characters (e.g. CJK) with \XeLaTeX\&lt;/li&gt; 
+ &lt;li&gt;Perfect Simplified Chinese fonts supported with Adobefonts&lt;/li&gt; 
+ &lt;li&gt;FontAwesome 4.6.3 support&lt;/li&gt; 
+&lt;/ul&gt; 
+&lt;h2&gt;Quick Start&lt;/h2&gt; 
+&lt;ul&gt; 
+ &lt;li&gt;Fork this repository&lt;/li&gt; 
+ &lt;li&gt;Add information about you directly in GitHub&lt;/li&gt; 
+ &lt;li&gt;Compile TeX file to PDF with &lt;a href=&quot;https://latexonline.cc/&quot;&gt;LaTeX.Online&lt;/a&gt;&lt;/li&gt; 
+ &lt;li&gt;Can also use Overleaf for online compilation with &lt;a href=&quot;https://www.overleaf.com/latex/templates/bill-ryans-elegant-latex-resume/xcqmhktmzmsw&quot;&gt;template&lt;/a&gt;&lt;/li&gt; 
+&lt;/ul&gt; 
+&lt;h3&gt;Sample Output&lt;/h3&gt; 
+&lt;p&gt;&lt;img src=&quot;https://user-images.githubusercontent.com/25968335/131621921-65ab1862-1f56-47ef-9d58-8d5149bec841.png&quot; alt=&quot;English&quot; /&gt; &lt;img src=&quot;https://user-images.githubusercontent.com/25968335/131621960-1cafb3c2-114b-4e90-8b04-bd9b949a6e9d.png&quot; alt=&quot;English with photo&quot; /&gt; &lt;img src=&quot;https://user-images.githubusercontent.com/25968335/131621980-c004f2a6-4199-4676-8a97-5d2cb165402f.png&quot; alt=&quot;简体中文&quot; /&gt;&lt;/p&gt; 
+&lt;ul&gt; 
+ &lt;li&gt;&lt;a href=&quot;https://github.com/billryan/resume/files/3463503/resume.pdf&quot;&gt;English PDF&lt;/a&gt;&lt;/li&gt; 
+ &lt;li&gt;&lt;a href=&quot;https://github.com/billryan/resume/files/3463501/resume_photo.pdf&quot;&gt;English with photo PDF&lt;/a&gt;&lt;/li&gt; 
+ &lt;li&gt;&lt;a href=&quot;https://github.com/billryan/resume/files/3463502/resume-zh_CN.pdf&quot;&gt;简体中文 PDF&lt;/a&gt;&lt;/li&gt; 
+&lt;/ul&gt; 
+&lt;h2&gt;Usage&lt;/h2&gt; 
+&lt;ol&gt; 
+ &lt;li&gt;Edit in Overleaf online Web &lt;a href=&quot;https://www.overleaf.com/latex/templates/bill-ryans-elegant-latex-resume/xcqmhktmzmsw&quot;&gt;template&lt;/a&gt;&lt;/li&gt; 
+ &lt;li&gt;Compile tex on your Computer&lt;/li&gt; 
+&lt;/ol&gt; 
+&lt;p&gt;If you only need a résumé in English or have installed Adobe Simplified Chinese on your OS, &lt;strong&gt;It would be better to clone only the master branch,&lt;/strong&gt; since the Simplified Chinese fonts files are too large.&lt;/p&gt; 
+&lt;pre&gt;&lt;code&gt;git clone https://github.com/billryan/resume.git --branch master --depth 1 --single-branch &amp;lt;folder&amp;gt;
+&lt;/code&gt;&lt;/pre&gt; 
+&lt;h2&gt;License&lt;/h2&gt; 
+&lt;p&gt;&lt;a href=&quot;http://opensource.org/licenses/MIT&quot;&gt;The MIT License (MIT)&lt;/a&gt;&lt;/p&gt; 
+&lt;p&gt;Copyrighted fonts are not subjected to this License.&lt;/p&gt;</description>
+      
+      <media:content url="https://opengraph.githubassets.com/c8dbdb43d4c251bfcd39324847c767ef63834f4410497566a8dc458c25fe919b/billryan/resume" medium="image" />
+      
+    </item>
+    
+    <item>
+      <title>rstudio/cheatsheets</title>
+      <link>https://github.com/rstudio/cheatsheets</link>
+      <description>&lt;p&gt;Posit Cheat Sheets - Can also be found at https://posit.co/resources/cheatsheets/.&lt;/p&gt;&lt;hr&gt;&lt;h2&gt;Posit Cheatsheets&lt;/h2&gt; 
+&lt;img src=&quot;https://raw.githubusercontent.com/rstudio/cheatsheets/main/pngs/rstudio-ide.png&quot; width=&quot;364&quot; height=&quot;288&quot; align=&quot;right&quot; /&gt; 
+&lt;p&gt;The cheatsheets make it easy to learn about and use some of our favorite packages. They are published in their respective PDF versions here: &lt;a href=&quot;https://posit.co/resources/cheatsheets/&quot;&gt;https://posit.co/resources/cheatsheets/&lt;/a&gt;, some are also available in the RStudio IDE under Help &amp;gt; Cheatsheets.&lt;/p&gt; 
+&lt;p&gt;We are also starting to make some cheatsheets available in a more accessible, text-based HTML format. These are available at &lt;a href=&quot;https://rstudio.github.io/cheatsheets/&quot;&gt;https://rstudio.github.io/cheatsheets/&lt;/a&gt;.&lt;/p&gt; 
+&lt;p&gt;This repository contains the source files of the current, archived and translated versions.&lt;/p&gt; 
+&lt;p&gt;The cheatsheets use the creative commons copyright. Please see the LICENSE document for more details.&lt;/p&gt; 
+&lt;h2&gt;Translations&lt;/h2&gt; 
+&lt;p&gt;If you wish to contribute to this effort by translating a cheatsheet, please feel free to use the source Keynote file. To submit a translation, please use a Pull Request via GitHub. See the &lt;a href=&quot;https://github.com/rstudio/cheatsheets/raw/main/.github/CONTRIBUTING.md&quot;&gt;contributing guidelines&lt;/a&gt; for more information.&lt;/p&gt; 
+&lt;h2&gt;HTML cheatsheets&lt;/h2&gt; 
+&lt;p&gt;If you wish to provide an HTML cheatsheet version, please create a Pull Request with a new &lt;code&gt;.qmd&lt;/code&gt; file in the &lt;code&gt;html/&lt;/code&gt; directory of this repository. Use one of the existing &lt;code&gt;qmd&lt;/code&gt; files there as a starting point/template. These should not be duplicates of the pdf versions - they should be text-based so they are more accessible to people with visual impairments. Use of images should be minimized, and any images should include appropriate alternative text.&lt;/p&gt; 
+&lt;h2&gt;Tips for making a new cheatsheet&lt;/h2&gt; 
+&lt;p&gt;&lt;strong&gt;Cheatsheets are not meant to be text or documentation!&lt;/strong&gt; They are scannable visual aids that use layout and visual mnemonics to help people zoom to the functions they need. Think of cheatsheets as a quick reference, with the emphasis on quick. Here&#39;s an analogy:&lt;/p&gt; 
+&lt;blockquote&gt; 
+ &lt;p&gt;A cheatsheet is more like a well-organized computer menu bar that leads you to a command than like a manual that documents each command.&lt;/p&gt; 
+&lt;/blockquote&gt; 
+&lt;p&gt;Everything about your cheatsheet should be designed to lead users to essential information &lt;em&gt;quickly&lt;/em&gt;. If you are summarizing the documentation manual, you are doing it wrong! Here are some tips to help you do it right:&lt;/p&gt; 
+&lt;h3&gt;Getting Started&lt;/h3&gt; 
+&lt;ol&gt; 
+ &lt;li&gt; &lt;p&gt;RStudio cheatsheets are hosted at &lt;a href=&quot;https://github.com/rstudio/cheatsheets&quot;&gt;https://github.com/rstudio/cheatsheets&lt;/a&gt;. You can submit new cheatsheets to the repository with a pull request. See the &lt;a href=&quot;https://github.com/rstudio/cheatsheets/raw/main/.github/CONTRIBUTING.md&quot;&gt;contributing guidelines&lt;/a&gt; for more information.&lt;/p&gt; &lt;/li&gt; 
+ &lt;li&gt; &lt;p&gt;The files &lt;a href=&quot;https://github.com/rstudio/cheatsheets/raw/main/keynotes/0-template.key&quot;&gt;keynotes/0-template.key&lt;/a&gt; and &lt;a href=&quot;https://github.com/rstudio/cheatsheets/raw/main/powerpoints/0-template.pptx&quot;&gt;powerpoints/0-template.ppt&lt;/a&gt; are official templates that contain some helpful tips.&lt;/p&gt; &lt;/li&gt; 
+ &lt;li&gt; &lt;p&gt;You may find it easiest to create a new cheatsheet by duplicating the most recent Keynote / Powerpoint cheatsheet and then heavily editing it—that&#39;s what I do!&lt;/p&gt; &lt;/li&gt; 
+&lt;/ol&gt; 
+&lt;h3&gt;Process&lt;/h3&gt; 
+&lt;p&gt;Budget more time than you expect to make the sheets. So far, I&#39;ve found this process to be the least time consuming:&lt;/p&gt; 
+&lt;ol&gt; 
+ &lt;li&gt; &lt;p&gt;&lt;strong&gt;Identify which functions to include&lt;/strong&gt; by reading the package web page and vignettes. I try to limit my cheatsheets to the essentials.&lt;/p&gt; &lt;/li&gt; 
+ &lt;li&gt; &lt;p&gt;&lt;strong&gt;Organize the functions&lt;/strong&gt; into meaningful, self-explanatory groups. Each group should address a common problem or task.&lt;/p&gt; &lt;/li&gt; 
+ &lt;li&gt; &lt;p&gt;&lt;strong&gt;Think about how to visualize the purpose of each function.&lt;/strong&gt; Visual mnemonics are easier to scan than text, which all looks the same.&lt;/p&gt; &lt;/li&gt; 
+ &lt;li&gt; &lt;p&gt;&lt;strong&gt;Think about&lt;/strong&gt; what &lt;strong&gt;key mental models&lt;/strong&gt;, definitions, or explanations the cheatsheet should contain in addition to the functions. Ideally, use these to explain the visualizations.&lt;/p&gt; &lt;/li&gt; 
+ &lt;li&gt; &lt;p&gt;&lt;strong&gt;Sketch out several possible layouts&lt;/strong&gt; for the sheet. Take care to put the more basic and/or pre-requisite content above and to the left of other content. Try to keep related content on the same side of the page. often your final layout will itself be a &quot;mental map&quot; for the topic of the cheatsheet.&lt;/p&gt; &lt;/li&gt; 
+ &lt;li&gt; &lt;p&gt;&lt;strong&gt;Type out all of the explanations and function descriptions&lt;/strong&gt; that you plan to include. Lay them out. Use placeholders for the visuals. Verify that everything fits. White space is very important. Use it to make the sheet scannable and to isolate content groups. Retain white space, even if it means smaller text.&lt;/p&gt; &lt;/li&gt; 
+ &lt;li&gt; &lt;p&gt;&lt;strong&gt;Make the visuals.&lt;/strong&gt; They take the longest, so I save them for last or make them as I do step 6.&lt;/p&gt; &lt;/li&gt; 
+ &lt;li&gt; &lt;p&gt;&lt;strong&gt;Tweak until happy.&lt;/strong&gt;&lt;/p&gt; &lt;/li&gt; 
+&lt;/ol&gt; 
+&lt;h3&gt;Visual Design&lt;/h3&gt; 
+&lt;ol&gt; 
+ &lt;li&gt; &lt;p&gt;&lt;strong&gt;Use the existing theme&lt;/strong&gt; that you see in the cheatsheets. It is cohesive and black and white printer friendly.&lt;/p&gt; &lt;/li&gt; 
+ &lt;li&gt; &lt;p&gt;&lt;strong&gt;Choose a highlight color&lt;/strong&gt; to use throughout your cheatsheet, and repeat this highlight color in the background of the top right corner. Ideally you could find a color that is different enough from the other cheatsheets that you can quickly tell yours apart when flipping through a booklet of cheatsheets.&lt;/p&gt; &lt;/li&gt; 
+ &lt;li&gt; &lt;p&gt;&lt;strong&gt;Use a second color sparingly or not at all&lt;/strong&gt; to draw attention to where it is needed and to differentiate different groupings of content.&lt;/p&gt; &lt;/li&gt; 
+ &lt;li&gt; &lt;p&gt;&lt;strong&gt;Include lots of white space.&lt;/strong&gt;&lt;/p&gt; &lt;/li&gt; 
+ &lt;li&gt; &lt;p&gt;&lt;strong&gt;Visually differentiate groups of content.&lt;/strong&gt; Backgrounds, boxes, side bars, and headers are helpful here. It is very useful for the user to know immediately where one group of content begins and where one ends. Our &quot;gradation headers&quot; fail here, so think of better solutions if possible.&lt;/p&gt; &lt;/li&gt; 
+ &lt;li&gt; &lt;p&gt;&lt;strong&gt;Align things&lt;/strong&gt; to guides, i.e. align things across the page. It helps define the white space and makes the cheat more orderly and professional.&lt;/p&gt; &lt;/li&gt; 
+ &lt;li&gt; &lt;p&gt;&lt;strong&gt;Make the text no smaller than ~10pt.&lt;/strong&gt;&lt;/p&gt; &lt;/li&gt; 
+ &lt;li&gt; &lt;p&gt;&lt;strong&gt;If the letters are white on a colored background&lt;/strong&gt;, make the font thicker - semibold or bold.&lt;/p&gt; &lt;/li&gt; 
+ &lt;li&gt; &lt;p&gt;&lt;strong&gt;Save bold text&lt;/strong&gt; for simple, important statements, or to draw scanning eyes to important words, such as words that identify the topic discussed. Don&#39;t make an entire paragraph bold text.&lt;/p&gt; &lt;/li&gt; 
+&lt;/ol&gt; 
+&lt;h3&gt;Content&lt;/h3&gt; 
+&lt;ol&gt; 
+ &lt;li&gt; &lt;p&gt;&lt;strong&gt;Include a hex sticker, IDE screenshot, or other branding material&lt;/strong&gt;. The cheatsheets have a second function as marketing material.&lt;/p&gt; &lt;/li&gt; 
+ &lt;li&gt; &lt;p&gt;&lt;strong&gt;Include a &lt;a href=&quot;https://creativecommons.org/&quot;&gt;Creative Commons Copyright&lt;/a&gt;&lt;/strong&gt; to make the sheet easy to share. You&#39;ll find one baked into every cheatsheet and the template.&lt;/p&gt; &lt;/li&gt; 
+ &lt;li&gt; &lt;p&gt;&lt;strong&gt;Be very concise&lt;/strong&gt; - rely on diagrams where possible.&lt;/p&gt; &lt;/li&gt; 
+ &lt;li&gt; &lt;p&gt;&lt;strong&gt;Pay attention to the details!&lt;/strong&gt; Your readers sure will... so be correct.&lt;/p&gt; &lt;/li&gt; 
+ &lt;li&gt; &lt;p&gt;&lt;strong&gt;If in doubt, leave it out.&lt;/strong&gt; There is a documentation manual after all.&lt;/p&gt; &lt;/li&gt; 
+ &lt;li&gt; &lt;p&gt;&lt;strong&gt;Code comments inform, but fail&lt;/strong&gt; to draw the readers attention. It is better to use arrows, speech bubbles, etc. for important information. If it is not important information, leave it out.&lt;/p&gt; &lt;/li&gt; 
+ &lt;li&gt; &lt;p&gt;&lt;strong&gt;Simple working examples are more helpful than documentation details.&lt;/strong&gt; They meet the user at his or her pain points, demonstrating code, and reminding users how to run it, with the least context shifting.&lt;/p&gt; &lt;/li&gt; 
+ &lt;li&gt; &lt;p&gt;Add some concise text to &lt;strong&gt;help the user make sense of your sections and diagrams&lt;/strong&gt;. Images are best, but readers need to be able to interpret them.&lt;/p&gt; &lt;/li&gt; 
+&lt;/ol&gt; 
+&lt;h3&gt;Summary&lt;/h3&gt; 
+&lt;p&gt;Your cheatsheet has two goals. First, to help users find essential information quickly, and second, to prevent confusion while doing the above. Your best strategy will be to limit the amount of information you put into the cheatsheet and to lay that information out intuitively and visually. This approach will make your cheatsheet equally useful as a teaching tool, programming tool, or marketing tool.&lt;/p&gt; 
+&lt;p&gt;Cheatsheets fall squarely on the &lt;em&gt;human-facing side of software design&lt;/em&gt;. They focus on human attention. What does that mean? When you write documentation, your job is to fill in all of the relevant details—that&#39;s a software facing job, you need to know the software to do it. You assume that interested humans will find their way to your details on their own (and understand them when they do!). When you make a cheatsheet, your job flips. You assume that the relevant details already exist in the documentation. Your job is to help interested humans find them and understand them. Your job is to guide the human&#39;s attention. Don&#39;t just write, design.&lt;/p&gt; 
+&lt;h2&gt;Website&lt;/h2&gt; 
+&lt;p&gt;This repo is deployed as a quarto website at &lt;a href=&quot;https://rstudio.github.io/cheatsheets/&quot;&gt;https://rstudio.github.io/cheatsheets/&lt;/a&gt;. It uses &lt;a href=&quot;https://rstudio.github.io/renv/&quot;&gt;renv&lt;/a&gt; to manage the dependencies to render the site (in particular the &lt;code&gt;html/*.qmd&lt;/code&gt; files that generate the HTML cheatsheets). Packages that are required to render these cheatsheets should be list in &lt;code&gt;DESCRIPTION&lt;/code&gt; so that they are reliably discovered by &lt;code&gt;renv::snapshot()&lt;/code&gt;.&lt;/p&gt; 
+&lt;p&gt;We prefer the Quarto cheatsheets to set &lt;code&gt;eval: true&lt;/code&gt; and &lt;code&gt;output: false&lt;/code&gt; in the &lt;code&gt;execute&lt;/code&gt; options (vs &lt;code&gt;eval: false&lt;/code&gt;) as this helps to ensure the code in them still works when they are rerun. Exceptions can be made on a per-chunk basis, and some (e.g., keras) are not really feasible to run all the time due to complex installation.&lt;/p&gt;</description>
+      
+      <media:content url="https://opengraph.githubassets.com/bfc607dee56bd65b5a896562df23630d15deaeaed7389a02266791324a388169/rstudio/cheatsheets" medium="image" />
+      
+    </item>
+    
+    <item>
+      <title>Introduction-to-Autonomous-Robots/Introduction-to-Autonomous-Robots</title>
+      <link>https://github.com/Introduction-to-Autonomous-Robots/Introduction-to-Autonomous-Robots</link>
+      <description>&lt;p&gt;Introduction to Autonomous Robots&lt;/p&gt;&lt;hr&gt;&lt;h1&gt;Introduction-to-Autonomous-Robots&lt;/h1&gt; 
+&lt;p&gt;An open textbook focusing on computational principles of autonomous robots. The source-code is released under Creative Commons 4.0 (CC-BY-NC-ND), whereas the print version is copyrighted by MIT Press. You are therefore permitted to use images and content from the book for non-commercial purposes (including teaching) with proper attribution, but you cannot post compiled versions of the book online.&lt;/p&gt; 
+&lt;p&gt;The book is available on Amazon &lt;a href=&quot;https://www.amazon.com/Introduction-Autonomous-Robots-Mechanisms-Algorithms/dp/0262047551&quot;&gt;Introduction to Autonomous Robots&lt;/a&gt;, you can also review it and/or rate it there.&lt;/p&gt; 
+&lt;h2&gt;How to compile&lt;/h2&gt; 
+&lt;p&gt;Due to copyright issues, we are not allowed to have a freely available PDF version of this book online. However, you can create one yourself if you so choose! In order to compile a PDF of this book yourself, you either need a working implementation of Latex on your computer or use the online Latex editor &lt;a href=&quot;http://overleaf.com&quot;&gt;overleaf.com&lt;/a&gt;.&lt;/p&gt; 
+&lt;h3&gt;Overleaf compilation&lt;/h3&gt; 
+&lt;p&gt;On overleaf, you can either upload a zip file of the source code (&quot;download ZIP&quot; option underneath the green &quot;Code&quot; button on this page), or fork the project into your Github account and import it directly into Overleaf from there.&lt;/p&gt; 
+&lt;h3&gt;Latex Compilation&lt;/h3&gt; 
+&lt;h4&gt;Prerequisites&lt;/h4&gt; 
+&lt;ul&gt; 
+ &lt;li&gt;LaTeX installation with &lt;code&gt;pdflatex&lt;/code&gt; and &lt;code&gt;bibtex&lt;/code&gt;&lt;/li&gt; 
+ &lt;li&gt;ImageMagick (for converting missing figures)&lt;/li&gt; 
+&lt;/ul&gt; 
+&lt;h4&gt;Compilation Steps&lt;/h4&gt; 
+&lt;pre&gt;&lt;code class=&quot;language-bash&quot;&gt;pdflatex -interaction=nonstopmode book.tex
+bibtex book
+pdflatex -interaction=nonstopmode book.tex
+pdflatex -interaction=nonstopmode book.tex
+&lt;/code&gt;&lt;/pre&gt; 
+&lt;p&gt;The final PDF will be generated as &lt;code&gt;book.pdf&lt;/code&gt;.&lt;/p&gt; 
+&lt;h4&gt;Notes&lt;/h4&gt; 
+&lt;ul&gt; 
+ &lt;li&gt;The &lt;code&gt;-interaction=nonstopmode&lt;/code&gt; flag allows compilation to continue past non-fatal errors&lt;/li&gt; 
+ &lt;li&gt;Multiple pdflatex runs are needed to resolve cross-references and citations&lt;/li&gt; 
+ &lt;li&gt;Some warnings about overfull boxes are normal and don&#39;t affect the final output&lt;/li&gt; 
+&lt;/ul&gt; 
+&lt;h2&gt;Citation&lt;/h2&gt; 
+&lt;p&gt;This book can be cited as follows:&lt;/p&gt; 
+&lt;blockquote&gt; 
+ &lt;p&gt;Nikolaus Correll, Bradley Hayes, Christoffer Heckman and Alessandro Roncone. Introduction to Autonomous Robots: Mechanisms, Sensors, Actuators, and Algorithms, MIT Press, 2022 (forthcoming).&lt;/p&gt; 
+&lt;/blockquote&gt; 
+&lt;pre&gt;&lt;code&gt;@book{correll2022introduction,
+  title={ Introduction to Autonomous Robots: Mechanisms, Sensors, Actuators, and Algorithms},
+  author={Correll, Nikolaus and Hayes, Bradley, and Heckman, Christoffer, and Roncone, Alessandro},
+  year={2022},
+  edition={1st},
+  publisher={MIT Press, Cambridge, MA}
+}
+&lt;/code&gt;&lt;/pre&gt;</description>
+      
+      <media:content url="https://opengraph.githubassets.com/2e638810d9b83f2e1d349b44c248c73bc267fd42a0f403dfbdec553c2012a685/Introduction-to-Autonomous-Robots/Introduction-to-Autonomous-Robots" medium="image" />
+      
+    </item>
+    
+    <item>
+      <title>sb2nov/resume</title>
+      <link>https://github.com/sb2nov/resume</link>
+      <description>&lt;p&gt;Software developer resume in Latex&lt;/p&gt;&lt;hr&gt;&lt;p&gt;A single-page, one-column resume for software developers. It uses the base latex templates and fonts to provide ease of use and installation when trying to update the resume. The different sections are clearly documented and custom commands are used to provide consistent formatting. The three main sections in the resume are education, experience, and projects.&lt;/p&gt; 
+&lt;h3&gt;Motivation&lt;/h3&gt; 
+&lt;p&gt;I created this template as managing a resume on Google Docs was hard and changing any formatting was too difficult since it had to be applied in multiple places.&lt;/p&gt; 
+&lt;p&gt;Most currently available templates either focus on two columns, or are multiple pages long that didn&#39;t work well for career fairs or online applications.&lt;/p&gt; 
+&lt;h3&gt;Quick start&lt;/h3&gt; 
+&lt;p&gt;Get started quickly using &lt;a href=&quot;https://www.overleaf.com/latex/templates/software-engineer-resume/gqxmqsvsbdjf&quot;&gt;Overleaf&lt;/a&gt; template.&lt;/p&gt; 
+&lt;h3&gt;Build using Docker&lt;/h3&gt; 
+&lt;pre&gt;&lt;code class=&quot;language-sh&quot;&gt;docker build -t latex .
+docker run --rm -i -v &quot;$PWD&quot;:/data latex pdflatex sourabh_bajaj_resume.tex
+&lt;/code&gt;&lt;/pre&gt; 
+&lt;h3&gt;Preview&lt;/h3&gt; 
+&lt;p&gt;&lt;img src=&quot;https://raw.githubusercontent.com/sb2nov/resume/master/resume_preview.png&quot; alt=&quot;Resume Screenshot&quot; /&gt;&lt;/p&gt; 
+&lt;h3&gt;License&lt;/h3&gt; 
+&lt;p&gt;Format is MIT but all the data is owned by Sourabh Bajaj.&lt;/p&gt;</description>
+      
+      <media:content url="https://opengraph.githubassets.com/2d8fa291aa23f87ce14f671770a1e7d617f6c9788514a109521fc876979aec78/sb2nov/resume" medium="image" />
+      
+    </item>
+    
+  </channel>
+</rss>

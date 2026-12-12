@@ -1,0 +1,100 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:media="http://search.yahoo.com/mrss/">
+  <channel>
+    <title>GitHub Go Template Daily Trending</title>
+    <description>Daily Trending of Go Template in GitHub</description>
+    <pubDate>Sat, 12 Dec 2026 15:19:25 GMT</pubDate>
+    <link>http://mshibanami.github.io/GitHubTrendingRSS</link>
+    
+    <item>
+      <title>trueforge-org/truecharts</title>
+      <link>https://github.com/trueforge-org/truecharts</link>
+      <description>&lt;p&gt;Community Helm Chart Repository&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://opengraph.githubassets.com/d0d34c85d62ba3bc942d4a4643ffd99518f919ccd9dc06e671fae07c83c1c286/trueforge-org/truecharts" medium="image" />
+      
+    </item>
+    
+    <item>
+      <title>zabbix/zabbix</title>
+      <link>https://github.com/zabbix/zabbix</link>
+      <description>&lt;p&gt;Real-time monitoring of IT components and services, such as networks, servers, VMs, applications and the cloud.&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://opengraph.githubassets.com/fce3f6e1b938a8803ce1a139e48d7f9f4948d5b0766ed89502275edeab3040d5/zabbix/zabbix" medium="image" />
+      
+    </item>
+    
+    <item>
+      <title>cloudnative-pg/charts</title>
+      <link>https://github.com/cloudnative-pg/charts</link>
+      <description>&lt;p&gt;Official Helm charts for the operator, database clusters and the Barman Cloud plugin.&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://opengraph.githubassets.com/d32b9d403c3f216a9975e8734fdd50a2e10b54a6bb0e7300ce68bf65cb876d7c/cloudnative-pg/charts" medium="image" />
+      
+    </item>
+    
+    <item>
+      <title>bitnami/charts</title>
+      <link>https://github.com/bitnami/charts</link>
+      <description>&lt;p&gt;Bitnami Helm Charts&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://opengraph.githubassets.com/62d7884c979926b7e1a4177083f572b5c53b3c7fa75ae074f74d75ba2e01e6c7/bitnami/charts" medium="image" />
+      
+    </item>
+    
+    <item>
+      <title>traefik/traefik-helm-chart</title>
+      <link>https://github.com/traefik/traefik-helm-chart</link>
+      <description>&lt;p&gt;Traefik Proxy Helm Chart&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://opengraph.githubassets.com/02203b4f1947cde36b8bf6da6f4d0f85d2dc7ead340801138df7f562736595f8/traefik/traefik-helm-chart" medium="image" />
+      
+    </item>
+    
+    <item>
+      <title>GoogleCloudPlatform/magic-modules</title>
+      <link>https://github.com/GoogleCloudPlatform/magic-modules</link>
+      <description>&lt;p&gt;Add Google Cloud Platform support to Terraform&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://repository-images.githubusercontent.com/114834469/a3545980-8266-11e9-8f93-b0227549cea7" medium="image" />
+      
+    </item>
+    
+    <item>
+      <title>awesome-jellyfin/awesome-jellyfin</title>
+      <link>https://github.com/awesome-jellyfin/awesome-jellyfin</link>
+      <description>&lt;p&gt;A Collection of Awesome Jellyfin Plugins, Themes, Guides and More!&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://repository-images.githubusercontent.com/536260952/fa7f0b81-0382-44f4-ba86-a0316282dcc3" medium="image" />
+      
+    </item>
+    
+    <item>
+      <title>windmill-labs/windmill-helm-charts</title>
+      <link>https://github.com/windmill-labs/windmill-helm-charts</link>
+      <description>&lt;p style=&quot;color:#586069;&quot;&gt;&lt;em&gt;No description/README provided.&lt;/em&gt;&lt;/p&gt;</description>
+      
+      <media:content url="https://opengraph.githubassets.com/9e9897a20ec91217bf616fdc7cdc07e83b21df7db4a0460498c5909cab75fff1/windmill-labs/windmill-helm-charts" medium="image" />
+      
+    </item>
+    
+    <item>
+      <title>CrunchyData/postgres-operator-examples</title>
+      <link>https://github.com/CrunchyData/postgres-operator-examples</link>
+      <description>&lt;p&gt;Examples for deploying applications with PGO, the Postgres Operator from Crunchy Data&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://opengraph.githubassets.com/4d1359c074cd79b69ecc25213243f82e81ceee391b1d2c284549e5c042f24552/CrunchyData/postgres-operator-examples" medium="image" />
+      
+    </item>
+    
+    <item>
+      <title>grafana/helm-charts</title>
+      <link>https://github.com/grafana/helm-charts</link>
+      <description>&lt;p style=&quot;color:#586069;&quot;&gt;&lt;em&gt;No description/README provided.&lt;/em&gt;&lt;/p&gt;</description>
+      
+      <media:content url="https://opengraph.githubassets.com/f78b7b32ecf618cf99d1e5931b1188b42b2b8bb1ea02cafb70c8093b13471964/grafana/helm-charts" medium="image" />
+      
+    </item>
+    
+  </channel>
+</rss>

@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:media="http://search.yahoo.com/mrss/">
+  <channel>
+    <title>GitHub CMake Monthly Trending</title>
+    <description>Monthly Trending of CMake in GitHub</description>
+    <pubDate>Sat, 12 Dec 2026 15:37:50 GMT</pubDate>
+    <link>http://mshibanami.github.io/GitHubTrendingRSS</link>
+    
+    <item>
+      <title>microsoft/vcpkg</title>
+      <link>https://github.com/microsoft/vcpkg</link>
+      <description>&lt;p&gt;C++ Library Manager for Windows, Linux, and MacOS&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://opengraph.githubassets.com/a444904eb505762e8726eaca23367116d5dfe1c0790a7757aceb1e68cf71b204/microsoft/vcpkg" medium="image" />
+      
+    </item>
+    
+    <item>
+      <title>shinchiro/mpv-winbuild-cmake</title>
+      <link>https://github.com/shinchiro/mpv-winbuild-cmake</link>
+      <description>&lt;p&gt;CMake-based MinGW-w64 Cross Toolchain&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://opengraph.githubassets.com/f0dd324dd1e33e203725d40fc0a7b83b7ef441ea444967b40c841d4174f6c9f2/shinchiro/mpv-winbuild-cmake" medium="image" />
+      
+    </item>
+    
+  </channel>
+</rss>

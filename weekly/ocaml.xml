@@ -1,0 +1,118 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:media="http://search.yahoo.com/mrss/">
+  <channel>
+    <title>GitHub OCaml Weekly Trending</title>
+    <description>Weekly Trending of OCaml in GitHub</description>
+    <pubDate>Sat, 12 Dec 2026 15:32:20 GMT</pubDate>
+    <link>http://mshibanami.github.io/GitHubTrendingRSS</link>
+    
+    <item>
+      <title>AeneasVerif/aeneas</title>
+      <link>https://github.com/AeneasVerif/aeneas</link>
+      <description>&lt;p&gt;A verification toolchain for Rust programs&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://opengraph.githubassets.com/c0a01b0861f2d173ef2fb944463af136a5307a099701b344f4a58c87825c1ae9/AeneasVerif/aeneas" medium="image" />
+      
+    </item>
+    
+    <item>
+      <title>opengrep/opengrep</title>
+      <link>https://github.com/opengrep/opengrep</link>
+      <description>&lt;p&gt;🔎 Static code analysis engine to find security issues in code.&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://repository-images.githubusercontent.com/903510992/1444c62d-f45c-45e7-87e4-6b9fab1c14a3" medium="image" />
+      
+    </item>
+    
+    <item>
+      <title>janestreet/magic-trace</title>
+      <link>https://github.com/janestreet/magic-trace</link>
+      <description>&lt;p&gt;magic-trace collects and displays high-resolution traces of what a process is doing&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://repository-images.githubusercontent.com/452433468/15ae30ee-7773-4fe0-a4ed-0d0d13751f70" medium="image" />
+      
+    </item>
+    
+    <item>
+      <title>ocaml/ocaml</title>
+      <link>https://github.com/ocaml/ocaml</link>
+      <description>&lt;p&gt;The core OCaml system: compilers, runtime system, base libraries&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://repository-images.githubusercontent.com/6786166/88c78500-1ad7-11eb-850f-1f6a1a012d47" medium="image" />
+      
+    </item>
+    
+    <item>
+      <title>caffeinelabs/motoko</title>
+      <link>https://github.com/caffeinelabs/motoko</link>
+      <description>&lt;p&gt;Simple high-level language for writing Internet Computer canisters&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://repository-images.githubusercontent.com/133029963/81e6e600-c9c7-11eb-9fec-c22985937253" medium="image" />
+      
+    </item>
+    
+    <item>
+      <title>MinaProtocol/mina</title>
+      <link>https://github.com/MinaProtocol/mina</link>
+      <description>&lt;p&gt;Mina is a cryptocurrency protocol with a constant size blockchain, improving scaling while maintaining decentralization and security.&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://opengraph.githubassets.com/f96b751f77d945b46b2c0cbb2d7d6d026ff339303cd0ea04eb8b8aa8e6bd03a9/MinaProtocol/mina" medium="image" />
+      
+    </item>
+    
+    <item>
+      <title>ocsigen/wax</title>
+      <link>https://github.com/ocsigen/wax</link>
+      <description>&lt;p&gt;Rust-like syntax for WebAssembly featuring a full toolchain for conversion, type-checking, and auto-formatting.&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://opengraph.githubassets.com/19418025739076cc030a94220d8d423196cbae6ebd08d7642133eec37d174c56/ocsigen/wax" medium="image" />
+      
+    </item>
+    
+    <item>
+      <title>janestreet/core</title>
+      <link>https://github.com/janestreet/core</link>
+      <description>&lt;p&gt;Jane Street Capital&#39;s standard library overlay&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://opengraph.githubassets.com/5c9177ef2ddb50e6b52104b16ae5e1ffca8a7297710ef368ee328786f1fa5bae/janestreet/core" medium="image" />
+      
+    </item>
+    
+    <item>
+      <title>semgrep/semgrep-interfaces</title>
+      <link>https://github.com/semgrep/semgrep-interfaces</link>
+      <description>&lt;p&gt;Store the ATD/openapi/protobuf/... interfaces between semgrep components&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://opengraph.githubassets.com/b0e8e316b2da5d250d8677b52cf2553d89308ec5b893a78070aca754604d67f0/semgrep/semgrep-interfaces" medium="image" />
+      
+    </item>
+    
+    <item>
+      <title>oxcaml/oxcaml</title>
+      <link>https://github.com/oxcaml/oxcaml</link>
+      <description>&lt;p&gt;OCaml - Oxidized!&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://opengraph.githubassets.com/63996a4b3404d49aef7a83621675c3aaf677538270e30970846f6237ff6c9d55/oxcaml/oxcaml" medium="image" />
+      
+    </item>
+    
+    <item>
+      <title>rescript-lang/rescript</title>
+      <link>https://github.com/rescript-lang/rescript</link>
+      <description>&lt;p&gt;ReScript is a robustly typed language that compiles to efficient and human-readable JavaScript.&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://opengraph.githubassets.com/e2c6b62220cba0de9e80a11a7f8dfa9472580020bc520c951fcf71a1c1190073/rescript-lang/rescript" medium="image" />
+      
+    </item>
+    
+    <item>
+      <title>ocaml/dune</title>
+      <link>https://github.com/ocaml/dune</link>
+      <description>&lt;p&gt;A composable build system for OCaml.&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://opengraph.githubassets.com/95286f0a2c56f7f9613a7bb62e126d055e92e58385a63d82f91abea01057c3c0/ocaml/dune" medium="image" />
+      
+    </item>
+    
+  </channel>
+</rss>

@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:media="http://search.yahoo.com/mrss/">
+  <channel>
+    <title>GitHub Inno Setup Weekly Trending</title>
+    <description>Weekly Trending of Inno Setup in GitHub</description>
+    <pubDate>Sat, 12 Dec 2026 15:29:56 GMT</pubDate>
+    <link>http://mshibanami.github.io/GitHubTrendingRSS</link>
+    
+    <item>
+      <title>cpdx4/RDPWrapKit</title>
+      <link>https://github.com/cpdx4/RDPWrapKit</link>
+      <description>&lt;p&gt;An all-in-one local RDP installer, combining work from TermWrap and adding community fixes.&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://opengraph.githubassets.com/4d29d45b25f8833a45a3dc8ff275a45903ee9c79c1840790d6e54c5046a00260/cpdx4/RDPWrapKit" medium="image" />
+      
+    </item>
+    
+  </channel>
+</rss>

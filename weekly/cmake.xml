@@ -1,0 +1,82 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:media="http://search.yahoo.com/mrss/">
+  <channel>
+    <title>GitHub CMake Weekly Trending</title>
+    <description>Weekly Trending of CMake in GitHub</description>
+    <pubDate>Sat, 12 Dec 2026 15:27:04 GMT</pubDate>
+    <link>http://mshibanami.github.io/GitHubTrendingRSS</link>
+    
+    <item>
+      <title>microsoft/vcpkg</title>
+      <link>https://github.com/microsoft/vcpkg</link>
+      <description>&lt;p&gt;C++ Library Manager for Windows, Linux, and MacOS&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://opengraph.githubassets.com/a444904eb505762e8726eaca23367116d5dfe1c0790a7757aceb1e68cf71b204/microsoft/vcpkg" medium="image" />
+      
+    </item>
+    
+    <item>
+      <title>boostorg/cmake</title>
+      <link>https://github.com/boostorg/cmake</link>
+      <description>&lt;p&gt;CMake support infrastructure Boost submodule&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://opengraph.githubassets.com/3d10fb727e161898174cbe762013e1d641b7f6ae8c997114d7e7e12a183ad45f/boostorg/cmake" medium="image" />
+      
+    </item>
+    
+    <item>
+      <title>autowarefoundation/autoware_msgs</title>
+      <link>https://github.com/autowarefoundation/autoware_msgs</link>
+      <description>&lt;p style=&quot;color:#586069;&quot;&gt;&lt;em&gt;No description/README provided.&lt;/em&gt;&lt;/p&gt;</description>
+      
+      <media:content url="https://opengraph.githubassets.com/3108e915f4281dae2458aa8cebf79b2e4d2684bb49268ca5ceb17342081de859/autowarefoundation/autoware_msgs" medium="image" />
+      
+    </item>
+    
+    <item>
+      <title>minecraft-linux/mcpelauncher-manifest</title>
+      <link>https://github.com/minecraft-linux/mcpelauncher-manifest</link>
+      <description>&lt;p&gt;The main repository for the Linux and Mac OS Bedrock edition Minecraft launcher.&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://opengraph.githubassets.com/aef5d3002d40de9ae7a7524685157a842295375bd25a77afaf46a6ca8bec0c18/minecraft-linux/mcpelauncher-manifest" medium="image" />
+      
+    </item>
+    
+    <item>
+      <title>shinchiro/mpv-winbuild-cmake</title>
+      <link>https://github.com/shinchiro/mpv-winbuild-cmake</link>
+      <description>&lt;p&gt;CMake-based MinGW-w64 Cross Toolchain&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://opengraph.githubassets.com/f0dd324dd1e33e203725d40fc0a7b83b7ef441ea444967b40c841d4174f6c9f2/shinchiro/mpv-winbuild-cmake" medium="image" />
+      
+    </item>
+    
+    <item>
+      <title>justinmk/tree-sitter-ini</title>
+      <link>https://github.com/justinmk/tree-sitter-ini</link>
+      <description>&lt;p&gt;tree-sitter grammar/parser for INI files&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://opengraph.githubassets.com/98db325472a34a8b3ce940391ffe5cb87a31120fabc6dd42ce0e6a1c459cecbc/justinmk/tree-sitter-ini" medium="image" />
+      
+    </item>
+    
+    <item>
+      <title>corrosion-rs/corrosion</title>
+      <link>https://github.com/corrosion-rs/corrosion</link>
+      <description>&lt;p&gt;Marrying Rust and CMake - Easy Rust and C/C++ Integration!&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://opengraph.githubassets.com/8e18290d64258febd8ede892750f982c5b34d9e77430699677ec6f1ab1f783a7/corrosion-rs/corrosion" medium="image" />
+      
+    </item>
+    
+    <item>
+      <title>KiCad/kicad-footprints</title>
+      <link>https://github.com/KiCad/kicad-footprints</link>
+      <description>&lt;p&gt;Official KiCad Footprint Libraries for Kicad version 5&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://opengraph.githubassets.com/30ef2f7840c4c3827a530be36b12f019763c2bb8aa2f41c2b90b14ac9df18a61/KiCad/kicad-footprints" medium="image" />
+      
+    </item>
+    
+  </channel>
+</rss>

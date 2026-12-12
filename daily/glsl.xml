@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:media="http://search.yahoo.com/mrss/">
+  <channel>
+    <title>GitHub GLSL Daily Trending</title>
+    <description>Daily Trending of GLSL in GitHub</description>
+    <pubDate>Sat, 12 Dec 2026 15:18:55 GMT</pubDate>
+    <link>http://mshibanami.github.io/GitHubTrendingRSS</link>
+    
+    <item>
+      <title>SaschaWillems/Vulkan</title>
+      <link>https://github.com/SaschaWillems/Vulkan</link>
+      <description>&lt;p&gt;C++ examples for the Vulkan graphics API&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://repository-images.githubusercontent.com/37821236/cb480a88-3abc-4d87-b224-8746c505fb25" medium="image" />
+      
+    </item>
+    
+    <item>
+      <title>cizia64/CrossMix-OS</title>
+      <link>https://github.com/cizia64/CrossMix-OS</link>
+      <description>&lt;p&gt;Enhanced OS for the TrimUI Smart Pro&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://opengraph.githubassets.com/046eca93f85c30aa747f995ba3509b17dbf1152d591e89e6f7af4c37bd4c799e/cizia64/CrossMix-OS" medium="image" />
+      
+    </item>
+    
+    <item>
+      <title>KhronosGroup/SPIRV-Cross</title>
+      <link>https://github.com/KhronosGroup/SPIRV-Cross</link>
+      <description>&lt;p&gt;SPIRV-Cross is a practical tool and library for performing reflection on SPIR-V and disassembling SPIR-V back to high level languages.&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://opengraph.githubassets.com/de774183abfbb150b5f2a4a2e2e7e8a96487972e96276349c2913b0763f7882f/KhronosGroup/SPIRV-Cross" medium="image" />
+      
+    </item>
+    
+    <item>
+      <title>patriciogonzalezvivo/lygia</title>
+      <link>https://github.com/patriciogonzalezvivo/lygia</link>
+      <description>&lt;p&gt;LYGIA, it&#39;s a granular and multi-language (GLSL, HLSL, Metal, WGSL, WEGL and CUDA) shader library designed for performance and flexibility&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://repository-images.githubusercontent.com/355252375/a9d63cff-30ac-4467-be36-be41e6b25419" medium="image" />
+      
+    </item>
+    
+  </channel>
+</rss>

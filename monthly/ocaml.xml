@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:media="http://search.yahoo.com/mrss/">
+  <channel>
+    <title>GitHub OCaml Monthly Trending</title>
+    <description>Monthly Trending of OCaml in GitHub</description>
+    <pubDate>Sat, 12 Dec 2026 15:43:02 GMT</pubDate>
+    <link>http://mshibanami.github.io/GitHubTrendingRSS</link>
+    
+    <item>
+      <title>janestreet/magic-trace</title>
+      <link>https://github.com/janestreet/magic-trace</link>
+      <description>&lt;p&gt;magic-trace collects and displays high-resolution traces of what a process is doing&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://repository-images.githubusercontent.com/452433468/15ae30ee-7773-4fe0-a4ed-0d0d13751f70" medium="image" />
+      
+    </item>
+    
+    <item>
+      <title>AeneasVerif/aeneas</title>
+      <link>https://github.com/AeneasVerif/aeneas</link>
+      <description>&lt;p&gt;A verification toolchain for Rust programs&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://opengraph.githubassets.com/c0a01b0861f2d173ef2fb944463af136a5307a099701b344f4a58c87825c1ae9/AeneasVerif/aeneas" medium="image" />
+      
+    </item>
+    
+    <item>
+      <title>opengrep/opengrep</title>
+      <link>https://github.com/opengrep/opengrep</link>
+      <description>&lt;p&gt;🔎 Static code analysis engine to find security issues in code.&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://repository-images.githubusercontent.com/903510992/1444c62d-f45c-45e7-87e4-6b9fab1c14a3" medium="image" />
+      
+    </item>
+    
+    <item>
+      <title>savonet/liquidsoap</title>
+      <link>https://github.com/savonet/liquidsoap</link>
+      <description>&lt;p&gt;Liquidsoap is a statically typed scripting general-purpose language with dedicated operators and backend for all thing media, streaming, file generation, automation, HTTP backend and more.&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://repository-images.githubusercontent.com/3055052/2c0b6980-7e11-11e9-82d1-24845d112762" medium="image" />
+      
+    </item>
+    
+  </channel>
+</rss>

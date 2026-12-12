@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:media="http://search.yahoo.com/mrss/">
+  <channel>
+    <title>GitHub DM Monthly Trending</title>
+    <description>Monthly Trending of DM in GitHub</description>
+    <pubDate>Sat, 12 Dec 2026 15:38:26 GMT</pubDate>
+    <link>http://mshibanami.github.io/GitHubTrendingRSS</link>
+    
+    <item>
+      <title>tgstation/tgstation</title>
+      <link>https://github.com/tgstation/tgstation</link>
+      <description>&lt;p&gt;The /tg/station branch of SS13.&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://opengraph.githubassets.com/29246cdeb43c17608abbc7be9f10406f78300273e438e1941e682514fa3cf55c/tgstation/tgstation" medium="image" />
+      
+    </item>
+    
+    <item>
+      <title>goonstation/goonstation</title>
+      <link>https://github.com/goonstation/goonstation</link>
+      <description>&lt;p&gt;Repository for the Goonstation branch of SS13&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://repository-images.githubusercontent.com/252047483/60d91085-571f-4606-894c-6cd6ba10d32f" medium="image" />
+      
+    </item>
+    
+    <item>
+      <title>vgstation-coders/vgstation13</title>
+      <link>https://github.com/vgstation-coders/vgstation13</link>
+      <description>&lt;p&gt;Butts&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://opengraph.githubassets.com/2ba85fec85345741d84798361ab0e7342935d183846f8a788233b566402e9c2f/vgstation-coders/vgstation13" medium="image" />
+      
+    </item>
+    
+    <item>
+      <title>Baystation12/Baystation12</title>
+      <link>https://github.com/Baystation12/Baystation12</link>
+      <description>&lt;p&gt;Baystation&#39;s flavor of Space Station 13&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://opengraph.githubassets.com/59880275c579249ad81496c6b0090668d63cc1ca117b71ca62cee5dd47293d4b/Baystation12/Baystation12" medium="image" />
+      
+    </item>
+    
+    <item>
+      <title>ParadiseSS13/Paradise</title>
+      <link>https://github.com/ParadiseSS13/Paradise</link>
+      <description>&lt;p&gt;Paradise Station&#39;s GitHub main repository.&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://repository-images.githubusercontent.com/27286452/52982532-d312-41ed-bb05-262684a47b6f" medium="image" />
+      
+    </item>
+    
+  </channel>
+</rss>

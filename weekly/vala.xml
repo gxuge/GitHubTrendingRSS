@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:media="http://search.yahoo.com/mrss/">
+  <channel>
+    <title>GitHub Vala Weekly Trending</title>
+    <description>Weekly Trending of Vala in GitHub</description>
+    <pubDate>Sat, 12 Dec 2026 15:35:42 GMT</pubDate>
+    <link>http://mshibanami.github.io/GitHubTrendingRSS</link>
+    
+    <item>
+      <title>alainm23/planify</title>
+      <link>https://github.com/alainm23/planify</link>
+      <description>&lt;p&gt;Task manager with Todoist, Nextcloud &amp; CalDAV support designed for GNOME&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://repository-images.githubusercontent.com/154173536/28a8522e-d0b4-4b03-9115-c2b41713e49d" medium="image" />
+      
+    </item>
+    
+  </channel>
+</rss>

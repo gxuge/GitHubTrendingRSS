@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:media="http://search.yahoo.com/mrss/">
+  <channel>
+    <title>GitHub PDDL Weekly Trending</title>
+    <description>Weekly Trending of PDDL in GitHub</description>
+    <pubDate>Sat, 12 Dec 2026 15:32:36 GMT</pubDate>
+    <link>http://mshibanami.github.io/GitHubTrendingRSS</link>
+    
+    <item>
+      <title>benchflow-ai/skillsbench</title>
+      <link>https://github.com/benchflow-ai/skillsbench</link>
+      <description>&lt;p&gt;SkillsBench evaluates how well skills work and how effective agents are at using them.&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://opengraph.githubassets.com/3e874d45507adfb0dc9e49aaabf6975f244562ff6c1f1a167a881271ea3033d2/benchflow-ai/skillsbench" medium="image" />
+      
+    </item>
+    
+  </channel>
+</rss>

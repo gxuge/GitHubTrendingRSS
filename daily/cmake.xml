@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:media="http://search.yahoo.com/mrss/">
+  <channel>
+    <title>GitHub CMake Daily Trending</title>
+    <description>Daily Trending of CMake in GitHub</description>
+    <pubDate>Sat, 12 Dec 2026 15:17:06 GMT</pubDate>
+    <link>http://mshibanami.github.io/GitHubTrendingRSS</link>
+    
+    <item>
+      <title>microsoft/vcpkg</title>
+      <link>https://github.com/microsoft/vcpkg</link>
+      <description>&lt;p&gt;C++ Library Manager for Windows, Linux, and MacOS&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://opengraph.githubassets.com/a444904eb505762e8726eaca23367116d5dfe1c0790a7757aceb1e68cf71b204/microsoft/vcpkg" medium="image" />
+      
+    </item>
+    
+    <item>
+      <title>corrosion-rs/corrosion</title>
+      <link>https://github.com/corrosion-rs/corrosion</link>
+      <description>&lt;p&gt;Marrying Rust and CMake - Easy Rust and C/C++ Integration!&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://opengraph.githubassets.com/8e18290d64258febd8ede892750f982c5b34d9e77430699677ec6f1ab1f783a7/corrosion-rs/corrosion" medium="image" />
+      
+    </item>
+    
+    <item>
+      <title>tier4/tier4_autoware_msgs</title>
+      <link>https://github.com/tier4/tier4_autoware_msgs</link>
+      <description>&lt;p&gt;TIER IV&#39;s extension messages for Autoware&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://opengraph.githubassets.com/abb62cbe2a6dd6be3714d1a1e2e8ad502f472f9eedc9d487a762b5c97d7c8ba0/tier4/tier4_autoware_msgs" medium="image" />
+      
+    </item>
+    
+    <item>
+      <title>steinbergmedia/vst3sdk</title>
+      <link>https://github.com/steinbergmedia/vst3sdk</link>
+      <description>&lt;p&gt;VST 3 Plug-In SDK&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://repository-images.githubusercontent.com/83790078/1e560480-6a5c-11e9-9ab6-f792d054cf84" medium="image" />
+      
+    </item>
+    
+    <item>
+      <title>autowarefoundation/autoware_msgs</title>
+      <link>https://github.com/autowarefoundation/autoware_msgs</link>
+      <description>&lt;p style=&quot;color:#586069;&quot;&gt;&lt;em&gt;No description/README provided.&lt;/em&gt;&lt;/p&gt;</description>
+      
+      <media:content url="https://opengraph.githubassets.com/3108e915f4281dae2458aa8cebf79b2e4d2684bb49268ca5ceb17342081de859/autowarefoundation/autoware_msgs" medium="image" />
+      
+    </item>
+    
+    <item>
+      <title>ecmwf/ecbuild</title>
+      <link>https://github.com/ecmwf/ecbuild</link>
+      <description>&lt;p&gt;A CMake-based build system, consisting of a collection of CMake macros and functions that ease the managing of software build systems&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://opengraph.githubassets.com/03451374150700b3ba2c07c5b52b3bbfa1f3ae1c2c5b36853bedc8dcbeb5da5e/ecmwf/ecbuild" medium="image" />
+      
+    </item>
+    
+    <item>
+      <title>Andersama/obs-asio</title>
+      <link>https://github.com/Andersama/obs-asio</link>
+      <description>&lt;p&gt;ASIO plugin for OBS-Studio&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://opengraph.githubassets.com/de967a9bf63b47759a0b291084df45899db5927035605d04675f1274da1f4cfb/Andersama/obs-asio" medium="image" />
+      
+    </item>
+    
+  </channel>
+</rss>

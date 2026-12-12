@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:media="http://search.yahoo.com/mrss/">
+  <channel>
+    <title>GitHub ReScript Daily Trending</title>
+    <description>Daily Trending of ReScript in GitHub</description>
+    <pubDate>Sat, 12 Dec 2026 15:23:34 GMT</pubDate>
+    <link>http://mshibanami.github.io/GitHubTrendingRSS</link>
+    
+    <item>
+      <title>juspay/hyperswitch-control-center</title>
+      <link>https://github.com/juspay/hyperswitch-control-center</link>
+      <description>&lt;p&gt;Open sourced control center for managing Hyperswitch - an open sourced payment switch.&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://opengraph.githubassets.com/e02dc4f835f7443494b89912365a6a894b9cd5998344787cd5dfa6988c86583b/juspay/hyperswitch-control-center" medium="image" />
+      
+    </item>
+    
+  </channel>
+</rss>

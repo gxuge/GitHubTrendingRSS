@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:media="http://search.yahoo.com/mrss/">
+  <channel>
+    <title>GitHub Rhai Monthly Trending</title>
+    <description>Monthly Trending of Rhai in GitHub</description>
+    <pubDate>Sat, 12 Dec 2026 15:44:39 GMT</pubDate>
+    <link>http://mshibanami.github.io/GitHubTrendingRSS</link>
+    
+    <item>
+      <title>terrapkg/packages</title>
+      <link>https://github.com/terrapkg/packages</link>
+      <description>&lt;p&gt;Monorepo for Terra Packages&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://opengraph.githubassets.com/fad59189dd791eda7415acd1aa48dfb76cf3600d687900aa5b682792b6b73676/terrapkg/packages" medium="image" />
+      
+    </item>
+    
+  </channel>
+</rss>

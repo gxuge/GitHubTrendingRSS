@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:media="http://search.yahoo.com/mrss/">
+  <channel>
+    <title>GitHub Lean Daily Trending</title>
+    <description>Daily Trending of Lean in GitHub</description>
+    <pubDate>Sat, 12 Dec 2026 15:21:10 GMT</pubDate>
+    <link>http://mshibanami.github.io/GitHubTrendingRSS</link>
+    
+    <item>
+      <title>leanprover/lean4</title>
+      <link>https://github.com/leanprover/lean4</link>
+      <description>&lt;p&gt;Lean 4 programming language and theorem prover&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://opengraph.githubassets.com/cc4132aa1da1b418c146566b128adc7e2c576acf26df1e52b2e1e00c01cec41b/leanprover/lean4" medium="image" />
+      
+    </item>
+    
+    <item>
+      <title>leanprover-community/mathlib4</title>
+      <link>https://github.com/leanprover-community/mathlib4</link>
+      <description>&lt;p&gt;The math library of Lean 4&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://opengraph.githubassets.com/4417867b4404382800f323c288bb640c663076e889905880f600a16f16072317/leanprover-community/mathlib4" medium="image" />
+      
+    </item>
+    
+    <item>
+      <title>leanEthereum/leanVM</title>
+      <link>https://github.com/leanEthereum/leanVM</link>
+      <description>&lt;p&gt;Minimal zkVM for Ethereum.&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://opengraph.githubassets.com/9b5b817165ac826521ad9d89f0b5b59e765884c6b41c951922fb42ea96b80109/leanEthereum/leanVM" medium="image" />
+      
+    </item>
+    
+    <item>
+      <title>leanprover-community/physlib</title>
+      <link>https://github.com/leanprover-community/physlib</link>
+      <description>&lt;p&gt;A project to digitalise results from physics into Lean.&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://opengraph.githubassets.com/e450b7e9c747c7c4b7e0e6ad1e83612e739ac1f384d1cb85331d149215baf1e5/leanprover-community/physlib" medium="image" />
+      
+    </item>
+    
+  </channel>
+</rss>

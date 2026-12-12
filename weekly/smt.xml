@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:media="http://search.yahoo.com/mrss/">
+  <channel>
+    <title>GitHub SMT Weekly Trending</title>
+    <description>Weekly Trending of SMT in GitHub</description>
+    <pubDate>Sat, 12 Dec 2026 15:34:41 GMT</pubDate>
+    <link>http://mshibanami.github.io/GitHubTrendingRSS</link>
+    
+    <item>
+      <title>cvc5/cvc5</title>
+      <link>https://github.com/cvc5/cvc5</link>
+      <description>&lt;p&gt;cvc5 is an open-source automatic theorem prover for Satisfiability Modulo Theories (SMT) problems.&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://opengraph.githubassets.com/ad77b19460616f7c2fdbe59561c30a22c214428db96d5d8705fe472ff8292251/cvc5/cvc5" medium="image" />
+      
+    </item>
+    
+  </channel>
+</rss>

@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:media="http://search.yahoo.com/mrss/">
+  <channel>
+    <title>GitHub VHDL Daily Trending</title>
+    <description>Daily Trending of VHDL in GitHub</description>
+    <pubDate>Sat, 12 Dec 2026 15:25:20 GMT</pubDate>
+    <link>http://mshibanami.github.io/GitHubTrendingRSS</link>
+    
+    <item>
+      <title>ghdl/ghdl</title>
+      <link>https://github.com/ghdl/ghdl</link>
+      <description>&lt;p&gt;VHDL 2008/93/87 simulator&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://opengraph.githubassets.com/3ad5ea8afa8f8c57a3734544b07b7788548f4cfe4f7e45286186e6073b518d32/ghdl/ghdl" medium="image" />
+      
+    </item>
+    
+  </channel>
+</rss>

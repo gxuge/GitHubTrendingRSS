@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:media="http://search.yahoo.com/mrss/">
+  <channel>
+    <title>GitHub Less Monthly Trending</title>
+    <description>Monthly Trending of Less in GitHub</description>
+    <pubDate>Sat, 12 Dec 2026 15:41:52 GMT</pubDate>
+    <link>http://mshibanami.github.io/GitHubTrendingRSS</link>
+    
+    <item>
+      <title>catppuccin/userstyles</title>
+      <link>https://github.com/catppuccin/userstyles</link>
+      <description>&lt;p&gt;🖌 Soothing pastel userstyles&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://opengraph.githubassets.com/c9071554b1712030c4235413f02a2ff6757fe9d568a3d7226c1cd1768f9cffab/catppuccin/userstyles" medium="image" />
+      
+    </item>
+    
+  </channel>
+</rss>

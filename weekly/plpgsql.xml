@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:media="http://search.yahoo.com/mrss/">
+  <channel>
+    <title>GitHub PLpgSQL Weekly Trending</title>
+    <description>Weekly Trending of PLpgSQL in GitHub</description>
+    <pubDate>Sat, 12 Dec 2026 15:32:56 GMT</pubDate>
+    <link>http://mshibanami.github.io/GitHubTrendingRSS</link>
+    
+    <item>
+      <title>supabase/vault</title>
+      <link>https://github.com/supabase/vault</link>
+      <description>&lt;p&gt;Extension for storing encrypted secrets in the Vault&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://opengraph.githubassets.com/a931b2e7adf77bc1a333b8a4facf2f3f4483a4c29b9e09edf9d270b128f9ec6d/supabase/vault" medium="image" />
+      
+    </item>
+    
+    <item>
+      <title>GoogleCloudPlatform/alloydb-plugin</title>
+      <link>https://github.com/GoogleCloudPlatform/alloydb-plugin</link>
+      <description>&lt;p&gt;Skills for AlloyDB&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://opengraph.githubassets.com/5c946db41e5810c93c6411e9d398d5bcbc3dfb9f22593f28f77bee5bb48bb290/GoogleCloudPlatform/alloydb-plugin" medium="image" />
+      
+    </item>
+    
+    <item>
+      <title>pgmq/pgmq</title>
+      <link>https://github.com/pgmq/pgmq</link>
+      <description>&lt;p&gt;A lightweight message queue. Like AWS SQS and RSMQ but on Postgres.&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://repository-images.githubusercontent.com/670192969/1aa21865-0a08-474a-af92-859ed458376e" medium="image" />
+      
+    </item>
+    
+    <item>
+      <title>theory/pgtap</title>
+      <link>https://github.com/theory/pgtap</link>
+      <description>&lt;p&gt;PostgreSQL Unit Testing Suite&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://opengraph.githubassets.com/be7ca691ed811af1665a150465830024584fd295d43b840449b5ce1d339d33c3/theory/pgtap" medium="image" />
+      
+    </item>
+    
+  </channel>
+</rss>

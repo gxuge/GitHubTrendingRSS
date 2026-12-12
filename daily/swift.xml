@@ -1,0 +1,954 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:media="http://search.yahoo.com/mrss/">
+  <channel>
+    <title>GitHub Swift Daily Trending</title>
+    <description>Daily Trending of Swift in GitHub</description>
+    <pubDate>Sat, 12 Dec 2026 15:24:37 GMT</pubDate>
+    <link>http://mshibanami.github.io/GitHubTrendingRSS</link>
+    
+    <item>
+      <title>xtool-org/xtool</title>
+      <link>https://github.com/xtool-org/xtool</link>
+      <description>&lt;p&gt;Cross-platform Xcode replacement. Build and deploy iOS apps with SwiftPM on Linux, Windows, macOS.&lt;/p&gt;&lt;hr&gt;&lt;h1&gt;xtool&lt;/h1&gt; 
+&lt;p&gt;Cross-platform Xcode replacement. Build and deploy iOS apps with SwiftPM on Linux, Windows, and macOS.&lt;/p&gt; 
+&lt;div class=&quot;markdown-alert markdown-alert-note&quot;&gt;
+ &lt;p class=&quot;markdown-alert-title&quot;&gt;
+  &lt;svg class=&quot;octicon octicon-info mr-2&quot; viewbox=&quot;0 0 16 16&quot; version=&quot;1.1&quot; width=&quot;16&quot; height=&quot;16&quot; aria-hidden=&quot;true&quot;&gt;
+   &lt;path d=&quot;M0 8a8 8 0 1 1 16 0A8 8 0 0 1 0 8Zm8-6.5a6.5 6.5 0 1 0 0 13 6.5 6.5 0 0 0 0-13ZM6.5 7.75A.75.75 0 0 1 7.25 7h1a.75.75 0 0 1 .75.75v2.75h.25a.75.75 0 0 1 0 1.5h-2a.75.75 0 0 1 0-1.5h.25v-2h-.25a.75.75 0 0 1-.75-.75ZM8 6a1 1 0 1 1 0-2 1 1 0 0 1 0 2Z&quot;&gt;&lt;/path&gt;
+  &lt;/svg&gt;Note&lt;/p&gt;
+ &lt;p&gt;&lt;/p&gt; 
+ &lt;p&gt;xtool 2.0 is now in beta, with support for hot reloading, building Xcode projects, and compiling macOS apps! Feedback welcome. See &lt;a href=&quot;https://github.com/xtool-org/xtool/pull/449&quot;&gt;#449&lt;/a&gt; for details.&lt;/p&gt; 
+&lt;/div&gt; 
+&lt;h2&gt;Overview&lt;/h2&gt; 
+&lt;p&gt;xtool is a cross-platform (Linux/WSL/macOS) tool that replicates Xcode functionality with open standards.&lt;/p&gt; 
+&lt;p&gt;✅ Build a SwiftPM package into an iOS app&lt;/p&gt; 
+&lt;p&gt;✅ Sign and install iOS apps&lt;/p&gt; 
+&lt;p&gt;✅ Interact with Apple Developer Services programmatically&lt;/p&gt; 
+&lt;h2&gt;Getting Started&lt;/h2&gt; 
+&lt;ol&gt; 
+ &lt;li&gt;Follow the guide to install &lt;code&gt;xtool&lt;/code&gt; 
+  &lt;ul&gt; 
+   &lt;li&gt;&lt;a href=&quot;https://xtool.sh/documentation/xtooldocs/installation-linux&quot;&gt;Installation (Linux/Windows)&lt;/a&gt;&lt;/li&gt; 
+   &lt;li&gt;&lt;a href=&quot;https://xtool.sh/documentation/xtooldocs/installation-macos&quot;&gt;Installation (macOS)&lt;/a&gt;&lt;/li&gt; 
+  &lt;/ul&gt; &lt;/li&gt; 
+ &lt;li&gt;Create and run your first xtool-powered app by following the &lt;a href=&quot;https://xtool.sh/tutorials/xtooldocs/first-app&quot;&gt;tutorial&lt;/a&gt;!&lt;/li&gt; 
+&lt;/ol&gt; 
+&lt;h2&gt;Examples&lt;/h2&gt; 
+&lt;h3&gt;Screenshot&lt;/h3&gt; 
+&lt;p&gt;&lt;img src=&quot;https://raw.githubusercontent.com/xtool-org/xtool/main/Documentation/xtool.docc/Resources/Cover.png&quot; alt=&quot;A screenshot of xtool being invoked from VSCode&quot; /&gt;&lt;/p&gt; 
+&lt;h3&gt;Command line interface&lt;/h3&gt; 
+&lt;pre&gt;&lt;code class=&quot;language-bash&quot;&gt;$ xtool --help
+OVERVIEW: Cross-platform Xcode replacement
+
+USAGE: xtool &amp;lt;subcommand&amp;gt;
+
+OPTIONS:
+  -h, --help              Show help information.
+
+CONFIGURATION SUBCOMMANDS:
+  setup                   Set up xtool for iOS development
+  auth                    Manage Apple Developer Services authentication
+  sdk                     Manage the Darwin Swift SDK
+
+DEVELOPMENT SUBCOMMANDS:
+  new                     Create a new xtool SwiftPM project
+  dev                     Build and run an xtool SwiftPM project
+  ds                      Interact with Apple Developer Services
+
+DEVICE SUBCOMMANDS:
+  devices                 List devices
+  install                 Install an ipa file to your device
+  uninstall               Uninstall an installed app
+  launch                  Launch an installed app
+
+  See &#39;xtool help &amp;lt;subcommand&amp;gt;&#39; for detailed help.
+&lt;/code&gt;&lt;/pre&gt; 
+&lt;h3&gt;Library&lt;/h3&gt; 
+&lt;p&gt;You can consume xtool itself as a Swift Package, to enable your own app to interact with Apple Developer Services, iOS devices, and more. You can use this by adding &lt;code&gt;XKit&lt;/code&gt; or &lt;code&gt;XToolSupport&lt;/code&gt; as a SwiftPM dependency.&lt;/p&gt; 
+&lt;p&gt;Note: while we aim to uphold semver semantics on the CLI interface (breaking change = major version bump), the Swift interface does not offer the same guarantees.&lt;/p&gt; 
+&lt;pre&gt;&lt;code class=&quot;language-swift&quot;&gt;// package dependency:
+.package(url: &quot;https://github.com/xtool-org/xtool&quot;, .upToNextMinor(from: &quot;1.2.0&quot;))
+// target dependency:
+.product(name: &quot;XKit&quot;, package: &quot;xtool&quot;)
+&lt;/code&gt;&lt;/pre&gt;</description>
+      
+      <media:content url="https://opengraph.githubassets.com/93004828975b651526c09b3898dd2a102b3c664436bd357da882ae1934ec2559/xtool-org/xtool" medium="image" />
+      
+    </item>
+    
+    <item>
+      <title>Lakr233/vphone-cli</title>
+      <link>https://github.com/Lakr233/vphone-cli</link>
+      <description>&lt;p&gt;Run a virtual iPhone on an Apple Silicon Mac.&lt;/p&gt;&lt;hr&gt;&lt;div align=&quot;right&quot;&gt;
+ &lt;a href=&quot;https://lakr233.github.io/vphone-cli/&quot;&gt;Docs&lt;/a&gt; · 
+ &lt;strong&gt;English&lt;/strong&gt; · 
+ &lt;a href=&quot;https://lakr233.github.io/vphone-cli/zh/&quot;&gt;中文&lt;/a&gt; · 
+ &lt;a href=&quot;https://lakr233.github.io/vphone-cli/ja/&quot;&gt;日本語&lt;/a&gt; · 
+ &lt;a href=&quot;https://lakr233.github.io/vphone-cli/ko/&quot;&gt;한국어&lt;/a&gt;
+&lt;/div&gt; 
+&lt;h1&gt;vphone-cli&lt;/h1&gt; 
+&lt;p&gt;Run a virtual iPhone on an Apple Silicon Mac.&lt;/p&gt; 
+&lt;div class=&quot;markdown-alert markdown-alert-warning&quot;&gt;
+ &lt;p class=&quot;markdown-alert-title&quot;&gt;
+  &lt;svg class=&quot;octicon octicon-alert mr-2&quot; viewbox=&quot;0 0 16 16&quot; version=&quot;1.1&quot; width=&quot;16&quot; height=&quot;16&quot; aria-hidden=&quot;true&quot;&gt;
+   &lt;path d=&quot;M6.457 1.047c.659-1.234 2.427-1.234 3.086 0l6.082 11.378A1.75 1.75 0 0 1 14.082 15H1.918a1.75 1.75 0 0 1-1.543-2.575Zm1.763.707a.25.25 0 0 0-.44 0L1.698 13.132a.25.25 0 0 0 .22.368h12.164a.25.25 0 0 0 .22-.368Zm.53 3.996v2.5a.75.75 0 0 1-1.5 0v-2.5a.75.75 0 0 1 1.5 0ZM9 11a1 1 0 1 1-2 0 1 1 0 0 1 2 0Z&quot;&gt;&lt;/path&gt;
+  &lt;/svg&gt;Warning&lt;/p&gt;
+ &lt;p&gt;This project has never issued or authorized any cryptocurrency or token, and does not accept cryptocurrency payments or donations. Any cryptocurrency or token issued or promoted in this project&#39;s name, or claiming any affiliation with it, is a scam.&lt;/p&gt; 
+&lt;/div&gt; 
+&lt;p&gt;&lt;img src=&quot;https://raw.githubusercontent.com/Lakr233/vphone-cli/main/Documents/demo.jpeg&quot; alt=&quot;Virtual iPhone running on macOS&quot; /&gt;&lt;/p&gt; 
+&lt;p&gt;vphone-cli runs iOS with Apple&#39;s Virtualization.framework and PCC research virtual machines, for security research, reverse engineering, and debugging.&lt;/p&gt; 
+&lt;h2&gt;Documentation&lt;/h2&gt; 
+&lt;p&gt;Everything else lives on the documentation site: &lt;strong&gt;&lt;a href=&quot;https://lakr233.github.io/vphone-cli/&quot;&gt;https://lakr233.github.io/vphone-cli/&lt;/a&gt;&lt;/strong&gt;&lt;/p&gt; 
+&lt;ul&gt; 
+ &lt;li&gt;&lt;a href=&quot;https://lakr233.github.io/vphone-cli/get-started/quick-start&quot;&gt;Quick Start&lt;/a&gt;: requirements, host settings, and your first VM with Launchpad.&lt;/li&gt; 
+ &lt;li&gt;&lt;a href=&quot;https://lakr233.github.io/vphone-cli/get-started/overview&quot;&gt;Manual&lt;/a&gt;: machines, firmware, storage, networking, and troubleshooting, in English, 中文, 日本語 and 한국어.&lt;/li&gt; 
+ &lt;li&gt;&lt;a href=&quot;https://lakr233.github.io/vphone-cli/research/&quot;&gt;Research Notes&lt;/a&gt;: patches, boot chain, restore, and the automation API reference.&lt;/li&gt; 
+&lt;/ul&gt; 
+&lt;p&gt;The sources of the site are in &lt;a href=&quot;https://raw.githubusercontent.com/Lakr233/vphone-cli/main/Documents/&quot;&gt;&lt;code&gt;Documents/&lt;/code&gt;&lt;/a&gt; and &lt;a href=&quot;https://raw.githubusercontent.com/Lakr233/vphone-cli/main/Research/&quot;&gt;&lt;code&gt;Research/&lt;/code&gt;&lt;/a&gt;.&lt;/p&gt; 
+&lt;h2&gt;Let an Agent Install It&lt;/h2&gt; 
+&lt;p&gt;If you use a coding agent (Claude Code, Codex, or similar) on this Mac, paste the prompt below instead of following the steps by hand. The agent reads the vphone skill, checks what is already set up, installs Launchpad and &lt;code&gt;VPhone.bundle&lt;/code&gt;, and stops to ask when a step needs you, such as an administrator password or a change in macOS Recovery.&lt;/p&gt; 
+&lt;pre&gt;&lt;code class=&quot;language-text&quot;&gt;Set up vphone on this Mac. Read the skill at
+https://raw.githubusercontent.com/Lakr233/vphone-cli/main/Skills/vphone-guest-control/SKILL.md
+and the files it links under references/ (same folder), then follow them:
+install the newest notarized vphone-launchpad (not every release has a
+-notarized zip), put vphone-launchpad-cli on PATH, install the VPhone.bundle
+that matches Launchpad&#39;s series, and check `vphone-launchpad-cli status`.
+Do not change SIP, boot-args or any other host security setting, and do not
+create a machine until I confirm the firmware and the free disk space. When a
+step needs me, tell me exactly what to do and wait.
+&lt;/code&gt;&lt;/pre&gt; 
+&lt;h2&gt;Acknowledgements&lt;/h2&gt; 
+&lt;ul&gt; 
+ &lt;li&gt;&lt;a href=&quot;https://github.com/wh1te4ever/super-tart-vphone-writeup&quot;&gt;wh1te4ever/super-tart-vphone-writeup&lt;/a&gt;&lt;/li&gt; 
+ &lt;li&gt;&lt;a href=&quot;https://github.com/owngoal-dev/OpenAVB&quot;&gt;owngoal-dev/OpenAVB&lt;/a&gt; and &lt;a href=&quot;https://github.com/owngoal-dev/OpenSEP&quot;&gt;owngoal-dev/OpenSEP&lt;/a&gt;, the boot ROMs new VMs start from&lt;/li&gt; 
+&lt;/ul&gt; 
+&lt;h2&gt;License&lt;/h2&gt; 
+&lt;p&gt;vphone-cli is released under the &lt;a href=&quot;https://raw.githubusercontent.com/Lakr233/vphone-cli/main/LICENSE&quot;&gt;MIT License&lt;/a&gt;.&lt;/p&gt;</description>
+      
+      <media:content url="https://opengraph.githubassets.com/80270dd45ab86b99623da976a36ea1599ae71a35cd8f24114af1dfd73dbe8ef0/Lakr233/vphone-cli" medium="image" />
+      
+    </item>
+    
+    <item>
+      <title>coteditor/CotEditor</title>
+      <link>https://github.com/coteditor/CotEditor</link>
+      <description>&lt;p&gt;Lightweight Plain Text Editor for macOS&lt;/p&gt;&lt;hr&gt;&lt;h1&gt;CotEditor&lt;/h1&gt; 
+&lt;p&gt;CotEditor is a lightweight plain text editor designed for macOS. The project aims to provide a general plain text editor for everyone with an intuitive macOS-native user interface.&lt;/p&gt; 
+&lt;ul&gt; 
+ &lt;li&gt;&lt;strong&gt;Requirement&lt;/strong&gt;: macOS Tahoe 26 or later&lt;/li&gt; 
+ &lt;li&gt;&lt;strong&gt;Website&lt;/strong&gt;: &lt;a href=&quot;https://coteditor.com&quot;&gt;https://coteditor.com&lt;/a&gt;&lt;/li&gt; 
+ &lt;li&gt;&lt;strong&gt;Mac App Store&lt;/strong&gt;: &lt;a href=&quot;https://apps.apple.com/app/coteditor/id1024640650&quot;&gt;https://apps.apple.com/app/coteditor/id1024640650&lt;/a&gt;&lt;/li&gt; 
+ &lt;li&gt;&lt;strong&gt;Languages&lt;/strong&gt;: English, Simplified Chinese, Traditional Chinese, Chinese (Hong Kong), Czech, Dutch, English (UK), French, German, Hindi, Hungarian, Italian, Japanese, Korean, Polish, Portuguese, Russian, Spanish, Turkish, and Ukrainian&lt;/li&gt; 
+&lt;/ul&gt; 
+&lt;p&gt;&lt;img src=&quot;https://raw.githubusercontent.com/coteditor/CotEditor/main/screenshot@2x.png&quot; alt=&quot;screenshot&quot; /&gt;&lt;/p&gt; 
+&lt;h2&gt;Design Philosophy&lt;/h2&gt; 
+&lt;p&gt;CotEditor is built with a clear focus on being a truly &lt;strong&gt;macOS-native&lt;/strong&gt; text editor. Its design emphasizes the following principles:&lt;/p&gt; 
+&lt;ul&gt; 
+ &lt;li&gt; &lt;p&gt;&lt;strong&gt;Behave as a first-class macOS application.&lt;/strong&gt; CotEditor adopts system-native UI components, conventions, and behaviors so that it feels instantly familiar to macOS users. Rather than asserting its own personality, CotEditor aims to blend naturally into the macOS experience as one of its native apps. Features that deviate from standard macOS behavior may be rejected, even if they’re common in other editors.&lt;/p&gt; &lt;/li&gt; 
+ &lt;li&gt; &lt;p&gt;&lt;strong&gt;Be accessible and comfortable for both beginners and advanced users.&lt;/strong&gt; CotEditor aims to stay simple enough for casual use while providing the precision and control expected by experienced editors and developers.&lt;/p&gt; &lt;/li&gt; 
+ &lt;li&gt; &lt;p&gt;&lt;strong&gt;Less is more.&lt;/strong&gt; CotEditor avoids unnecessary complexity, as minor options accumulate and ultimately place unnecessary decision-making burdens on users.&lt;/p&gt; &lt;/li&gt; 
+ &lt;li&gt; &lt;p&gt;&lt;strong&gt;Handle a wide range of plain text formats accurately.&lt;/strong&gt; From everyday notes to niche or legacy formats, CotEditor prioritizes correct text handling, encoding support, and predictable editing behavior.&lt;/p&gt; &lt;/li&gt; 
+ &lt;li&gt; &lt;p&gt;&lt;strong&gt;Respect a diverse user base through localization and accessibility.&lt;/strong&gt; Whenever possible, CotEditor integrates macOS features for localization, accessibility, and user customization to serve a global audience.&lt;/p&gt; &lt;/li&gt; 
+&lt;/ul&gt; 
+&lt;p&gt;These principles guide the project’s long-term direction and day-to-day development decisions, and they also help determine which feature requests align with CotEditor’s macOS-native identity.&lt;/p&gt; 
+&lt;h2&gt;Supported macOS Versions&lt;/h2&gt; 
+&lt;p&gt;CotEditor supports the latest two major macOS releases.&lt;/p&gt; 
+&lt;p&gt;This policy has been in place for many years and is not evaluated on a per-release basis. It allows the project to adopt new macOS technologies in a timely manner while maintaining the quality and stability of supported releases. Supporting more macOS versions would significantly increase the testing and maintenance burden, making it harder to deliver both new features and reliable updates.&lt;/p&gt; 
+&lt;p&gt;If you&#39;re using an older macOS release that is no longer supported by the current version of CotEditor, please use the latest compatible version available from the &lt;a href=&quot;https://coteditor.com/archives&quot;&gt;Archives&lt;/a&gt;. It is also the most stable version for your system, as it includes the final updates and fixes for that macOS release.&lt;/p&gt; 
+&lt;h2&gt;Source Code&lt;/h2&gt; 
+&lt;p&gt;CotEditor is a purely macOS native application written in Swift. It adheres to Cocoa&#39;s document-based application architecture and respects the power of &lt;code&gt;NSTextView&lt;/code&gt; and related text system APIs.&lt;/p&gt; 
+&lt;h3&gt;Development Environment&lt;/h3&gt; 
+&lt;ul&gt; 
+ &lt;li&gt;macOS 27&lt;/li&gt; 
+ &lt;li&gt;Xcode 27.3&lt;/li&gt; 
+ &lt;li&gt;Sandbox and hardened runtime enabled&lt;/li&gt; 
+&lt;/ul&gt; 
+&lt;h2&gt;Contribution&lt;/h2&gt; 
+&lt;p&gt;CotEditor has its own contributing guidelines. Please read &lt;a href=&quot;https://raw.githubusercontent.com/coteditor/CotEditor/main/CONTRIBUTING.md&quot;&gt;CONTRIBUTING.md&lt;/a&gt; before creating an issue or submitting a pull request.&lt;/p&gt; 
+&lt;h2&gt;How to Build&lt;/h2&gt; 
+&lt;h3&gt;Build for ad‑hoc usage&lt;/h3&gt; 
+&lt;p&gt;For those people who just want to build and play with CotEditor locally.&lt;/p&gt; 
+&lt;ol&gt; 
+ &lt;li&gt;Open &lt;code&gt;CotEditor.xcodeproj&lt;/code&gt; in Xcode.&lt;/li&gt; 
+ &lt;li&gt;Switch to ad-hoc build mode: 
+  &lt;ol&gt; 
+   &lt;li&gt;Open &lt;code&gt;Configurations/CodeSigning.xcconfig&lt;/code&gt;.&lt;/li&gt; 
+   &lt;li&gt;Uncomment &lt;code&gt;#include &quot;CodeSigning-AdHoc.xcconfig&quot;&lt;/code&gt;.&lt;/li&gt; 
+  &lt;/ol&gt; &lt;/li&gt; 
+ &lt;li&gt;Build the “CotEditor” scheme.&lt;/li&gt; 
+&lt;/ol&gt; 
+&lt;h3&gt;Build for distribution&lt;/h3&gt; 
+&lt;ol&gt; 
+ &lt;li&gt;Open &lt;code&gt;CotEditor.xcodeproj&lt;/code&gt; in Xcode.&lt;/li&gt; 
+ &lt;li&gt;Build the “CotEditor” scheme.&lt;/li&gt; 
+&lt;/ol&gt; 
+&lt;h2&gt;License&lt;/h2&gt; 
+&lt;p&gt;© 2005-2009 nakamuxu, © 2011, 2014 usami-k, © 2013-2026 1024jp.&lt;/p&gt; 
+&lt;p&gt;The source code is licensed under the terms of the &lt;strong&gt;Apache License, Version 2.0&lt;/strong&gt;. Image resources are licensed under the &lt;a href=&quot;https://creativecommons.org/licenses/by-nc-nd/4.0/&quot;&gt;&lt;strong&gt;Creative Commons Attribution-NonCommercial-NoDerivatives 4.0 International License&lt;/strong&gt;&lt;/a&gt;. See &lt;a href=&quot;https://raw.githubusercontent.com/coteditor/CotEditor/main/LICENSE&quot;&gt;LICENSE&lt;/a&gt; for details.&lt;/p&gt;</description>
+      
+      <media:content url="https://repository-images.githubusercontent.com/9243402/7075cbc1-db33-475e-97c6-7f10aac7f10e" medium="image" />
+      
+    </item>
+    
+    <item>
+      <title>permissionlesstech/bitchat</title>
+      <link>https://github.com/permissionlesstech/bitchat</link>
+      <description>&lt;p&gt;bluetooth mesh chat, IRC vibes&lt;/p&gt;&lt;hr&gt;&lt;img width=&quot;256&quot; height=&quot;256&quot; alt=&quot;icon_128x128@2x&quot; src=&quot;https://github.com/user-attachments/assets/90133f83-b4f6-41c6-aab9-25d0859d2a47&quot; /&gt; 
+&lt;h2&gt;bitchat&lt;/h2&gt; 
+&lt;p&gt;A decentralized peer-to-peer messaging app with dual transport architecture: local Bluetooth mesh networks for offline communication and internet-based Nostr protocol for global reach. No accounts, no phone numbers, no central servers. It&#39;s the side-groupchat.&lt;/p&gt; 
+&lt;p&gt;&lt;a href=&quot;http://bitchat.free&quot;&gt;bitchat.free&lt;/a&gt;&lt;/p&gt; 
+&lt;p&gt;📲 &lt;a href=&quot;https://apps.apple.com/us/app/bitchat-mesh/id6748219622&quot;&gt;App Store&lt;/a&gt;&lt;/p&gt; 
+&lt;p&gt;📲 &lt;a href=&quot;https://play.google.com/store/apps/details?id=com.bitchat.droid&quot;&gt;Play Store&lt;/a&gt;&lt;/p&gt; 
+&lt;h3&gt;Getting a copy you can trust&lt;/h3&gt; 
+&lt;p&gt;Install from the App Store, or build from source you have verified. A compiled build from anywhere else cannot be verified — see &lt;a href=&quot;https://raw.githubusercontent.com/permissionlesstech/bitchat/main/docs/VERIFYING-A-BUILD.md&quot;&gt;Verifying bitchat&lt;/a&gt; for how to check source against the per-release hash manifest, and for what to do if that is the only build you can get.&lt;/p&gt; 
+&lt;p&gt;This matters more than it usually would: this repository has been the target of takedown demands, and when a repository or releases page disappears, mirrors appear that nobody can check.&lt;/p&gt; 
+&lt;h2&gt;License&lt;/h2&gt; 
+&lt;p&gt;This project is released into the public domain. See the &lt;a href=&quot;https://raw.githubusercontent.com/permissionlesstech/bitchat/main/LICENSE&quot;&gt;LICENSE&lt;/a&gt; file for details.&lt;/p&gt; 
+&lt;h2&gt;Features&lt;/h2&gt; 
+&lt;ul&gt; 
+ &lt;li&gt;&lt;strong&gt;Dual Transport Architecture&lt;/strong&gt;: Bluetooth mesh for offline + Nostr protocol for internet-based messaging&lt;/li&gt; 
+ &lt;li&gt;&lt;strong&gt;Tor Routing (On by Default)&lt;/strong&gt;: Optional internet traffic (Nostr relays, Blossom media, Cashu mints, and push gateway registration) routes over an embedded Arti Tor runtime by default in both Everyday Mode and Stealth Mode&lt;/li&gt; 
+ &lt;li&gt;&lt;strong&gt;Location-Based Channels&lt;/strong&gt;: Geographic chat rooms using geohash coordinates over global Nostr relays&lt;/li&gt; 
+ &lt;li&gt;&lt;strong&gt;Intelligent Message Routing&lt;/strong&gt;: Automatically chooses best transport (Bluetooth → Nostr fallback → store-and-forward couriers)&lt;/li&gt; 
+ &lt;li&gt;&lt;strong&gt;Decentralized Mesh Network&lt;/strong&gt;: Automatic peer discovery and multi-hop message relay over Bluetooth LE&lt;/li&gt; 
+ &lt;li&gt;&lt;strong&gt;Privacy First&lt;/strong&gt;: No accounts, no phone numbers, no messaging servers. Note that the mesh does use a persistent per-device identifier derived from your identity key — see &lt;a href=&quot;https://raw.githubusercontent.com/permissionlesstech/bitchat/main/WHITEPAPER.md&quot;&gt;the whitepaper&lt;/a&gt; on identity and metadata for what a nearby radio can observe&lt;/li&gt; 
+ &lt;li&gt;&lt;strong&gt;Private Message End-to-End Encryption&lt;/strong&gt;: &lt;a href=&quot;https://noiseprotocol.org&quot;&gt;Noise Protocol&lt;/a&gt; for mesh (with one-time prekeys for forward-secret courier mail), and NIP-17 / NIP-44 v2 / NIP-59 (plus legacy &lt;code&gt;v2:&lt;/code&gt; fallback) over Nostr&lt;/li&gt; 
+ &lt;li&gt;&lt;strong&gt;Private Groups&lt;/strong&gt;: End-to-end encrypted group chats (&lt;code&gt;GroupProtocol&lt;/code&gt;) with ChaCha20-Poly1305 encryption, Ed25519-signed membership/epoch updates, and dual mesh + Nostr delivery&lt;/li&gt; 
+ &lt;li&gt;&lt;strong&gt;Offline Crew Mode&lt;/strong&gt;: Opt-in per-group encrypted GPS pins (Crew Radar), check-ins (Safe, Moving, Meetup, SOS), and copy/paste Crew invite links, stored in RAM only with automatic TTL expiry and hard-disabled in Stealth Mode&lt;/li&gt; 
+ &lt;li&gt;&lt;strong&gt;Blossom End-to-End Encrypted Media&lt;/strong&gt;: Photos and voice notes in remote 1:1 DMs (and voice notes in private groups; group photo attachments are not yet enabled in the composer) are encrypted locally with per-file AES-256-GCM keys before uploading ciphertext to Blossom servers over Tor&lt;/li&gt; 
+ &lt;li&gt;&lt;strong&gt;Push-to-Talk / Walkie-Talkie&lt;/strong&gt;: Live hold-to-talk audio over Bluetooth mesh&lt;/li&gt; 
+ &lt;li&gt;&lt;strong&gt;Cashu Ecash Wallet&lt;/strong&gt;: Optional Chaumian ecash wallet (NUT-01/02/03/07/09/12) routed over Tor&lt;/li&gt; 
+ &lt;li&gt;&lt;strong&gt;Backup &amp;amp; Device Linking&lt;/strong&gt;: Passphrase-encrypted portable identity backups (&lt;code&gt;IdentityRecoveryKit&lt;/code&gt;) and short-lived copy/paste encrypted device-linking codes with a 6-digit PIN (&lt;code&gt;DeviceLinkingService&lt;/code&gt;)&lt;/li&gt; 
+ &lt;li&gt;&lt;strong&gt;Opt-In Background Push Notifications&lt;/strong&gt;: Zero-knowledge APNs wake-ups (Everyday Mode only, off by default) decrypted locally on-device by the Notification Service Extension&lt;/li&gt; 
+ &lt;li&gt;&lt;strong&gt;IRC-Style Commands&lt;/strong&gt;: Familiar &lt;code&gt;/slap&lt;/code&gt;, &lt;code&gt;/msg&lt;/code&gt;, &lt;code&gt;/who&lt;/code&gt; style interface&lt;/li&gt; 
+ &lt;li&gt;&lt;strong&gt;Universal App&lt;/strong&gt;: Native support for iOS and macOS (including adaptive two-column master-detail split layout and keyboard shortcuts on wide macOS windows)&lt;/li&gt; 
+ &lt;li&gt;&lt;strong&gt;Emergency Panic Wipe&lt;/strong&gt;: Available in Settings; in Stealth Mode (and 1.x upgrades until changed), triple-tapping the top header bar opens a confirmation alert before wiping all local keys, history, media, wallet data, and active state&lt;/li&gt; 
+ &lt;li&gt;&lt;strong&gt;Performance Optimizations&lt;/strong&gt;: LZ4 message compression, adaptive battery modes, and optimized networking&lt;/li&gt; 
+&lt;/ul&gt; 
+&lt;h2&gt;&lt;a href=&quot;https://deepwiki.com/permissionlesstech/bitchat&quot;&gt;Technical Architecture&lt;/a&gt;&lt;/h2&gt; 
+&lt;p&gt;BitChat uses a &lt;strong&gt;hybrid messaging architecture&lt;/strong&gt; with two complementary transport layers:&lt;/p&gt; 
+&lt;h3&gt;Bluetooth Mesh Network (Offline)&lt;/h3&gt; 
+&lt;ul&gt; 
+ &lt;li&gt;&lt;strong&gt;Local Communication&lt;/strong&gt;: Direct peer-to-peer within Bluetooth range&lt;/li&gt; 
+ &lt;li&gt;&lt;strong&gt;Multi-hop Relay&lt;/strong&gt;: Messages route through nearby devices (max 7 hops)&lt;/li&gt; 
+ &lt;li&gt;&lt;strong&gt;No Internet Required&lt;/strong&gt;: Works completely offline in disaster scenarios&lt;/li&gt; 
+ &lt;li&gt;&lt;strong&gt;Noise Protocol Encryption&lt;/strong&gt;: End-to-end encryption with forward secrecy for live sessions, and one-time prekey bundles for forward-secret store-and-forward courier mail (falling back to static Noise X when no prekey bundle is cached — see the whitepaper)&lt;/li&gt; 
+ &lt;li&gt;&lt;strong&gt;Binary Protocol&lt;/strong&gt;: Compact packet format optimized for Bluetooth LE constraints&lt;/li&gt; 
+ &lt;li&gt;&lt;strong&gt;Automatic Discovery&lt;/strong&gt;: Peer discovery and connection management&lt;/li&gt; 
+ &lt;li&gt;&lt;strong&gt;Adaptive Power&lt;/strong&gt;: Battery-optimized duty cycling&lt;/li&gt; 
+&lt;/ul&gt; 
+&lt;h3&gt;Nostr Protocol (Internet)&lt;/h3&gt; 
+&lt;ul&gt; 
+ &lt;li&gt;&lt;strong&gt;Global Reach&lt;/strong&gt;: Connect with users worldwide via internet relays&lt;/li&gt; 
+ &lt;li&gt;&lt;strong&gt;Location Channels&lt;/strong&gt;: Geographic chat rooms using geohash coordinates&lt;/li&gt; 
+ &lt;li&gt;&lt;strong&gt;340+ Relay Network&lt;/strong&gt;: Distributed across the globe for reliability (&lt;code&gt;relays/online_relays_gps.csv&lt;/code&gt;)&lt;/li&gt; 
+ &lt;li&gt;&lt;strong&gt;Encrypted Private Envelopes&lt;/strong&gt;: Standard NIP-17 / NIP-44 v2 / NIP-59 gift-wrapped private messages over Nostr relays, with backward-compatible support for BitChat&#39;s legacy &lt;code&gt;v2:&lt;/code&gt; XChaCha20-Poly1305 envelopes&lt;/li&gt; 
+ &lt;li&gt;&lt;strong&gt;Ephemeral Keys&lt;/strong&gt;: Fresh cryptographic identity per geohash area&lt;/li&gt; 
+&lt;/ul&gt; 
+&lt;p&gt;BitChat supports &lt;strong&gt;both&lt;/strong&gt; standard &lt;strong&gt;NIP-17 / NIP-44 v2 / NIP-59&lt;/strong&gt; encrypted envelopes (for interoperability with standard Nostr clients and linked-device self-copies) and BitChat&#39;s legacy &lt;code&gt;v2:&lt;/code&gt;-prefixed XChaCha20-Poly1305 format inside kind-1059 events for backward compatibility with older BitChat clients.&lt;/p&gt; 
+&lt;h3&gt;Channel Types&lt;/h3&gt; 
+&lt;h4&gt;&lt;code&gt;mesh #bluetooth&lt;/code&gt;&lt;/h4&gt; 
+&lt;ul&gt; 
+ &lt;li&gt;&lt;strong&gt;Transport&lt;/strong&gt;: Bluetooth Low Energy mesh network&lt;/li&gt; 
+ &lt;li&gt;&lt;strong&gt;Scope&lt;/strong&gt;: Local devices within multi-hop range&lt;/li&gt; 
+ &lt;li&gt;&lt;strong&gt;Internet&lt;/strong&gt;: Not required&lt;/li&gt; 
+ &lt;li&gt;&lt;strong&gt;Use Case&lt;/strong&gt;: Offline communication, protests, disasters, remote areas&lt;/li&gt; 
+&lt;/ul&gt; 
+&lt;h4&gt;Location Channels (&lt;code&gt;building #dr5rsj7g&lt;/code&gt;, &lt;code&gt;block #dr5rsj7&lt;/code&gt;, &lt;code&gt;neighborhood #dr5rsj&lt;/code&gt;, &lt;code&gt;region #dr&lt;/code&gt;)&lt;/h4&gt; 
+&lt;ul&gt; 
+ &lt;li&gt;&lt;strong&gt;Transport&lt;/strong&gt;: Nostr protocol over internet&lt;/li&gt; 
+ &lt;li&gt;&lt;strong&gt;Scope&lt;/strong&gt;: Geographic areas defined by geohash precision 
+  &lt;ul&gt; 
+   &lt;li&gt;&lt;code&gt;building&lt;/code&gt; (8 chars): Building/venue level&lt;/li&gt; 
+   &lt;li&gt;&lt;code&gt;block&lt;/code&gt; (7 chars): City block level&lt;/li&gt; 
+   &lt;li&gt;&lt;code&gt;neighborhood&lt;/code&gt; (6 chars): District/neighborhood&lt;/li&gt; 
+   &lt;li&gt;&lt;code&gt;city&lt;/code&gt; (5 chars): City level&lt;/li&gt; 
+   &lt;li&gt;&lt;code&gt;province&lt;/code&gt; (4 chars): State/province&lt;/li&gt; 
+   &lt;li&gt;&lt;code&gt;region&lt;/code&gt; (2 chars): Country/large region&lt;/li&gt; 
+  &lt;/ul&gt; &lt;/li&gt; 
+ &lt;li&gt;&lt;strong&gt;Internet&lt;/strong&gt;: Required (connects to Nostr relays)&lt;/li&gt; 
+ &lt;li&gt;&lt;strong&gt;Use Case&lt;/strong&gt;: Location-based community chat, local events, regional discussions&lt;/li&gt; 
+&lt;/ul&gt; 
+&lt;h3&gt;Direct Message Routing&lt;/h3&gt; 
+&lt;p&gt;Private messages use &lt;strong&gt;intelligent transport selection&lt;/strong&gt;:&lt;/p&gt; 
+&lt;ol&gt; 
+ &lt;li&gt; &lt;p&gt;&lt;strong&gt;Bluetooth First&lt;/strong&gt; (preferred when available)&lt;/p&gt; 
+  &lt;ul&gt; 
+   &lt;li&gt;Direct connection with established Noise session&lt;/li&gt; 
+   &lt;li&gt;Fastest and most private option&lt;/li&gt; 
+  &lt;/ul&gt; &lt;/li&gt; 
+ &lt;li&gt; &lt;p&gt;&lt;strong&gt;Nostr Fallback&lt;/strong&gt; (when Bluetooth unavailable)&lt;/p&gt; 
+  &lt;ul&gt; 
+   &lt;li&gt;Uses recipient&#39;s Nostr public key&lt;/li&gt; 
+   &lt;li&gt;Standard NIP-17 / NIP-44 v2 / NIP-59 gift-wrapped encrypted envelopes (with backward-compatible legacy &lt;code&gt;v2:&lt;/code&gt; XChaCha20-Poly1305 interoperability)&lt;/li&gt; 
+   &lt;li&gt;Routes through global relay network (over Tor by default)&lt;/li&gt; 
+  &lt;/ul&gt; &lt;/li&gt; 
+ &lt;li&gt; &lt;p&gt;&lt;strong&gt;Smart Queuing&lt;/strong&gt; (when neither available)&lt;/p&gt; 
+  &lt;ul&gt; 
+   &lt;li&gt;Messages queued until transport becomes available&lt;/li&gt; 
+   &lt;li&gt;Automatic delivery when connection established&lt;/li&gt; 
+  &lt;/ul&gt; &lt;/li&gt; 
+&lt;/ol&gt; 
+&lt;p&gt;For detailed protocol documentation, see the &lt;a href=&quot;https://raw.githubusercontent.com/permissionlesstech/bitchat/main/WHITEPAPER.md&quot;&gt;Technical Whitepaper&lt;/a&gt;.&lt;/p&gt; 
+&lt;h2&gt;Setup&lt;/h2&gt; 
+&lt;h3&gt;Option 1: Using Xcode&lt;/h3&gt; 
+&lt;pre&gt;&lt;code class=&quot;language-bash&quot;&gt;open bitchat.xcodeproj
+&lt;/code&gt;&lt;/pre&gt; 
+&lt;p&gt;For a signed device build, create your ignored local configuration and replace the example team ID with your Apple Developer Team ID:&lt;/p&gt; 
+&lt;pre&gt;&lt;code class=&quot;language-bash&quot;&gt;cp Configs/Local.xcconfig.example Configs/Local.xcconfig
+&lt;/code&gt;&lt;/pre&gt; 
+&lt;p&gt;&lt;code&gt;Local.xcconfig.example&lt;/code&gt; configures &lt;code&gt;DEVELOPMENT_TEAM&lt;/code&gt;, &lt;code&gt;PRODUCT_BUNDLE_IDENTIFIER&lt;/code&gt;, &lt;code&gt;APP_GROUP_ID&lt;/code&gt;, and &lt;code&gt;PUSH_KEYCHAIN_GROUP&lt;/code&gt; from that team ID. The entitlement files already reference these build settings (&lt;code&gt;$(APP_GROUP_ID)&lt;/code&gt; and &lt;code&gt;$(PUSH_KEYCHAIN_GROUP)&lt;/code&gt;), so tracked project or entitlement files do not need to be edited.&lt;/p&gt; 
+&lt;p&gt;Useful command-line checks from the repository root:&lt;/p&gt; 
+&lt;pre&gt;&lt;code class=&quot;language-bash&quot;&gt;# macOS Debug build without signing
+xcodebuild -project bitchat.xcodeproj -scheme &quot;bitchat (macOS)&quot; \
+  -configuration Debug CODE_SIGNING_ALLOWED=NO build
+
+# Full SwiftPM test suite
+swift test
+
+# iOS simulator tests
+xcodebuild -project bitchat.xcodeproj -scheme &quot;bitchat (iOS)&quot; \
+  -sdk iphonesimulator \
+  -destination &#39;platform=iOS Simulator,name=iPhone 17&#39; test
+&lt;/code&gt;&lt;/pre&gt; 
+&lt;p&gt;If &lt;code&gt;iPhone 17&lt;/code&gt; is unavailable, choose an installed simulator from:&lt;/p&gt; 
+&lt;pre&gt;&lt;code class=&quot;language-bash&quot;&gt;xcodebuild -showdestinations -project bitchat.xcodeproj -scheme &quot;bitchat (iOS)&quot;
+&lt;/code&gt;&lt;/pre&gt; 
+&lt;h3&gt;Option 2: Using &lt;code&gt;just&lt;/code&gt;&lt;/h3&gt; 
+&lt;pre&gt;&lt;code class=&quot;language-bash&quot;&gt;brew install just
+just check
+just run
+&lt;/code&gt;&lt;/pre&gt; 
+&lt;p&gt;&lt;code&gt;just build&lt;/code&gt; and &lt;code&gt;just run&lt;/code&gt; use the current &lt;code&gt;bitchat (macOS)&lt;/code&gt; scheme and keep Xcode output in the ignored &lt;code&gt;.DerivedData/&lt;/code&gt; directory. They never patch source, project, configuration, or entitlement files.&lt;/p&gt; 
+&lt;p&gt;&lt;code&gt;just clean&lt;/code&gt; removes only &lt;code&gt;.DerivedData/&lt;/code&gt; and &lt;code&gt;.build/&lt;/code&gt;. It does not invoke Git or restore tracked files, so uncommitted work is preserved. &lt;code&gt;just test&lt;/code&gt; runs the SwiftPM suite and &lt;code&gt;just test-ios&lt;/code&gt; runs the iPhone 17 simulator suite.&lt;/p&gt; 
+&lt;h2&gt;Localization&lt;/h2&gt; 
+&lt;ul&gt; 
+ &lt;li&gt;App localizations live in &lt;code&gt;bitchat/Localizable.xcstrings&lt;/code&gt; (61 locales). At runtime, plain strings ship compressed in &lt;code&gt;bitchat/Resources/Localizations.zlib&lt;/code&gt;, CLDR plural/substitution entries ship in &lt;code&gt;bitchat/Resources/LocalizablePlurals.xcstrings&lt;/code&gt;, and system permission prompts ship in &lt;code&gt;bitchat/Resources/InfoPlist.xcstrings&lt;/code&gt;.&lt;/li&gt; 
+ &lt;li&gt;Share extension strings live in &lt;code&gt;bitchatShareExtension/Localization/Localizable.xcstrings&lt;/code&gt; (61 locales), and Notification Service Extension strings live in &lt;code&gt;bitchatNotificationServiceExtension/Localization/Localizable.xcstrings&lt;/code&gt; (61 locales).&lt;/li&gt; 
+ &lt;li&gt;Prefer keys that describe intent (&lt;code&gt;app_info.features.offline.title&lt;/code&gt;) and reuse existing ones where possible. After editing &lt;code&gt;bitchat/Localizable.xcstrings&lt;/code&gt;, regenerate the compressed and plural catalogs with &lt;code&gt;python3 scripts/compress_localizations.py --input bitchat/Localizable.xcstrings --zlib-out bitchat/Resources/Localizations.zlib --plurals-out bitchat/Resources/LocalizablePlurals.xcstrings&lt;/code&gt; and verify 61-locale parity with &lt;code&gt;swift test --filter LocalizationCoverageTests&lt;/code&gt;.&lt;/li&gt; 
+ &lt;li&gt;Run &lt;code&gt;xcodebuild -project bitchat.xcodeproj -scheme &quot;bitchat (macOS)&quot; -configuration Debug CODE_SIGNING_ALLOWED=NO build&lt;/code&gt; to compile-check any localization updates.&lt;/li&gt; 
+&lt;/ul&gt;</description>
+      
+      <media:content url="https://opengraph.githubassets.com/0485ddaa4d1f244eae11c4aa754466f2b59f26f05db85a28a294c8430304b9f3/permissionlesstech/bitchat" medium="image" />
+      
+    </item>
+    
+    <item>
+      <title>ARahim3/DigUp</title>
+      <link>https://github.com/ARahim3/DigUp</link>
+      <description>&lt;p&gt;Search your computer by what&#39;s in your files: photos, PDFs, documents, recordings, videos and code. On-device on Mac, Windows and Linux, built on Google DeepMind&#39;s EmbeddingGemma 2.&lt;/p&gt;&lt;hr&gt;&lt;p align=&quot;center&quot;&gt;&lt;img src=&quot;https://raw.githubusercontent.com/ARahim3/DigUp/main/docs/logo.png&quot; width=&quot;96&quot; alt=&quot;&quot; /&gt;&lt;/p&gt; 
+&lt;h1 align=&quot;center&quot;&gt;DigUp&lt;/h1&gt; 
+&lt;p align=&quot;center&quot;&gt;&lt;b&gt;Describe it. Dig it up.&lt;/b&gt;&lt;br /&gt; Search the files on your computer by what&#39;s in them, with Google DeepMind&#39;s &lt;a href=&quot;https://huggingface.co/google/embeddinggemma-2&quot;&gt;EmbeddingGemma 2&lt;/a&gt;.&lt;/p&gt; 
+&lt;p align=&quot;center&quot;&gt;&lt;a href=&quot;https://github.com/ARahim3/DigUp/releases/latest&quot;&gt;&lt;b&gt;Download for Mac&lt;/b&gt;&lt;/a&gt; · &lt;a href=&quot;https://github.com/ARahim3/DigUp/releases/tag/v0.7.0-beta.3&quot;&gt;&lt;b&gt;Windows (beta)&lt;/b&gt;&lt;/a&gt; · &lt;a href=&quot;https://github.com/ARahim3/DigUp/releases/tag/v0.7.0-beta.3&quot;&gt;&lt;b&gt;Linux (beta)&lt;/b&gt;&lt;/a&gt;&lt;br /&gt; &lt;sub&gt;Free and open source. Everything runs on your computer.&lt;/sub&gt;&lt;/p&gt; 
+&lt;p align=&quot;center&quot;&gt; &lt;a href=&quot;https://github.com/ARahim3/DigUp/stargazers&quot;&gt;&lt;img src=&quot;https://img.shields.io/github/stars/ARahim3/DigUp?style=flat-square&quot; alt=&quot;GitHub stars&quot; /&gt;&lt;/a&gt; &lt;a href=&quot;https://github.com/ARahim3/DigUp/releases&quot;&gt;&lt;img src=&quot;https://img.shields.io/github/downloads/ARahim3/DigUp/total?style=flat-square&quot; alt=&quot;Downloads&quot; /&gt;&lt;/a&gt; &lt;a href=&quot;https://github.com/ARahim3/DigUp/releases/latest&quot;&gt;&lt;img src=&quot;https://img.shields.io/github/v/release/ARahim3/DigUp?style=flat-square&quot; alt=&quot;Latest release&quot; /&gt;&lt;/a&gt; &lt;a href=&quot;https://raw.githubusercontent.com/ARahim3/DigUp/main/LICENSE&quot;&gt;&lt;img src=&quot;https://img.shields.io/github/license/ARahim3/DigUp?style=flat-square&quot; alt=&quot;MIT license&quot; /&gt;&lt;/a&gt;&lt;br /&gt; &lt;a href=&quot;https://trendshift.io/repositories/295333?utm_source=trendshift-badge&amp;amp;utm_medium=badge&amp;amp;utm_campaign=badge-trendshift-295333&quot; target=&quot;_blank&quot; rel=&quot;noopener noreferrer&quot;&gt;&lt;img src=&quot;https://trendshift.io/api/badge/trendshift/repositories/295333/daily?language=Swift&quot; alt=&quot;ARahim3/DigUp on Trendshift: #1 repository of the day for Swift&quot; width=&quot;250&quot; height=&quot;55&quot; /&gt;&lt;/a&gt; &lt;/p&gt; 
+&lt;p align=&quot;center&quot;&gt;&lt;img src=&quot;https://raw.githubusercontent.com/ARahim3/DigUp/main/docs/demo.gif&quot; width=&quot;800&quot; alt=&quot;DigUp&#39;s search panel on a Mac, on Windows and on Linux: a zebra in a video, a podcast minute, a clause in a lease, a dog on the beach in English, Bengali and Arabic, and code that opens in Zed.&quot; /&gt;&lt;/p&gt; 
+&lt;p&gt;EmbeddingGemma 2 is the multimodal embedding model Google DeepMind released in October 2026. It puts text, images, audio and video into one shared space: a photo of a dog on a beach lands next to the words &quot;a dog on the beach&quot;, and a recording of someone talking about sleep lands next to &quot;where they talk about sleep&quot;. It understands more than 100 languages, it&#39;s open (Apache 2.0), and at 740M parameters it&#39;s small enough to run on a laptop.&lt;/p&gt; 
+&lt;p&gt;DigUp brings that to the files on your computer, on a Mac, on Windows or on Linux. Pick the folders to search, and it reads the pictures, PDFs, documents, recordings and videos in them. Then describe what you&#39;re looking for, in your own words, and it finds the match, whatever kind of file it is.&lt;/p&gt; 
+&lt;h2&gt;What you can find&lt;/h2&gt; 
+&lt;ul&gt; 
+ &lt;li&gt;&quot;zebra in a video&quot; opens the clip at the moment the zebra shows up&lt;/li&gt; 
+ &lt;li&gt;&quot;where they talk about sleep&quot; jumps to that minute of a podcast&lt;/li&gt; 
+ &lt;li&gt;&quot;the clause about pets in the lease&quot; shows the PDF page&lt;/li&gt; 
+ &lt;li&gt;&quot;a dog on the beach&quot; finds the photo, and &quot;payment declined error&quot; the screenshot&lt;/li&gt; 
+ &lt;li&gt;a search in English can find a note written in Bengali, Arabic or any of the model&#39;s 100+ languages, and the other way around&lt;/li&gt; 
+ &lt;li&gt;&quot;code: retry a failed call with backoff&quot; finds the function in your projects, if you turn on code search&lt;/li&gt; 
+&lt;/ul&gt; 
+&lt;p&gt;Exact words count too. Invoice numbers, error codes and names are matched as written, in file names and document text, so a search gets both the meaning and the exact string. On a Mac that includes the text inside screenshots.&lt;/p&gt; 
+&lt;h2&gt;Private&lt;/h2&gt; 
+&lt;p&gt;Nothing you index leaves your computer. DigUp goes online only to download the model once and to check for updates once a day. The update check sends nothing about your files, and you can turn it off. No account, no telemetry.&lt;/p&gt; 
+&lt;h2&gt;Install&lt;/h2&gt; 
+&lt;div class=&quot;markdown-alert markdown-alert-note&quot;&gt;
+ &lt;p class=&quot;markdown-alert-title&quot;&gt;
+  &lt;svg class=&quot;octicon octicon-info mr-2&quot; viewbox=&quot;0 0 16 16&quot; version=&quot;1.1&quot; width=&quot;16&quot; height=&quot;16&quot; aria-hidden=&quot;true&quot;&gt;
+   &lt;path d=&quot;M0 8a8 8 0 1 1 16 0A8 8 0 0 1 0 8Zm8-6.5a6.5 6.5 0 1 0 0 13 6.5 6.5 0 0 0 0-13ZM6.5 7.75A.75.75 0 0 1 7.25 7h1a.75.75 0 0 1 .75.75v2.75h.25a.75.75 0 0 1 0 1.5h-2a.75.75 0 0 1 0-1.5h.25v-2h-.25a.75.75 0 0 1-.75-.75ZM8 6a1 1 0 1 1 0-2 1 1 0 0 1 0 2Z&quot;&gt;&lt;/path&gt;
+  &lt;/svg&gt;Note&lt;/p&gt;
+ &lt;p&gt;DigUp is published only here, on this repository&#39;s Releases page, and at &lt;a href=&quot;https://digup.arahim.dev&quot;&gt;digup.arahim.dev&lt;/a&gt;. Other sites offering DigUp aren&#39;t the project&#39;s; don&#39;t download from them.&lt;/p&gt; 
+&lt;/div&gt; 
+&lt;p&gt;&lt;strong&gt;Mac.&lt;/strong&gt; Download the DMG from &lt;a href=&quot;https://github.com/ARahim3/DigUp/releases/latest&quot;&gt;Releases&lt;/a&gt; and drag DigUp to Applications, or use Homebrew: &lt;code&gt;brew install --cask arahim3/tap/digup&lt;/code&gt;. It needs an Apple Silicon Mac with macOS 14 or later.&lt;/p&gt; 
+&lt;p&gt;&lt;strong&gt;Windows.&lt;/strong&gt; Download &lt;code&gt;DigUp_x.y.z_x64-setup.exe&lt;/code&gt; from the &lt;a href=&quot;https://github.com/ARahim3/DigUp/releases/tag/v0.7.0-beta.3&quot;&gt;beta release&lt;/a&gt; and run it. It installs for you only, with no admin rights. Windows may say it doesn&#39;t recognize the app, because the installer isn&#39;t signed yet: choose More info, then Run anyway. It needs 64-bit Windows 10 or 11.&lt;/p&gt; 
+&lt;p&gt;&lt;strong&gt;Linux.&lt;/strong&gt; On Ubuntu, Debian, Mint and the like, download the .deb and install it:&lt;/p&gt; 
+&lt;pre&gt;&lt;code class=&quot;language-sh&quot;&gt;sudo apt install ./DigUp_x.y.z_amd64.deb
+&lt;/code&gt;&lt;/pre&gt; 
+&lt;p&gt;The package is called &lt;code&gt;dig-up&lt;/code&gt;, because Debian already has an unrelated &lt;code&gt;digup&lt;/code&gt;. Anywhere else, download the AppImage, make it executable and run it. Both are for 64-bit Intel and AMD processors and work on Ubuntu 22.04, Debian 12, Mint 21 and newer.&lt;/p&gt; 
+&lt;p&gt;Then, on any of them:&lt;/p&gt; 
+&lt;ol&gt; 
+ &lt;li&gt;Open DigUp. While the model downloads (865 MB, once), pick the folders to search: whole folders, or only some of their subfolders. DigUp shows how long the first pass will take for each, measured on your computer.&lt;/li&gt; 
+ &lt;li&gt;Press the shortcut in any app and describe what you&#39;re looking for: &lt;strong&gt;⇧⌘Space&lt;/strong&gt; on a Mac, &lt;strong&gt;Ctrl+Shift+Space&lt;/strong&gt; on Windows and Linux.&lt;/li&gt; 
+&lt;/ol&gt; 
+&lt;p&gt;DigUp keeps itself up to date: the Mac app, the Windows installer and the AppImage install updates with one click. With the .deb, DigUp tells you when there&#39;s a new version and opens its release page.&lt;/p&gt; 
+&lt;h2&gt;Using it&lt;/h2&gt; 
+&lt;table&gt; 
+ &lt;thead&gt; 
+  &lt;tr&gt; 
+   &lt;th&gt;Mac&lt;/th&gt; 
+   &lt;th&gt;Windows and Linux&lt;/th&gt; 
+   &lt;th&gt;What it does&lt;/th&gt; 
+  &lt;/tr&gt; 
+ &lt;/thead&gt; 
+ &lt;tbody&gt; 
+  &lt;tr&gt; 
+   &lt;td&gt;⇧⌘Space&lt;/td&gt; 
+   &lt;td&gt;Ctrl+Shift+Space&lt;/td&gt; 
+   &lt;td&gt;Opens the search panel from any app (you can change it)&lt;/td&gt; 
+  &lt;/tr&gt; 
+  &lt;tr&gt; 
+   &lt;td&gt;↓ ↑&lt;/td&gt; 
+   &lt;td&gt;↓ ↑&lt;/td&gt; 
+   &lt;td&gt;Moves through the results&lt;/td&gt; 
+  &lt;/tr&gt; 
+  &lt;tr&gt; 
+   &lt;td&gt;↩&lt;/td&gt; 
+   &lt;td&gt;Enter&lt;/td&gt; 
+   &lt;td&gt;Opens the result: PDFs at the page, recordings and videos at the moment, code in your editor at the line&lt;/td&gt; 
+  &lt;/tr&gt; 
+  &lt;tr&gt; 
+   &lt;td&gt;Space&lt;/td&gt; 
+   &lt;td&gt;Space&lt;/td&gt; 
+   &lt;td&gt;A big preview, at the page or moment (once you&#39;ve moved to a result)&lt;/td&gt; 
+  &lt;/tr&gt; 
+  &lt;tr&gt; 
+   &lt;td&gt;⌘↩&lt;/td&gt; 
+   &lt;td&gt;Ctrl+Enter&lt;/td&gt; 
+   &lt;td&gt;Shows it in Finder, Explorer or your file manager&lt;/td&gt; 
+  &lt;/tr&gt; 
+  &lt;tr&gt; 
+   &lt;td&gt;⌘C&lt;/td&gt; 
+   &lt;td&gt;Ctrl+C (in the window)&lt;/td&gt; 
+   &lt;td&gt;Copies the file, to paste anywhere&lt;/td&gt; 
+  &lt;/tr&gt; 
+  &lt;tr&gt; 
+   &lt;td&gt;⌘O&lt;/td&gt; 
+   &lt;td&gt;Ctrl+O&lt;/td&gt; 
+   &lt;td&gt;The same search in a bigger window, with a picture grid and filters&lt;/td&gt; 
+  &lt;/tr&gt; 
+ &lt;/tbody&gt; 
+&lt;/table&gt; 
+&lt;p&gt;DigUp lives in the menu bar on a Mac and in the tray on Windows and Linux, where you can see how indexing is going, pause it, or open Settings. Opening it from the Start menu or your app list shows the search window.&lt;/p&gt; 
+&lt;p&gt;A few things differ by system:&lt;/p&gt; 
+&lt;ul&gt; 
+ &lt;li&gt;On a Mac, a video opens at its moment in QuickTime Player (macOS asks once whether DigUp may control it) or IINA, and a PDF opens in Preview with your words in its search. On Windows and Linux, PDFs open at the page in your PDF viewer if it&#39;s one that can be told a page (Edge, Chrome, Firefox, Acrobat, SumatraPDF, Evince, Okular), and recordings and videos at the moment in VLC, mpv or MPC-HC. Other apps open the file from the start; the big preview plays it from the moment either way.&lt;/li&gt; 
+ &lt;li&gt;On GNOME and KDE under Wayland, which don&#39;t let apps set their own shortcuts, DigUp adds Ctrl+Shift+Space to the desktop&#39;s keyboard settings during setup, and you change it there. On other Wayland desktops, Settings shows the command to give a shortcut of your own.&lt;/li&gt; 
+ &lt;li&gt;On GNOME, the tray icon needs the AppIndicator extension, which Ubuntu includes. Without it, the window&#39;s ⋯ menu has the same items.&lt;/li&gt; 
+&lt;/ul&gt; 
+&lt;h2&gt;What it reads&lt;/h2&gt; 
+&lt;p&gt;Only the folders you choose:&lt;/p&gt; 
+&lt;ul&gt; 
+ &lt;li&gt;pictures and screenshots (JPEG, PNG, HEIC, WebP and more), by what they show, and on a Mac screenshots by their text too&lt;/li&gt; 
+ &lt;li&gt;PDFs, page by page, scans included. A long one gets its first 30 pages right away and the rest once everything else is in (up to 5,000 pages a file)&lt;/li&gt; 
+ &lt;li&gt;documents: txt, md, typ, rtf, docx, odt, html, and on a Mac doc, long ones the same way. Text that&#39;s mostly numbers, like a data export, is matched by its exact text only&lt;/li&gt; 
+ &lt;li&gt;spreadsheets and presentations: xlsx, ods, pptx and odp, read for their text: each sheet&#39;s name and rows, each slide&#39;s text and speaker notes&lt;/li&gt; 
+ &lt;li&gt;audio of any length: the model listens to 30 seconds at a time, so DigUp takes overlapping 30-second windows and a match points to its moment&lt;/li&gt; 
+ &lt;li&gt;video of any length: a frame every few seconds, one per shot, plus the soundtrack the same way as audio&lt;/li&gt; 
+&lt;/ul&gt; 
+&lt;p&gt;Outside the folders you pick for code search, it never reads code, and inside a code project (a folder with &lt;code&gt;.git&lt;/code&gt;, &lt;code&gt;package.json&lt;/code&gt; and the like) it reads only screenshots. It never reads keys, certificates, password files, hidden folders like &lt;code&gt;.ssh&lt;/code&gt;, apps or caches. It skips folders that look like datasets, and never downloads files that only live in the cloud (iCloud on a Mac, OneDrive on Windows). You can skip more folders or file types in Settings. DigUp only reads your files; it never changes, moves or uploads them.&lt;/p&gt; 
+&lt;p&gt;The first pass happens once. On a Mac it takes a few minutes for a few hundred files and can take an hour for a big Downloads folder. On Windows and Linux, DigUp runs the model on the graphics card where that&#39;s faster and on the processor otherwise; on a processor alone a picture takes a few seconds (about five on a 2017 laptop&#39;s Core i5), so a large photo library can take hours, which is why setup shows the time first. After that, a new file is searchable a few seconds after it lands.&lt;/p&gt; 
+&lt;h2&gt;Code&lt;/h2&gt; 
+&lt;p&gt;EmbeddingGemma 2 reads code too, so DigUp can search your projects. Code search is off until you turn it on, in Settings → Code or during setup, for the folders you pick. Each repo shows how long reading it takes and how much room its index needs. Then start a search with &lt;code&gt;code:&lt;/code&gt; and say what the code does, or type a name that&#39;s in it:&lt;/p&gt; 
+&lt;ul&gt; 
+ &lt;li&gt;&quot;code: retry a failed call with backoff&quot; finds the function, whatever it&#39;s called&lt;/li&gt; 
+ &lt;li&gt;&quot;code: refreshAccessToken&quot; goes to the line that defines it, not the places that call it&lt;/li&gt; 
+ &lt;li&gt;&quot;code: plot how many examples each class has&quot; finds the notebook cell&lt;/li&gt; 
+&lt;/ul&gt; 
+&lt;p&gt;Results open in your editor at the line: Zed, VS Code, Cursor, Sublime Text, JetBrains IDEs and a few more, Xcode on a Mac and Notepad++ on Windows (pick one in Settings). Code has an index of its own and never shows up in other searches. DigUp reads source files, notebooks (without their outputs) and a repo&#39;s own docs. It skips what git ignores, vendored and generated code, data files, and anything that looks like a key or a password. While you&#39;re working on code, the index catches up a minute after things go quiet.&lt;/p&gt; 
+&lt;p&gt;On a Mac, reading code takes about 20 seconds for a small app, and about 20 minutes and 130 MB of index for all of llama.cpp.&lt;/p&gt; 
+&lt;h2&gt;How it works&lt;/h2&gt; 
+&lt;pre&gt;&lt;code&gt;your folders ─► readers that turn files into pictures, text and sound
+             ─► EmbeddingGemma 2 on llama.cpp, in a helper process that quits when it&#39;s done
+             ─► one SQLite file: a vector for every picture, page, passage, video frame and 30 s of sound,
+                plus a keyword index (code search keeps a second one, for code)
+your words   ─► the same model&#39;s text part (~250 MB, only while you search) ─► nearest vectors + exact words
+&lt;/code&gt;&lt;/pre&gt; 
+&lt;p&gt;DigUp runs ggml-org&#39;s 8-bit build of EmbeddingGemma 2 through &lt;a href=&quot;https://github.com/ggml-org/llama.cpp&quot;&gt;llama.cpp&lt;/a&gt;: on the Mac&#39;s GPU with Metal, and on Windows and Linux on the GPU with Vulkan when a quick check at setup finds it faster than the processor and getting the same results. Every vector lives in the same 768-dimensional space, which is why one query can rank a video frame against a PDF page. A search embeds your words in milliseconds and compares them with everything in the index. Exact-word matches get a boost, because no embedding holds an invoice number exactly.&lt;/p&gt; 
+&lt;p&gt;The search engine is the same Swift code on every system. On a Mac it reads files with macOS&#39;s own frameworks (ImageIO, PDFKit, AVFoundation, and Vision for the text in screenshots) and the app is SwiftUI. On Windows and Linux it reads them with PDFium, ffmpeg, stb and miniz, and the app around it is built with &lt;a href=&quot;https://tauri.app&quot;&gt;Tauri&lt;/a&gt;.&lt;/p&gt; 
+&lt;p&gt;The index remembers which model version made its vectors. An update that leaves the vectors unchanged keeps your index, and a test checks every llama.cpp update against stored reference vectors before it ships.&lt;/p&gt; 
+&lt;h2&gt;Build from source&lt;/h2&gt; 
+&lt;p&gt;On a Mac you&#39;ll need Xcode 26, git, and CMake (or &lt;code&gt;uv&lt;/code&gt;) for llama.cpp. If &lt;code&gt;xcode-select -p&lt;/code&gt; shows the Command Line Tools, switch to Xcode first (&lt;code&gt;sudo xcode-select -s /Applications/Xcode.app&lt;/code&gt;): they lack the SwiftUI and Swift Testing macros the build needs.&lt;/p&gt; 
+&lt;pre&gt;&lt;code class=&quot;language-sh&quot;&gt;git clone https://github.com/ARahim3/DigUp &amp;amp;&amp;amp; cd DigUp
+scripts/build-llama.sh            # llama.cpp at a pinned tag, with a one-line patch (a few minutes)
+swift build -c release &amp;amp;&amp;amp; swift test
+./build.sh                        # → build.noindex/DigUp.app
+&lt;/code&gt;&lt;/pre&gt; 
+&lt;p&gt;On Windows and Linux you&#39;ll need Swift 6.4, Rust and Node; on Windows also Visual Studio&#39;s C++ build tools, with the commands run in Git for Windows&#39; bash. &lt;code&gt;scripts/fetch-vendor.sh&lt;/code&gt; and &lt;code&gt;scripts/build-llama.sh&lt;/code&gt; get the libraries, then &lt;code&gt;scripts/package-linux.sh&lt;/code&gt; makes the .deb and the AppImage, and &lt;code&gt;scripts/package-windows.sh&lt;/code&gt; the installer. &lt;a href=&quot;https://raw.githubusercontent.com/ARahim3/DigUp/main/.github/workflows/packages.yml&quot;&gt;The packages workflow&lt;/a&gt; has every step, down to the packages each system needs.&lt;/p&gt; 
+&lt;p&gt;There&#39;s also a command-line tool, &lt;code&gt;.build/release/digup&lt;/code&gt;, that indexes, searches and runs the evals from the terminal (&lt;code&gt;digup --help&lt;/code&gt;). &lt;code&gt;scripts/make-testbed.sh&lt;/code&gt; builds a folder of test files to try it on on a Mac (it needs ffmpeg), and &lt;code&gt;evals/&lt;/code&gt; holds the queries ranking changes are measured with.&lt;/p&gt; 
+&lt;h2&gt;FAQ&lt;/h2&gt; 
+&lt;p&gt;&lt;strong&gt;How is this different from Spotlight or Windows Search?&lt;/strong&gt; They find files by their names, text and metadata. DigUp also finds them by what they show or say, and takes you to the page or moment. They work fine side by side.&lt;/p&gt; 
+&lt;p&gt;&lt;strong&gt;What&#39;s different on Windows and Linux?&lt;/strong&gt; The search is the same: the same model, the same results. Two things are missing for now. The text inside screenshots isn&#39;t read yet, so a screenshot is found by what it shows rather than by an exact code typed into the search. And doc files from old Word versions, RAW photos and SVG pictures are only read on a Mac.&lt;/p&gt; 
+&lt;p&gt;&lt;strong&gt;Why is the download 865 MB?&lt;/strong&gt; That&#39;s the model: the text part (310 MB) and the image and audio encoders (555 MB). The app itself is about 20 MB on a Mac, and on Windows and Linux 40 to 140 MB depending on the package, since those carry their own PDF, video and image readers.&lt;/p&gt; 
+&lt;p&gt;&lt;strong&gt;Will it slow my computer down?&lt;/strong&gt; Only the first pass is heavy. After that it reads new files only. The model runs in a separate process that quits when it&#39;s done, and the search side only loads while you&#39;re searching.&lt;/p&gt; 
+&lt;p&gt;&lt;strong&gt;Which languages?&lt;/strong&gt; The model knows more than 100, and DigUp searches in all of them, across languages too. The evals cover only English, Bengali and Arabic because those are the languages of the files DigUp was tested on, and Google notes that the model isn&#39;t equally strong in every language. Two limits apply to exact words, not to meaning: the text inside screenshots is read only on a Mac, by Apple&#39;s text recognition, which knows about 25 languages, and languages written without spaces, like Chinese, Japanese and Thai, aren&#39;t split into words.&lt;/p&gt; 
+&lt;p&gt;&lt;strong&gt;How do I remove it?&lt;/strong&gt; On a Mac, quit it, then delete DigUp.app and &lt;code&gt;~/Library/Application Support/DigUp&lt;/code&gt;, which holds the model and the indexes. Its settings are in &lt;code&gt;~/Library/Preferences/com.abdurrahim.DigUp.plist&lt;/code&gt;. With Homebrew, &lt;code&gt;brew uninstall --cask --zap digup&lt;/code&gt; removes all of it. On Windows, uninstall it in Settings → Apps; tick &quot;Delete the application data&quot; to remove the model and the index too. On Linux, &lt;code&gt;sudo apt remove dig-up&lt;/code&gt; (or delete the AppImage), then delete &lt;code&gt;~/.local/share/digup&lt;/code&gt; (the model and the index), &lt;code&gt;~/.config/com.abdurrahim.DigUp&lt;/code&gt;, &lt;code&gt;~/.local/share/com.abdurrahim.DigUp&lt;/code&gt; and, if it opened at login, &lt;code&gt;~/.config/autostart/DigUp.desktop&lt;/code&gt;. On GNOME, also remove its shortcut in Settings → Keyboard.&lt;/p&gt; 
+&lt;h2&gt;Support&lt;/h2&gt; 
+&lt;p&gt;DigUp is free and open source, and it stays that way. If it helps you and you&#39;d like to support it, you can &lt;a href=&quot;https://arahim3.gumroad.com/l/support&quot;&gt;buy me a coffee&lt;/a&gt;.&lt;/p&gt; 
+&lt;h2&gt;Thanks&lt;/h2&gt; 
+&lt;p&gt;DigUp is built on &lt;a href=&quot;https://huggingface.co/google/embeddinggemma-2&quot;&gt;EmbeddingGemma 2&lt;/a&gt; by Google DeepMind (Apache 2.0) and &lt;a href=&quot;https://github.com/ggml-org/llama.cpp&quot;&gt;llama.cpp&lt;/a&gt; (MIT). The Mac app uses &lt;a href=&quot;https://sparkle-project.org&quot;&gt;Sparkle&lt;/a&gt; (MIT) for updates. The Windows and Linux app is built with &lt;a href=&quot;https://tauri.app&quot;&gt;Tauri&lt;/a&gt; (MIT or Apache 2.0) and reads files with &lt;a href=&quot;https://pdfium.googlesource.com/pdfium/&quot;&gt;PDFium&lt;/a&gt; (BSD), &lt;a href=&quot;https://ffmpeg.org&quot;&gt;FFmpeg&lt;/a&gt; (LGPL), &lt;a href=&quot;https://github.com/nothings/stb&quot;&gt;stb&lt;/a&gt; (public domain) and &lt;a href=&quot;https://github.com/richgel999/miniz&quot;&gt;miniz&lt;/a&gt; (MIT). Their license notices ship with the app.&lt;/p&gt; 
+&lt;p&gt;DigUp isn&#39;t affiliated with Google, Apple or Microsoft. Gemma is a trademark of Google LLC; Mac and Spotlight are trademarks of Apple Inc.; Windows is a trademark of Microsoft Corporation.&lt;/p&gt; 
+&lt;h2&gt;License&lt;/h2&gt; 
+&lt;p&gt;MIT&lt;/p&gt;</description>
+      
+      <media:content url="https://opengraph.githubassets.com/4f1f24ca063bf8bf21cf51121d840ef0a7c713c84169605d1593b50c120c0865/ARahim3/DigUp" medium="image" />
+      
+    </item>
+    
+    <item>
+      <title>ChartsOrg/Charts</title>
+      <link>https://github.com/ChartsOrg/Charts</link>
+      <description>&lt;p&gt;Beautiful charts for iOS/tvOS/OSX! The Apple side of the crossplatform MPAndroidChart.&lt;/p&gt;&lt;hr&gt;&lt;p&gt;&lt;strong&gt;Version 4.0.0&lt;/strong&gt;, synced to &lt;a href=&quot;https://github.com/PhilJay/MPAndroidChart/commit/f6a398b&quot;&gt;MPAndroidChart #f6a398b&lt;/a&gt;&lt;/p&gt; 
+&lt;p&gt;&lt;img src=&quot;https://raw.github.com/ChartsOrg/Charts/master/Assets/feature_graphic.png&quot; alt=&quot;alt tag&quot; /&gt;&lt;/p&gt; 
+&lt;p&gt;&lt;a href=&quot;https://github.com/ChartsOrg/Charts/actions/workflows/build.yml&quot;&gt;&lt;img src=&quot;https://github.com/ChartsOrg/Charts/actions/workflows/build.yml/badge.svg?sanitize=true&quot; alt=&quot;Build&quot; /&gt;&lt;/a&gt; &lt;img src=&quot;https://img.shields.io/cocoapods/p/Charts.svg?sanitize=true&quot; alt=&quot;Supported Platforms&quot; /&gt; &lt;a href=&quot;https://github.com/ChartsOrg/Charts/releases&quot;&gt;&lt;img src=&quot;https://img.shields.io/github/release/ChartsOrg/Charts.svg?sanitize=true&quot; alt=&quot;Releases&quot; /&gt;&lt;/a&gt; &lt;a href=&quot;http://cocoapods.org/pods/charts&quot;&gt;&lt;img src=&quot;https://img.shields.io/cocoapods/v/Charts.svg?sanitize=true&quot; alt=&quot;Latest pod release&quot; /&gt;&lt;/a&gt; &lt;a href=&quot;https://github.com/Carthage/Carthage&quot;&gt;&lt;img src=&quot;https://img.shields.io/badge/Carthage-compatible-4BC51D.svg?style=flat&quot; alt=&quot;Carthage compatible&quot; /&gt;&lt;/a&gt;&lt;/p&gt; 
+&lt;h3&gt;Just a heads up: Charts 5.0 has some breaking changes. Charts has now been renamed DGCharts to prevent conflicts with Apple&#39;s new Swift Charts. Please read &lt;a href=&quot;https://github.com/ChartsOrg/Charts/releases/tag/5.0.0&quot;&gt;the release/migration notes&lt;/a&gt;.&lt;/h3&gt; 
+&lt;h3&gt;One more heads up: As Swift evolves, if you are not using the latest Swift compiler, you shouldn&#39;t check out the master branch. Instead, you should go to the release page and pick up whatever suits you.&lt;/h3&gt; 
+&lt;ul&gt; 
+ &lt;li&gt;Xcode 14 / Swift 5.7 (master branch)&lt;/li&gt; 
+ &lt;li&gt;iOS &amp;gt;= 12.0 (Use as an &lt;strong&gt;Embedded&lt;/strong&gt; Framework)&lt;/li&gt; 
+ &lt;li&gt;tvOS &amp;gt;= 12.0&lt;/li&gt; 
+ &lt;li&gt;macOS &amp;gt;= 10.13&lt;/li&gt; 
+&lt;/ul&gt; 
+&lt;p&gt;Okay so there&#39;s this beautiful library called &lt;a href=&quot;https://github.com/PhilJay/MPAndroidChart&quot;&gt;MPAndroidChart&lt;/a&gt; by &lt;a href=&quot;https://www.linkedin.com/in/philippjahoda&quot;&gt;Philipp Jahoda&lt;/a&gt; which has become very popular amongst Android developers, but there was no decent solution to create charts for iOS.&lt;/p&gt; 
+&lt;p&gt;I&#39;ve chosen to write it in &lt;code&gt;Swift&lt;/code&gt; as it can be highly optimized by the compiler, and can be used in both &lt;code&gt;Swift&lt;/code&gt; and &lt;code&gt;ObjC&lt;/code&gt; project. The demo project is written in &lt;code&gt;ObjC&lt;/code&gt; to demonstrate how it works.&lt;/p&gt; 
+&lt;p&gt;&lt;strong&gt;An amazing feature&lt;/strong&gt; of this library now, for Android, iOS, tvOS and macOS, is the time it saves you when developing for both platforms, as the learning curve is singleton- it happens only once, and the code stays very similar so developers don&#39;t have to go around and re-invent the app to produce the same output with a different library. (And that&#39;s not even considering the fact that there&#39;s not really another good choice out there currently...)&lt;/p&gt; 
+&lt;h2&gt;Having trouble running the demo?&lt;/h2&gt; 
+&lt;ul&gt; 
+ &lt;li&gt;&lt;code&gt;ChartsDemo/ChartsDemo.xcodeproj&lt;/code&gt; is the demo project for iOS/tvOS&lt;/li&gt; 
+ &lt;li&gt;&lt;code&gt;ChartsDemo-OSX/ChartsDemo-OSX.xcodeproj&lt;/code&gt; is the demo project for macOS&lt;/li&gt; 
+ &lt;li&gt;Make sure you are running a supported version of Xcode. 
+  &lt;ul&gt; 
+   &lt;li&gt;Usually it is specified here a few lines above.&lt;/li&gt; 
+   &lt;li&gt;In most cases it will be the latest Xcode version.&lt;/li&gt; 
+  &lt;/ul&gt; &lt;/li&gt; 
+ &lt;li&gt;Make sure that your project supports Swift 5.0&lt;/li&gt; 
+ &lt;li&gt;Optional: Run &lt;code&gt;carthage checkout&lt;/code&gt; in the project folder, to fetch dependencies (i.e testing dependencies). 
+  &lt;ul&gt; 
+   &lt;li&gt;If you don&#39;t have Carthage - you can get it &lt;a href=&quot;https://github.com/Carthage/Carthage/releases&quot;&gt;here&lt;/a&gt;.&lt;/li&gt; 
+  &lt;/ul&gt; &lt;/li&gt; 
+&lt;/ul&gt; 
+&lt;h2&gt;Usage&lt;/h2&gt; 
+&lt;p&gt;In order to correctly compile:&lt;/p&gt; 
+&lt;ol&gt; 
+ &lt;li&gt;Drag the &lt;code&gt;DGCharts.xcodeproj&lt;/code&gt; to your project&lt;/li&gt; 
+ &lt;li&gt;Go to your target&#39;s settings, hit the &quot;+&quot; under the &quot;Frameworks, Libraries, and Embedded Content&quot; section, and select the DGCharts.framework&lt;/li&gt; 
+ &lt;li&gt;&lt;code&gt;@import DGCharts&lt;/code&gt;&lt;/li&gt; 
+ &lt;li&gt;When using Swift in an ObjC project:&lt;/li&gt; 
+&lt;/ol&gt; 
+&lt;ul&gt; 
+ &lt;li&gt;You need to import your Bridging Header. Usually it is &quot;&lt;em&gt;YourProject-Swift.h&lt;/em&gt;&quot;, so in ChartsDemo it&#39;s &quot;&lt;em&gt;ChartsDemo-Swift.h&lt;/em&gt;&quot;. Do not try to actually include &quot;&lt;em&gt;ChartsDemo-Swift.h&lt;/em&gt;&quot; in your project 😃&lt;/li&gt; 
+ &lt;li&gt;(Xcode 8.1 and earlier) Under &quot;Build Options&quot;, mark &quot;Embedded Content Contains Swift Code&quot;&lt;/li&gt; 
+ &lt;li&gt;(Xcode 8.2+) Under &quot;Build Options&quot;, mark &quot;Always Embed Swift Standard Libraries&quot;&lt;/li&gt; 
+&lt;/ul&gt; 
+&lt;ol start=&quot;5&quot;&gt; 
+ &lt;li&gt;When using &lt;a href=&quot;https://realm.io/&quot;&gt;Realm.io&lt;/a&gt;: 
+  &lt;ul&gt; 
+   &lt;li&gt;Note that the Realm framework is not linked with Charts - it is only there for &lt;em&gt;optional&lt;/em&gt; bindings. Which means that you need to have the framework in your project, and in a compatible version to whatever is compiled with DGCharts. We will do our best to always compile against the latest version.&lt;/li&gt; 
+   &lt;li&gt;You&#39;ll need to add &lt;code&gt;ChartsRealm&lt;/code&gt; as a dependency too.&lt;/li&gt; 
+  &lt;/ul&gt; &lt;/li&gt; 
+&lt;/ol&gt; 
+&lt;h2&gt;3rd party tutorials&lt;/h2&gt; 
+&lt;h4&gt;Video tutorials&lt;/h4&gt; 
+&lt;ul&gt; 
+ &lt;li&gt;&lt;a href=&quot;https://www.youtube.com/watch?v=mWhwe_tLNE8&amp;amp;list=PL_csAAO9PQ8bjzg-wxEff1Fr0Y5W1hrum&amp;amp;index=5&quot;&gt;Chart in Swift - Setting Up a Basic Line Chart Using iOS Charts(Alex Nagy)&lt;/a&gt;&lt;/li&gt; 
+ &lt;li&gt;&lt;a href=&quot;https://youtu.be/csd7pyfEXgw&quot;&gt;Charts Framework in SwiftUI - Bar Chart (Stewart Lynch)&lt;/a&gt;&lt;/li&gt; 
+&lt;/ul&gt; 
+&lt;h4&gt;Blog posts&lt;/h4&gt; 
+&lt;ul&gt; 
+ &lt;li&gt;&lt;a href=&quot;https://medium.com/@skoli/using-realm-and-charts-with-swift-3-in-ios-10-40c42e3838c0#.2gyymwfh8&quot;&gt;Using Realm and Charts with Swift 3 in iOS 10 (Sami Korpela)&lt;/a&gt;&lt;/li&gt; 
+ &lt;li&gt;&lt;a href=&quot;https://medium.com/@OsianSmith/creating-a-line-chart-in-swift-3-and-ios-10-2f647c95392e&quot;&gt;Creating a Line Chart in Swift 3 and iOS 10 (Osian Smith)&lt;/a&gt;&lt;/li&gt; 
+ &lt;li&gt;&lt;a href=&quot;https://github.com/annalizhaz/ChartsForSwiftBasic&quot;&gt;Beginning Set-up and Example Using Charts with Swift 3&lt;/a&gt;&lt;/li&gt; 
+ &lt;li&gt;&lt;a href=&quot;https://medium.com/@HeyDaveTheDev/creating-a-radar-chart-in-swift-5791afcf92f0&quot;&gt;Creating a Radar Chart in Swift (David Piper)&lt;/a&gt;&lt;/li&gt; 
+ &lt;li&gt;&lt;a href=&quot;https://medium.com/@zzzzbh/plotting-in-ios-using-charts-framework-with-swiftui-222034a2bea6&quot;&gt;Plotting in IOS using Charts framework with SwiftUI (Evgeny Basisty)&lt;/a&gt;&lt;/li&gt; 
+ &lt;li&gt;&lt;a href=&quot;https://medium.com/@penny-huang/swift-setting-up-a-basic-bar-chart-using-ios-charts-afd6aad96ac&quot;&gt;Set Up a Basic Bar Chart Using iOS-Charts (Penny Huang)&lt;/a&gt;&lt;/li&gt; 
+ &lt;li&gt;&lt;a href=&quot;https://medium.com/@penny-huang/swift-ios-charts-tutorial-highlight-selected-value-with-a-custom-marker-30ccbf92aa1b&quot;&gt;iOS-Charts Tutorial: Highlight Selected Value With a Custom Marker (Penny Huang)&lt;/a&gt;&lt;/li&gt; 
+ &lt;li&gt;&lt;a href=&quot;https://medium.com/better-programming/drawing-charts-in-ios-before-swiftui-9f95b8612607&quot;&gt;Drawing Charts in iOS Before SwiftUI (Gennady Stepanov)&lt;/a&gt;&lt;/li&gt; 
+&lt;/ul&gt; 
+&lt;p&gt;Want your tutorial to show here? Create a PR!&lt;/p&gt; 
+&lt;h2&gt;Troubleshooting&lt;/h2&gt; 
+&lt;h4&gt;Can&#39;t compile?&lt;/h4&gt; 
+&lt;ul&gt; 
+ &lt;li&gt;Please note the difference between installing a compiled framework from CocoaPods or Carthage, and copying the source code.&lt;/li&gt; 
+ &lt;li&gt;Please read the &lt;strong&gt;Usage&lt;/strong&gt; section again.&lt;/li&gt; 
+ &lt;li&gt;Search in the issues&lt;/li&gt; 
+ &lt;li&gt;Try to politely ask in the issues section&lt;/li&gt; 
+&lt;/ul&gt; 
+&lt;h4&gt;Other problems / feature requests&lt;/h4&gt; 
+&lt;ul&gt; 
+ &lt;li&gt;Search in the issues&lt;/li&gt; 
+ &lt;li&gt;Try to politely ask in the issues section&lt;/li&gt; 
+&lt;/ul&gt; 
+&lt;h2&gt;CocoaPods Install&lt;/h2&gt; 
+&lt;p&gt;Add &lt;code&gt;pod &#39;DGCharts&#39;&lt;/code&gt; to your Podfile. &quot;DGCharts&quot; is the name of the library.&lt;br /&gt; For &lt;a href=&quot;https://realm.io/&quot;&gt;Realm&lt;/a&gt; support, please add &lt;code&gt;pod &#39;ChartsRealm&#39;&lt;/code&gt; too.&lt;/p&gt; 
+&lt;p&gt;&lt;strong&gt;Note:&lt;/strong&gt; &lt;s&gt;&lt;code&gt;pod &#39;ios-charts&#39;&lt;/code&gt;&lt;/s&gt; is not the correct library, and refers to a different project by someone else.&lt;/p&gt; 
+&lt;h2&gt;Carthage Install&lt;/h2&gt; 
+&lt;p&gt;DGCharts now include Carthage prebuilt binaries.&lt;/p&gt; 
+&lt;pre&gt;&lt;code class=&quot;language-carthage&quot;&gt;github &quot;ChartsOrg/Charts&quot; == 5.1.0
+github &quot;ChartsOrg/Charts&quot; ~&amp;gt; 5.1.0
+&lt;/code&gt;&lt;/pre&gt; 
+&lt;p&gt;In order to build the binaries for a new release, use &lt;code&gt;carthage build --no-skip-current &amp;amp;&amp;amp; carthage archive Charts&lt;/code&gt;.&lt;/p&gt; 
+&lt;h2&gt;Swift Package Manager Install&lt;/h2&gt; 
+&lt;p&gt;Swift Package Manager&lt;/p&gt; 
+&lt;pre&gt;&lt;code class=&quot;language-swift&quot;&gt;dependencies: [
+    .package(url: &quot;https://github.com/ChartsOrg/Charts.git&quot;, .upToNextMajor(from: &quot;5.1.0&quot;))
+]
+&lt;/code&gt;&lt;/pre&gt; 
+&lt;h2&gt;3rd party bindings&lt;/h2&gt; 
+&lt;p&gt;Xamarin (by @Flash3001): &lt;em&gt;iOS&lt;/em&gt; - &lt;a href=&quot;https://github.com/Flash3001/iOSCharts.Xamarin&quot;&gt;GitHub&lt;/a&gt;/&lt;a href=&quot;https://www.nuget.org/packages/iOSCharts/&quot;&gt;NuGet&lt;/a&gt;. &lt;em&gt;Android&lt;/em&gt; - &lt;a href=&quot;https://github.com/Flash3001/MPAndroidChart.Xamarin&quot;&gt;GitHub&lt;/a&gt;/&lt;a href=&quot;https://www.nuget.org/packages/MPAndroidChart/&quot;&gt;NuGet&lt;/a&gt;.&lt;/p&gt; 
+&lt;h2&gt;Help&lt;/h2&gt; 
+&lt;p&gt;If you like what you see here, and want to support the work being done in this repository, you could:&lt;/p&gt; 
+&lt;ul&gt; 
+ &lt;li&gt;Contribute code, issues and pull requests&lt;/li&gt; 
+ &lt;li&gt;Let people know this library exists (🔥 spread the word 🔥)&lt;/li&gt; 
+ &lt;li&gt;&lt;a href=&quot;https://www.paypal.com/cgi-bin/webscr?cmd=_s-xclick&amp;amp;hosted_button_id=68UL6Y8KUPS96&quot;&gt;&lt;img src=&quot;https://www.paypalobjects.com/en_US/i/btn/btn_donate_LG.gif&quot; alt=&quot;Donate&quot; /&gt;&lt;/a&gt; (You can buy me a beer, or you can buy me dinner 😃&lt;/li&gt; 
+&lt;/ul&gt; 
+&lt;p&gt;&lt;strong&gt;Note:&lt;/strong&gt; The author of &lt;a href=&quot;https://github.com/PhilJay/MPAndroidChart&quot;&gt;MPAndroidChart&lt;/a&gt; is the reason that this library exists, and is accepting &lt;a href=&quot;https://github.com/PhilJay/MPAndroidChart#donations&quot;&gt;donations&lt;/a&gt; on his page. He deserves them!&lt;/p&gt; 
+&lt;h2&gt;Questions &amp;amp; Issues&lt;/h2&gt; 
+&lt;p&gt;If you are having questions or problems, you should:&lt;/p&gt; 
+&lt;ul&gt; 
+ &lt;li&gt;Make sure you are using the latest version of the library. Check the &lt;a href=&quot;https://github.com/ChartsOrg/Charts/releases&quot;&gt;&lt;strong&gt;release-section&lt;/strong&gt;&lt;/a&gt;.&lt;/li&gt; 
+ &lt;li&gt;Study the Android version&#39;s &lt;a href=&quot;https://github.com/PhilJay/MPAndroidChart/wiki&quot;&gt;&lt;strong&gt;Documentation-Wiki&lt;/strong&gt;&lt;/a&gt;&lt;/li&gt; 
+ &lt;li&gt;Search or open questions on &lt;a href=&quot;http://stackoverflow.com/questions/tagged/ios-charts&quot;&gt;&lt;strong&gt;stackoverflow&lt;/strong&gt;&lt;/a&gt; with the &lt;code&gt;ios-charts&lt;/code&gt; tag&lt;/li&gt; 
+ &lt;li&gt;Search &lt;a href=&quot;https://github.com/ChartsOrg/Charts/issues&quot;&gt;&lt;strong&gt;known issues&lt;/strong&gt;&lt;/a&gt; for your problem (open and closed)&lt;/li&gt; 
+ &lt;li&gt;Create new issues (please 🔥 &lt;strong&gt;search known issues before&lt;/strong&gt; 🔥, do not create duplicate issues)∏&lt;/li&gt; 
+&lt;/ul&gt; 
+&lt;h1&gt;Features&lt;/h1&gt; 
+&lt;p&gt;&lt;strong&gt;Core features:&lt;/strong&gt;&lt;/p&gt; 
+&lt;ul&gt; 
+ &lt;li&gt;8 different chart types&lt;/li&gt; 
+ &lt;li&gt;Scaling on both axes (with touch-gesture, axes separately or pinch-zoom)&lt;/li&gt; 
+ &lt;li&gt;Dragging / Panning (with touch-gesture)&lt;/li&gt; 
+ &lt;li&gt;Combined-Charts (line-, bar-, scatter-, candle-stick-, bubble-)&lt;/li&gt; 
+ &lt;li&gt;Dual (separate) Axes&lt;/li&gt; 
+ &lt;li&gt;Customizable Axes (both x- and y-axis)&lt;/li&gt; 
+ &lt;li&gt;Highlighting values (with customizable popup-views)&lt;/li&gt; 
+ &lt;li&gt;Save chart to camera-roll / export to PNG/JPEG&lt;/li&gt; 
+ &lt;li&gt;Predefined color templates&lt;/li&gt; 
+ &lt;li&gt;Legends (generated automatically, customizable)&lt;/li&gt; 
+ &lt;li&gt;Animations (build up animations, on both x- and y-axis)&lt;/li&gt; 
+ &lt;li&gt;Limit lines (providing additional information, maximums, ...)&lt;/li&gt; 
+ &lt;li&gt;Fully customizable (paints, typefaces, legends, colors, background, gestures, dashed lines, ...)&lt;/li&gt; 
+ &lt;li&gt;Plotting data directly from &lt;a href=&quot;https://realm.io&quot;&gt;&lt;strong&gt;Realm.io&lt;/strong&gt;&lt;/a&gt; mobile database (&lt;a href=&quot;https://github.com/ChartsOrg/ChartsRealm&quot;&gt;here&lt;/a&gt;)&lt;/li&gt; 
+&lt;/ul&gt; 
+&lt;p&gt;&lt;strong&gt;Chart types:&lt;/strong&gt;&lt;/p&gt; 
+&lt;p&gt;&lt;em&gt;Screenshots are currently taken from the original repository, as they render exactly the same 😃&lt;/em&gt;&lt;/p&gt; 
+&lt;ul&gt; 
+ &lt;li&gt; &lt;p&gt;&lt;strong&gt;LineChart (with legend, simple design)&lt;/strong&gt; &lt;img src=&quot;https://raw.github.com/PhilJay/MPChart/master/screenshots/simpledesign_linechart4.png&quot; alt=&quot;alt tag&quot; /&gt;&lt;/p&gt; &lt;/li&gt; 
+ &lt;li&gt; &lt;p&gt;&lt;strong&gt;LineChart (with legend, simple design)&lt;/strong&gt; &lt;img src=&quot;https://raw.github.com/PhilJay/MPChart/master/screenshots/simpledesign_linechart3.png&quot; alt=&quot;alt tag&quot; /&gt;&lt;/p&gt; &lt;/li&gt; 
+ &lt;li&gt; &lt;p&gt;&lt;strong&gt;LineChart (cubic lines)&lt;/strong&gt; &lt;img src=&quot;https://raw.github.com/PhilJay/MPChart/master/screenshots/cubiclinechart.png&quot; alt=&quot;alt tag&quot; /&gt;&lt;/p&gt; &lt;/li&gt; 
+ &lt;li&gt; &lt;p&gt;&lt;strong&gt;LineChart (gradient fill)&lt;/strong&gt; &lt;img src=&quot;https://raw.github.com/PhilJay/MPAndroidChart/master/screenshots/line_chart_gradient.png&quot; alt=&quot;alt tag&quot; /&gt;&lt;/p&gt; &lt;/li&gt; 
+ &lt;li&gt; &lt;p&gt;&lt;strong&gt;Combined-Chart (bar- and linechart in this case)&lt;/strong&gt; &lt;img src=&quot;https://raw.github.com/PhilJay/MPChart/master/screenshots/combined_chart.png&quot; alt=&quot;alt tag&quot; /&gt;&lt;/p&gt; &lt;/li&gt; 
+ &lt;li&gt; &lt;p&gt;&lt;strong&gt;BarChart (with legend, simple design)&lt;/strong&gt;&lt;/p&gt; &lt;/li&gt; 
+&lt;/ul&gt; 
+&lt;p&gt;&lt;img src=&quot;https://raw.github.com/PhilJay/MPChart/master/screenshots/simpledesign_barchart3.png&quot; alt=&quot;alt tag&quot; /&gt;&lt;/p&gt; 
+&lt;ul&gt; 
+ &lt;li&gt;&lt;strong&gt;BarChart (grouped DataSets)&lt;/strong&gt;&lt;/li&gt; 
+&lt;/ul&gt; 
+&lt;p&gt;&lt;img src=&quot;https://raw.github.com/PhilJay/MPChart/master/screenshots/groupedbarchart.png&quot; alt=&quot;alt tag&quot; /&gt;&lt;/p&gt; 
+&lt;ul&gt; 
+ &lt;li&gt;&lt;strong&gt;Horizontal-BarChart&lt;/strong&gt;&lt;/li&gt; 
+&lt;/ul&gt; 
+&lt;p&gt;&lt;img src=&quot;https://raw.github.com/PhilJay/MPChart/master/screenshots/horizontal_barchart.png&quot; alt=&quot;alt tag&quot; /&gt;&lt;/p&gt; 
+&lt;ul&gt; 
+ &lt;li&gt;&lt;strong&gt;PieChart (with selection, ...)&lt;/strong&gt;&lt;/li&gt; 
+&lt;/ul&gt; 
+&lt;p&gt;&lt;img src=&quot;https://raw.github.com/PhilJay/MPAndroidChart/master/screenshots/simpledesign_piechart1.png&quot; alt=&quot;alt tag&quot; /&gt;&lt;/p&gt; 
+&lt;ul&gt; 
+ &lt;li&gt;&lt;strong&gt;ScatterChart&lt;/strong&gt; (with squares, triangles, circles, ... and more)&lt;/li&gt; 
+&lt;/ul&gt; 
+&lt;p&gt;&lt;img src=&quot;https://raw.github.com/PhilJay/MPAndroidChart/master/screenshots/scatterchart.png&quot; alt=&quot;alt tag&quot; /&gt;&lt;/p&gt; 
+&lt;ul&gt; 
+ &lt;li&gt;&lt;strong&gt;CandleStickChart&lt;/strong&gt; (for financial data)&lt;/li&gt; 
+&lt;/ul&gt; 
+&lt;p&gt;&lt;img src=&quot;https://raw.github.com/PhilJay/MPAndroidChart/master/screenshots/candlestickchart.png&quot; alt=&quot;alt tag&quot; /&gt;&lt;/p&gt; 
+&lt;ul&gt; 
+ &lt;li&gt;&lt;strong&gt;BubbleChart&lt;/strong&gt; (area covered by bubbles indicates the value)&lt;/li&gt; 
+&lt;/ul&gt; 
+&lt;p&gt;&lt;img src=&quot;https://raw.github.com/PhilJay/MPAndroidChart/master/screenshots/bubblechart.png&quot; alt=&quot;alt tag&quot; /&gt;&lt;/p&gt; 
+&lt;ul&gt; 
+ &lt;li&gt;&lt;strong&gt;RadarChart&lt;/strong&gt; (spider web chart)&lt;/li&gt; 
+&lt;/ul&gt; 
+&lt;p&gt;&lt;img src=&quot;https://raw.github.com/PhilJay/MPAndroidChart/master/screenshots/radarchart.png&quot; alt=&quot;alt tag&quot; /&gt;&lt;/p&gt; 
+&lt;h1&gt;Documentation&lt;/h1&gt; 
+&lt;p&gt;Currently there&#39;s no need for documentation for the iOS/tvOS/macOS version, as the API is &lt;strong&gt;95% the same&lt;/strong&gt; as on Android.&lt;br /&gt; You can read the official &lt;a href=&quot;https://github.com/PhilJay/MPAndroidChart&quot;&gt;MPAndroidChart&lt;/a&gt; documentation here: &lt;a href=&quot;https://github.com/PhilJay/MPAndroidChart/wiki&quot;&gt;&lt;strong&gt;Wiki&lt;/strong&gt;&lt;/a&gt;&lt;/p&gt; 
+&lt;p&gt;Or you can see the Charts Demo project in both Objective-C and Swift (&lt;a href=&quot;https://github.com/ChartsOrg/Charts/tree/master/ChartsDemo-iOS&quot;&gt;&lt;strong&gt;ChartsDemo-iOS&lt;/strong&gt;&lt;/a&gt;, as well as macOS &lt;a href=&quot;https://github.com/ChartsOrg/Charts/tree/master/ChartsDemo-macOS&quot;&gt;&lt;strong&gt;ChartsDemo-macOS&lt;/strong&gt;&lt;/a&gt;) and learn the how-tos from it.&lt;/p&gt; 
+&lt;h1&gt;Special Thanks&lt;/h1&gt; 
+&lt;p&gt;Goes to &lt;a href=&quot;https://github.com/liuxuan30&quot;&gt;@liuxuan30&lt;/a&gt;, &lt;a href=&quot;https://github.com/pmairoldi&quot;&gt;@pmairoldi&lt;/a&gt;, &lt;a href=&quot;https://github.com/jjatie&quot;&gt;@jjatie&lt;/a&gt; and &lt;a href=&quot;https://github.com/AlBirdie&quot;&gt;@AlBirdie&lt;/a&gt; for new features, bugfixes, and lots and lots of involvement in our open-sourced community! You guys are a huge help to all of those coming here with questions and issues, and I couldn&#39;t respond to all of those without you.&lt;/p&gt; 
+&lt;h3&gt;Our amazing sponsors&lt;/h3&gt; 
+&lt;p&gt;&lt;a href=&quot;https://debricked.com/&quot;&gt;Debricked&lt;/a&gt;: Use open source securely&lt;/p&gt; 
+&lt;p&gt;&lt;a href=&quot;https://debricked.com/&quot;&gt;&lt;img src=&quot;https://user-images.githubusercontent.com/4375169/73585544-25bfa800-44dd-11ea-9661-82519a125302.jpg&quot; alt=&quot;debricked&quot; /&gt;&lt;/a&gt;&lt;/p&gt; 
+&lt;h1&gt;License&lt;/h1&gt; 
+&lt;p&gt;Copyright 2016 Daniel Cohen Gindi &amp;amp; Philipp Jahoda&lt;/p&gt; 
+&lt;p&gt;Licensed under the Apache License, Version 2.0 (the &quot;License&quot;); you may not use this file except in compliance with the License. You may obtain a copy of the License at&lt;/p&gt; 
+&lt;pre&gt;&lt;code&gt;http://www.apache.org/licenses/LICENSE-2.0
+&lt;/code&gt;&lt;/pre&gt; 
+&lt;p&gt;Unless required by applicable law or agreed to in writing, software distributed under the License is distributed on an &quot;AS IS&quot; BASIS, WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied. See the License for the specific language governing permissions and limitations under the License.&lt;/p&gt;</description>
+      
+      <media:content url="https://opengraph.githubassets.com/86a67fb2bc697680821f65532fe118053953d6c3cdfc773333ceb792cfe60a42/ChartsOrg/Charts" medium="image" />
+      
+    </item>
+    
+    <item>
+      <title>Saffsanity/sill</title>
+      <link>https://github.com/Saffsanity/sill</link>
+      <description>&lt;p&gt;Any window from your Mac, live on your iPhone or iPad. Touch, Apple Pencil, trackpad and keys. Free, open source, no servers.&lt;/p&gt;&lt;hr&gt;&lt;h1&gt;Sill&lt;/h1&gt; 
+&lt;p&gt;Any window from your Mac, on your iPhone and iPad.&lt;/p&gt; 
+&lt;p&gt;Sill shows a window from your Mac, or the whole desktop, on your iPhone or iPad. You use it there with touch, a trackpad, a keyboard or Apple Pencil. Sill for Mac captures the window, encodes it as HEVC video and sends it to the Sill app on your device. Your taps, clicks, scrolls and keys go back to your Mac. Your Mac and your device connect on the same network, over a USB cable, with Direct Wireless Connection when they share no network, or through your own VPN, such as Tailscale, with Remote Access. There is no account and no server in between.&lt;/p&gt; 
+&lt;p&gt;&lt;strong&gt;&lt;a href=&quot;https://getsill.app&quot;&gt;getsill.app&lt;/a&gt;&lt;/strong&gt; · &lt;a href=&quot;https://getsill.app/download&quot;&gt;Download for Mac&lt;/a&gt; · &lt;a href=&quot;https://getsill.app/support&quot;&gt;Support&lt;/a&gt; · &lt;a href=&quot;https://getsill.app/privacy&quot;&gt;Privacy&lt;/a&gt; · &lt;a href=&quot;https://getsill.app/terms&quot;&gt;Terms&lt;/a&gt;&lt;/p&gt; 
+&lt;p&gt;&lt;a href=&quot;https://github.com/Saffsanity/sill/actions/workflows/ci.yml&quot;&gt;&lt;img src=&quot;https://github.com/Saffsanity/sill/actions/workflows/ci.yml/badge.svg?branch=main&quot; alt=&quot;CI&quot; /&gt;&lt;/a&gt;&lt;/p&gt; 
+&lt;p&gt;&lt;a href=&quot;https://apps.apple.com/app/id6816359860&quot;&gt;&lt;img src=&quot;https://tools.applemediaservices.com/api/badges/download-on-the-app-store/black/en-us?size=250x83&quot; alt=&quot;Download on the App Store&quot; /&gt;&lt;/a&gt;&lt;/p&gt; 
+&lt;p&gt;Sill for Mac is a free, notarized download from &lt;a href=&quot;https://getsill.app/download&quot;&gt;getsill.app&lt;/a&gt;; with &lt;a href=&quot;https://brew.sh&quot;&gt;Homebrew&lt;/a&gt;, &lt;code&gt;brew install --cask saffsanity/sill/sill&lt;/code&gt; installs the same download from Sill&#39;s own &lt;a href=&quot;https://github.com/Saffsanity/homebrew-sill&quot;&gt;tap&lt;/a&gt;. Sill for iPhone and iPad is free on the &lt;a href=&quot;https://apps.apple.com/app/id6816359860&quot;&gt;App Store&lt;/a&gt;, and you can also build it from source (below).&lt;/p&gt; 
+&lt;p&gt;From 0.6.2 on, Sill for Mac updates itself from Settings › General with Update Now, or by itself when you turn on Automatically update Sill (off unless you do; it installs only while no iPhone or iPad is connected). Either way it checks a new version two ways before installing it: Apple&#39;s signature and notarization for Sill&#39;s developer, and the release signed with Sill&#39;s own update key.&lt;/p&gt; 
+&lt;p&gt;To try the next version before it ships: Sill for iPhone and iPad has a &lt;a href=&quot;https://testflight.apple.com/join/6v7nqyn3&quot;&gt;public beta on TestFlight&lt;/a&gt;, and Sill for Mac has &lt;a href=&quot;https://github.com/Saffsanity/sill/releases/tag/nightly&quot;&gt;nightly builds&lt;/a&gt; on GitHub, notarized like a release but not supported. Your devices stay paired (a nightly uses the release&#39;s identity). Sill offers a nightly as an update only with Use nightly builds on: otherwise the release above is the one to use.&lt;/p&gt; 
+&lt;h2&gt;Screenshots&lt;/h2&gt; 
+&lt;p&gt;These are the iPad screenshots from the App Store; on iPhone and iPhone Duo, Sill has layouts of its own.&lt;/p&gt; 
+&lt;table&gt; 
+ &lt;thead&gt; 
+  &lt;tr&gt; 
+   &lt;th style=&quot;text-align:center&quot;&gt;&lt;a href=&quot;https://raw.githubusercontent.com/Saffsanity/sill/main/design/screenshots/ipad-1.jpg&quot;&gt;&lt;img src=&quot;https://raw.githubusercontent.com/Saffsanity/sill/main/design/screenshots/ipad-1.jpg&quot; alt=&quot;&amp;quot;Your Mac, on your iPad.&amp;quot; The Mac&#39;s Weather app on an iPad held sideways, under Sill&#39;s bar of window thumbnails and buttons.&quot; /&gt;&lt;/a&gt;&lt;/th&gt; 
+   &lt;th style=&quot;text-align:center&quot;&gt;&lt;a href=&quot;https://raw.githubusercontent.com/Saffsanity/sill/main/design/screenshots/ipad-2.jpg&quot;&gt;&lt;img src=&quot;https://raw.githubusercontent.com/Saffsanity/sill/main/design/screenshots/ipad-2.jpg&quot; alt=&quot;&amp;quot;Laptop mode.&amp;quot; An iPad held upright, with the Mac&#39;s Clock app on top and Sill&#39;s bar, a row of keys and a trackpad below it.&quot; /&gt;&lt;/a&gt;&lt;/th&gt; 
+   &lt;th style=&quot;text-align:center&quot;&gt;&lt;a href=&quot;https://raw.githubusercontent.com/Saffsanity/sill/main/design/screenshots/ipad-4.jpg&quot;&gt;&lt;img src=&quot;https://raw.githubusercontent.com/Saffsanity/sill/main/design/screenshots/ipad-4.jpg&quot; alt=&quot;&amp;quot;Pair once. Private always.&amp;quot; Sill&#39;s Connect to a Mac screen on an iPad, with a Mac listed as Wired and Add a Mac below it.&quot; /&gt;&lt;/a&gt;&lt;/th&gt; 
+  &lt;/tr&gt; 
+ &lt;/thead&gt; 
+ &lt;tbody&gt; 
+  &lt;tr&gt; 
+   &lt;td style=&quot;text-align:center&quot;&gt;&lt;a href=&quot;https://raw.githubusercontent.com/Saffsanity/sill/main/design/screenshots/ipad-5.jpg&quot;&gt;&lt;img src=&quot;https://raw.githubusercontent.com/Saffsanity/sill/main/design/screenshots/ipad-5.jpg&quot; alt=&quot;&amp;quot;Launch any Mac app.&amp;quot; Sill&#39;s Apps list on an iPad held sideways, with a search field, the apps open now and every app installed on the Mac.&quot; /&gt;&lt;/a&gt;&lt;/td&gt; 
+   &lt;td style=&quot;text-align:center&quot;&gt;&lt;a href=&quot;https://raw.githubusercontent.com/Saffsanity/sill/main/design/screenshots/ipad-6.jpg&quot;&gt;&lt;img src=&quot;https://raw.githubusercontent.com/Saffsanity/sill/main/design/screenshots/ipad-6.jpg&quot; alt=&quot;&amp;quot;Every window, one tap away.&amp;quot; On an iPad held sideways, a window&#39;s thumbnail held in Sill&#39;s bar shows Close, Minimize and Full Screen.&quot; /&gt;&lt;/a&gt;&lt;/td&gt; 
+   &lt;td style=&quot;text-align:center&quot;&gt;&lt;/td&gt; 
+  &lt;/tr&gt; 
+ &lt;/tbody&gt; 
+&lt;/table&gt; 
+&lt;h2&gt;Requirements&lt;/h2&gt; 
+&lt;ul&gt; 
+ &lt;li&gt;A Mac with Apple silicon or an Intel processor, on macOS 14 or later.&lt;/li&gt; 
+ &lt;li&gt;An iPhone or iPad with iOS 17 or iPadOS 17 or later.&lt;/li&gt; 
+ &lt;li&gt;On your Mac, Sill asks for Screen Recording, to show your windows, and Accessibility, to click, scroll and type for you and to move and size the window it shows. On macOS 15 or later, also allow Local Network. macOS may also ask once about removable volumes, so the Apps list can show the apps on your Mac&#39;s other disks, and Silence this Mac&#39;s speakers too asks for System Audio Recording. On your iPhone or iPad, Sill asks for Local Network, to find your Mac, and for the camera when you scan your Mac&#39;s pairing code (you can type the code instead).&lt;/li&gt; 
+ &lt;li&gt;Your Mac and your device on the same network, joined by a USB cable, or near each other with Direct Wireless Connection on. Away from home, your own VPN, such as Tailscale, with Remote Access on.&lt;/li&gt; 
+&lt;/ul&gt; 
+&lt;h2&gt;How it works&lt;/h2&gt; 
+&lt;ul&gt; 
+ &lt;li&gt;&lt;strong&gt;Sill for Mac&lt;/strong&gt; lives in the menu bar. When your device picks a window, or the whole desktop, Sill captures it with ScreenCaptureKit and encodes it as HEVC with VideoToolbox, on the hardware video encoder in your Mac (or, while that is busy, in software). It captures nothing while no device is connected.&lt;/li&gt; 
+ &lt;li&gt;&lt;strong&gt;The picture&lt;/strong&gt; goes over an encrypted connection (TLS 1.3) straight to the Sill app on your iPhone or iPad, which decodes and shows it. When the encoder or the link falls behind, Sill drops frames rather than queue them, so the picture stays current.&lt;/li&gt; 
+ &lt;li&gt;&lt;strong&gt;Your input&lt;/strong&gt; goes back the same way: taps and clicks, scrolls with momentum, the on-screen trackpad, keys and typed text, and Apple Pencil as the pointer. Sill for Mac turns it into mouse and keyboard events, which needs Accessibility. A keyboard attached to your device types on your Mac as soon as the picture shows, Esc included, and a trackpad or a mouse scrolls the window under its pointer. Chinese, Japanese, Korean and other languages whose input methods compose text are typed with the keyboards you set up on your device: you compose and choose there, and what you choose is typed on your Mac. Dictation types on your Mac too. Reverse Scrolling, in Settings, turns a finger&#39;s scroll and the on-screen trackpad&#39;s the other way. A finger held a moment on the picture and then moved drags what&#39;s under it, a window, a slider or a selection, and one lifted without moving right-clicks; with Hold, Then Drag off, in Settings, a hold right-clicks at once. Three fingers swipe and pinch as on a Mac&#39;s trackpad: Mission Control, App Exposé, the Spaces, Apps and Show Desktop, through the keyboard shortcuts your Mac has for them. Pinch the picture to zoom it, up to 5×, around the point between your fingers; two fingers move a zoomed picture, and a pinch all the way out shows the whole picture again. Touch Mode, in Settings, makes the whole picture your Mac&#39;s trackpad instead: drag to move the pointer, tap to click, tap with two fingers to right-click, and drag two fingers to scroll; Apple Pencil still clicks where it touches. Pinch, in Settings, can send a pinch to the app under your fingers on your Mac instead of zooming the picture. On iPad, with Pencil Pressure and Tilt on, Apple Pencil reaches your Mac as a tablet pen, with its pressure and tilt, for drawing apps that read them. Hold to Lock Modifiers keeps ctrl, opt, cmd or shift on after you hold it a second, and on iPhone, Arrow Keys adds the arrows to the key row. Each is off unless you turn it on, and the pinch and the Pencil&#39;s pressure need Sill for Mac 0.7.0 or later.&lt;/li&gt; 
+ &lt;li&gt;&lt;strong&gt;On iPhone&lt;/strong&gt;, held upright, the picture is on top with buttons, keys and a trackpad below. Larger Picture, in Settings, gives a window&#39;s picture the room of the window thumbnails, down to where the keyboard comes up; the Desktop keeps the usual layout. With the virtual display (on unless you turn it off in Sill for Mac), your Mac makes a window fill the taller picture; with it off, once you set the window&#39;s text size with Aa. With Follow the Pointer on, in Settings, moving the pointer with the trackpad near an edge of a zoomed picture moves the picture to keep it in view, and zooming in slows the trackpad’s pointer movement in proportion, for finer control.&lt;/li&gt; 
+ &lt;li&gt;&lt;strong&gt;The clipboard&lt;/strong&gt; goes both ways while Share Clipboard is on, in both apps: text you copy on your Mac is ready to paste on your device, and Paste in Sill pastes what you copied on your device where your Mac&#39;s cursor is (with Paste on … Right Away off, it only goes to your Mac&#39;s clipboard, where you press ⌘V). Images go too once you turn on Include Images under it on your device (Include images in Sill for Mac is on unless you turn it off). Sill never reads your device&#39;s clipboard by itself.&lt;/li&gt; 
+ &lt;li&gt;&lt;strong&gt;Sound from your Mac&lt;/strong&gt; is a beta, on by default; Send Audio (Beta) in the Sill menu or Sill&#39;s Settings on your Mac, or in Settings in Sill on your iPhone or iPad, turns it off and on. Sill for Mac captures the sound of the window&#39;s app, or of every app for the Desktop, and every connected device plays it a moment behind the picture, never ahead of it. Your Mac keeps playing it too, and Mute in a device&#39;s Settings silences it on that device alone.&lt;/li&gt; 
+ &lt;li&gt;&lt;strong&gt;On iPhone Duo&lt;/strong&gt;, Sill follows the hinge: open it flat and your Mac fills the inner display; half open, the picture is above the fold with a trackpad and keys below; closed, Sill runs on the cover display. Nothing you touch sits on the fold.&lt;/li&gt; 
+ &lt;li&gt;&lt;strong&gt;The Desktop&lt;/strong&gt; on a Mac with more than one screen: tap Desktop while it shows to step to the next screen, starting from your main one. The button shows which screen is up.&lt;/li&gt; 
+ &lt;li&gt;&lt;strong&gt;The Virtual Desktop&lt;/strong&gt; gives your device a desktop of its own, after your Mac&#39;s screens: turn on Add a desktop for your devices in Sill&#39;s Settings › Displays on your Mac (off unless you turn it on), or Virtual Desktop in Settings on a device you paired, then tap Desktop to step to it. It takes your device&#39;s size and refresh rate, follows it as it turns, and goes 5 seconds after no device shows it. An app you open from Apps while you&#39;re there opens on it, unless you turn off Open apps on the Virtual Desktop. A Mac with no working screen, such as a MacBook with its lid closed or a Mac mini with no monitor, gets a display of Sill&#39;s own when a device shows the Desktop, so even its login screen streams (Make a display when this Mac has no screen, in the same place, is on unless you turn it off).&lt;/li&gt; 
+ &lt;li&gt;&lt;strong&gt;Recording&lt;/strong&gt;: Start Recording, in Settings on your device, saves the picture your Mac sends as a video in Files › On My iPad (On My iPhone) › Sill › Sill Recordings, with its sound while Send Audio and Record Sound are on. Sill for Mac shows in its menu that a device is recording.&lt;/li&gt; 
+ &lt;li&gt;&lt;strong&gt;Files and photos&lt;/strong&gt; go from your device to your Mac: Send Files and Send Photos in Settings, or Sill in another app&#39;s share sheet. They land in Downloads › Sill, or a folder you choose, marked as downloaded so macOS checks them before they open, never while your Mac is locked. Share files with devices, in Sill&#39;s Settings › General on your Mac, is on unless you turn it off. Both apps need 0.7.0 or later.&lt;/li&gt; 
+ &lt;li&gt;&lt;strong&gt;Your Mac, kept private&lt;/strong&gt;: in Sill&#39;s Settings › Devices on your Mac, Darken this Mac&#39;s screen keeps every display black while a device uses it, and a key or click there locks it; Lock this Mac when the last device leaves locks it 30 seconds after your last device disconnects. Both are off unless you turn them on.&lt;/li&gt; 
+ &lt;li&gt;&lt;strong&gt;The menus&lt;/strong&gt; of the app you use reach your device too: in the iPad&#39;s own menu bar on iPadOS 26 or later, and behind the Menus button in Sill&#39;s bar. Sill for Mac reads each menu from the app as you open it and chooses the item you pick, through Accessibility. When someone moves the mouse at your Mac, your device shows the pointer where it is.&lt;/li&gt; 
+ &lt;li&gt;&lt;strong&gt;The connect screen&lt;/strong&gt; on your device shows each Mac as a tile, a paired Mac with its screen as your last session with it ended. The picture stays on your device until you remove it or forget the Mac. The button beside &quot;Connect to a Mac&quot; lists them instead, and Sill remembers which you chose.&lt;/li&gt; 
+ &lt;li&gt;&lt;strong&gt;A short tour&lt;/strong&gt; shows Sill&#39;s controls the first time your device shows a Mac&#39;s picture, one part of the screen at a time; after an update, What&#39;s New shows once what it adds and where to turn it on. Take the Tour and What&#39;s New, at the end of Settings, show them again.&lt;/li&gt; 
+ &lt;li&gt;&lt;strong&gt;Nearby&lt;/strong&gt;, your device finds your Mac with Bonjour on your local network. Over a USB cable, your Mac shows as Wired and the connection uses the cable. With no shared network, Direct Wireless Connection (off by default) connects over peer-to-peer Wi-Fi, the way AirDrop does.&lt;/li&gt; 
+ &lt;li&gt;&lt;strong&gt;Pairing&lt;/strong&gt;: you pair each iPhone or iPad with your Mac once. Tap your Mac on the device, and your Mac shows a code: scan it, or type its 12 digits. Over a USB cable the device pairs by itself. From then on each end knows the other&#39;s key, and every connection, nearby or away, is pinned to those keys. In Sill&#39;s Settings on your Mac, Devices lists the devices you paired, and you can remove any of them there. If you use your Mac through Screen Sharing or another remote desktop app, as you would a Mac without a display, Sill&#39;s pairing window doesn&#39;t show there until you turn on Show the pairing window to screen sharing in the same place. It is off by default: while it is on, anyone who can see your Mac&#39;s screen remotely can read the code.&lt;/li&gt; 
+ &lt;li&gt;&lt;strong&gt;Away from home&lt;/strong&gt;, Remote Access (off by default) lets the devices you paired reach your Mac through your own VPN or a port you forward on your router; a device learns how the next time it connects at home with Remote Access on. A device away from home gets a quality of its own, Low at Standard resolution until you pick another there or in Sill&#39;s settings, so a slow connection never starts at your home quality; your home quality comes back as soon as a device at home connects. A device that reaches your Mac through a relay or tunnel running on the Mac itself, such as a userspace Tailscale node or an SSH tunnel, counts as away too. When your device comes home and your network lists your Mac, the session moves to your network by itself.&lt;/li&gt; 
+ &lt;li&gt;&lt;strong&gt;When the link can&#39;t keep up&lt;/strong&gt;, Sill for Mac notices that it is holding frames back and tells your device, which says so over the picture and, in its Settings, offers a quality the link can carry.&lt;/li&gt; 
+ &lt;li&gt;&lt;strong&gt;Text size&lt;/strong&gt;: Aa on your device resizes the window you stream, through Accessibility, so its text shows at the size you pick, and keeps it at that size while it streams, on the virtual display or, with that off, on your Mac&#39;s screen. The window goes back to its own size and place when Sill stops showing it: you pick another window or the Desktop, your last device disconnects, or you quit Sill. With the virtual display off, a window you moved on your Mac meanwhile keeps its new place, and Aa starts at Off, which leaves the window as it is: slide Aa back to Off and a window Sill resized goes back at once. Aa sizes a window, so it&#39;s dimmed while the Desktop shows.&lt;/li&gt; 
+ &lt;li&gt;&lt;strong&gt;The virtual display&lt;/strong&gt;, on unless you turn it off in the Sill menu or in Sill&#39;s Settings on your Mac, or in Settings in Sill on your iPhone or iPad, moves the window you stream onto a display of its own on your Mac, sized for your device, so it keeps updating when other windows cover it. The window leaves your Mac&#39;s screen while it streams and comes back where it was. The display uses a private macOS API, which is one reason Sill for Mac comes from the website and not from the Mac App Store; if a macOS update breaks it, Sill streams the window where it is.&lt;/li&gt; 
+&lt;/ul&gt; 
+&lt;p&gt;Good to know: Sill shows one window, or the whole desktop, at a time, and it plays your Mac&#39;s sound on your device as a beta, on by default. While the virtual display is on, the window your device shows isn&#39;t on your Mac&#39;s screen until you stop. The clipboard carries text up to 256 KB and, with Include Images on, images up to 8 MB, 2 MB away from home (a bigger one is made smaller to fit), and only between apps that both have it. Your Mac needs to be awake, with Sill open. Sill may not be able to wake it. After a restart Sill opens only once someone logs in, with Launch at Login on. Only the iPhones and iPads you paired can connect, unless you turn off Require pairing in Settings › Devices; then any device on your network can, still encrypted. Pairing at home came with Sill for Mac 0.4.0 and Sill for iPhone and iPad 0.5 (2), and each needs the other: the iPhone and iPad app shows an older Sill for Mac as &quot;Update Sill&quot;, and an older iPhone and iPad app can&#39;t connect to Sill for Mac 0.4.0 or later at home. Since 0.5.1 the two apps share one version number for each release. With Sill for Mac 0.3.1 or earlier, connections on your local network, over the cable and over Direct Wireless Connection are not encrypted, and anything that reaches your Mac there can connect without pairing: update it. Nightly builds: every night main changes, a notarized Sill for Mac built from it goes to the &lt;a href=&quot;https://github.com/Saffsanity/sill/releases/tag/nightly&quot;&gt;nightly pre-release&lt;/a&gt;, and Sill for iPhone and iPad to TestFlight&#39;s testers. A nightly is tested less than a release and can break, and going back from a nightly Sill for Mac to the release keeps its settings and paired devices. Or turn on Use nightly builds in Sill for Mac&#39;s Settings › General (0.6.2 or later): Sill then offers each night&#39;s build too, built and signed by GitHub from Sill&#39;s newest code with nobody looking at it first. A nightly installs only when you click Update Now; Automatically update Sill installs releases only. A nightly is offered the release it led up to once that is out.&lt;/p&gt; 
+&lt;h2&gt;Tips&lt;/h2&gt; 
+&lt;p&gt;Sill is free, with no ads, no tracking and no subscription. If it is useful to you, a tip through &lt;a href=&quot;https://github.com/sponsors/Saffsanity&quot;&gt;GitHub Sponsors&lt;/a&gt; helps pay for the developer account. A tip unlocks nothing: every feature is free. Who sponsors Sill, who has contributed, and how to join them: &lt;a href=&quot;https://getsill.app/contribute&quot;&gt;getsill.app/contribute&lt;/a&gt;.&lt;/p&gt; 
+&lt;h2&gt;Building from source&lt;/h2&gt; 
+&lt;p&gt;You need a Mac with Xcode (Sill is built with Xcode 27; the iPhone and iPad app needs Xcode 27.1 or later, for the iPhone Duo&#39;s hinge and fold), selected as the active developer directory, with its license accepted.&lt;/p&gt; 
+&lt;p&gt;Sill for Mac, from the repository&#39;s folder:&lt;/p&gt; 
+&lt;pre&gt;&lt;code&gt;Scripts/make-app.sh --install --open
+&lt;/code&gt;&lt;/pre&gt; 
+&lt;p&gt;This builds Sill.app with SwiftPM, signs it with your Apple Development identity, replaces /Applications/Sill.app and opens it. If that was the Sill for Mac you downloaded, grant Screen Recording and Accessibility again and pair each device again: the download keeps its key and paired devices in the data-protection keychain, which only a Developer ID build with the project&#39;s provisioning profile reads, and a build of your own keeps them in your login keychain. Without &lt;code&gt;--install&lt;/code&gt; it only builds &lt;code&gt;.build/Sill.app&lt;/code&gt;. With no Apple Development identity it signs ad hoc, and then Screen Recording and Accessibility have to be granted again after every build.&lt;/p&gt; 
+&lt;p&gt;For work on the host itself, &lt;code&gt;swift run -c release SillHost&lt;/code&gt; runs the same host on the command line, with one difference: unless you add &lt;code&gt;--pairing&lt;/code&gt;, its home door is plain and open, with no pairing and no encryption, and any device on your network can connect to it, so run it only while developing. The App Store&#39;s Sill for iPhone and iPad never dials such a door (&quot;Update Sill&quot;); a Debug build from this repository can (&lt;a href=&quot;https://raw.githubusercontent.com/Saffsanity/sill/main/docs/DEVELOPMENT.md&quot;&gt;docs/DEVELOPMENT.md&lt;/a&gt;, Pairing at home). With &lt;code&gt;--synthetic&lt;/code&gt; it streams a test pattern with no Screen Recording needed.&lt;/p&gt; 
+&lt;p&gt;The iPhone and iPad app:&lt;/p&gt; 
+&lt;ol&gt; 
+ &lt;li&gt;Open &lt;code&gt;iOSClient/Sill.xcodeproj&lt;/code&gt;.&lt;/li&gt; 
+ &lt;li&gt;In the Sill target&#39;s Signing &amp;amp; Capabilities, pick your team, and change the bundle identifier &lt;code&gt;me.saffer.sill&lt;/code&gt; to one of your own.&lt;/li&gt; 
+ &lt;li&gt;Run it on an iPhone or iPad on the same network as your Mac, and tap your Mac. The first time, a Sill for Mac built from this repository asks you to pair: scan the code it shows, or connect the device with a USB cable.&lt;/li&gt; 
+&lt;/ol&gt; 
+&lt;p&gt;&lt;a href=&quot;https://raw.githubusercontent.com/Saffsanity/sill/main/docs/DEVELOPMENT.md&quot;&gt;docs/DEVELOPMENT.md&lt;/a&gt; has the rest: every command-line flag, the test tools and the simulator harness, permissions and how to reset them, Remote Access, troubleshooting and releases.&lt;/p&gt; 
+&lt;h2&gt;Contributing&lt;/h2&gt; 
+&lt;p&gt;Issues are welcome: bug reports, questions and ideas. For a pull request, keep to the conventions and decisions in &lt;a href=&quot;https://raw.githubusercontent.com/Saffsanity/sill/main/CLAUDE.md&quot;&gt;CLAUDE.md&lt;/a&gt;: Swift and Apple frameworks only, no third-party dependencies, nothing that needs a server, and latency before picture quality. Open an issue before starting anything large. Before a pull request, &lt;code&gt;Tests/checks/run-all.sh&lt;/code&gt; runs the same pure checks as CI, in about five minutes and with no device. Contributions are accepted under the project&#39;s license. Please report a security problem privately, as &lt;a href=&quot;https://raw.githubusercontent.com/Saffsanity/sill/main/SECURITY.md&quot;&gt;SECURITY.md&lt;/a&gt; says, not in a public issue. These rules, with the sponsors and the contributors, are at &lt;a href=&quot;https://getsill.app/contribute&quot;&gt;getsill.app/contribute&lt;/a&gt;.&lt;/p&gt; 
+&lt;h2&gt;License&lt;/h2&gt; 
+&lt;p&gt;Sill is licensed under the &lt;a href=&quot;https://raw.githubusercontent.com/Saffsanity/sill/main/LICENSE&quot;&gt;Apache License 2.0&lt;/a&gt;. Copyright 2026 Noah Saffer.&lt;/p&gt;</description>
+      
+      <media:content url="https://repository-images.githubusercontent.com/1381093165/b456f715-a301-4b82-a109-a5c6dfe34815" medium="image" />
+      
+    </item>
+    
+    <item>
+      <title>open-meteo/open-meteo</title>
+      <link>https://github.com/open-meteo/open-meteo</link>
+      <description>&lt;p&gt;Free Weather Forecast API for non-commercial use&lt;/p&gt;&lt;hr&gt;&lt;h1&gt;🌤 Open-Meteo Weather API&lt;/h1&gt; 
+&lt;p&gt;&lt;a href=&quot;https://github.com/open-meteo/open-meteo/actions/workflows/test.yml&quot;&gt;&lt;img src=&quot;https://github.com/open-meteo/open-meteo/actions/workflows/test.yml/badge.svg?branch=main&quot; alt=&quot;Test&quot; /&gt;&lt;/a&gt; &lt;a href=&quot;https://github.com/open-meteo/open-meteo/raw/main/LICENSE&quot;&gt;&lt;img src=&quot;https://img.shields.io/github/license/open-meteo/open-meteo&quot; alt=&quot;GitHub license&quot; /&gt;&lt;/a&gt; &lt;a href=&quot;https://creativecommons.org/licenses/by/4.0/&quot;&gt;&lt;img src=&quot;https://img.shields.io/badge/license-CC%20BY%204.0-lightgrey.svg?sanitize=true&quot; alt=&quot;license: CC BY 4.0&quot; /&gt;&lt;/a&gt; &lt;a href=&quot;https://twitter.com/open_meteo&quot;&gt;&lt;img src=&quot;https://img.shields.io/badge/follow-%40open__meteo-1DA1F2?logo=x&amp;amp;style=flat&quot; alt=&quot;Twitter&quot; /&gt;&lt;/a&gt; &lt;a href=&quot;https://fosstodon.org/@openmeteo&quot;&gt;&lt;img src=&quot;https://img.shields.io/badge/Mastodon-%40openmeteo-6364FF?logo=mastodon&amp;amp;style=flat&quot; alt=&quot;Mastodon&quot; /&gt;&lt;/a&gt; &lt;a href=&quot;https://doi.org/10.5281/zenodo.7970649&quot;&gt;&lt;img src=&quot;https://img.shields.io/badge/DOI-10.5281%2Fzenodo.7970649-blue&quot; alt=&quot;DOI&quot; /&gt;&lt;/a&gt;&lt;/p&gt; 
+&lt;p&gt;Open-Meteo is an open-source weather API that offers free access for non-commercial use. No API key is required, so you can start using it immediately.&lt;/p&gt; 
+&lt;p&gt;Explore the &lt;a href=&quot;https://open-meteo.com/en/docs&quot;&gt;API documentation&lt;/a&gt; or follow the &lt;a href=&quot;https://openmeteo.substack.com&quot;&gt;Open-Meteo blog&lt;/a&gt; for project updates.&lt;/p&gt; 
+&lt;pre&gt;&lt;code class=&quot;language-bash&quot;&gt;curl &quot;https://api.open-meteo.com/v1/forecast?latitude=52.52&amp;amp;longitude=13.41&amp;amp;hourly=temperature_2m&quot;
+&lt;/code&gt;&lt;/pre&gt; 
+&lt;h2&gt;Features&lt;/h2&gt; 
+&lt;ul&gt; 
+ &lt;li&gt;&lt;a href=&quot;https://open-meteo.com/en/docs&quot;&gt;Hourly weather forecast&lt;/a&gt; for up to 16 days&lt;/li&gt; 
+ &lt;li&gt;Global weather models with 11 km resolution and regional models with resolutions as fine as 1.5 km&lt;/li&gt; 
+ &lt;li&gt;Weather model updates every hour for Europe and North America&lt;/li&gt; 
+ &lt;li&gt;80 years &lt;a href=&quot;https://open-meteo.com/en/docs/historical-weather-api&quot;&gt;Historical Weather API&lt;/a&gt;&lt;/li&gt; 
+ &lt;li&gt;Based on the best weather models: &lt;a href=&quot;https://open-meteo.com/en/docs/gfs-api&quot;&gt;NOAA GFS with HRRR&lt;/a&gt;, &lt;a href=&quot;https://open-meteo.com/en/docs/dwd-api&quot;&gt;DWD ICON&lt;/a&gt;, &lt;a href=&quot;https://open-meteo.com/en/docs/meteofrance-api&quot;&gt;MeteoFrance Arome&amp;amp;Arpege&lt;/a&gt;, &lt;a href=&quot;https://open-meteo.com/en/docs/ecmwf-api&quot;&gt;ECMWF IFS&lt;/a&gt;, &lt;a href=&quot;https://open-meteo.com/en/docs/jma-api&quot;&gt;JMA&lt;/a&gt;, &lt;a href=&quot;https://open-meteo.com/en/docs/gem-api&quot;&gt;GEM HRDPS&lt;/a&gt;, &lt;a href=&quot;https://open-meteo.com/en/docs/metno-api&quot;&gt;MET Norway&lt;/a&gt;&lt;/li&gt; 
+ &lt;li&gt;&lt;a href=&quot;https://open-meteo.com/en/docs/marine-weather-api&quot;&gt;Marine Forecast API&lt;/a&gt;, &lt;a href=&quot;https://open-meteo.com/en/docs/air-quality-api&quot;&gt;Air Quality API&lt;/a&gt;, &lt;a href=&quot;https://open-meteo.com/en/docs/geocoding-api&quot;&gt;Geocoding API&lt;/a&gt;, &lt;a href=&quot;https://open-meteo.com/en/docs/elevation-api&quot;&gt;Elevation API&lt;/a&gt;, &lt;a href=&quot;https://open-meteo.com/en/docs/flood-api&quot;&gt;Flood API&lt;/a&gt;&lt;/li&gt; 
+ &lt;li&gt;Lightning fast APIs with response times below 10 ms&lt;/li&gt; 
+ &lt;li&gt;Servers located in Europe and North America, with GeoDNS for low latency and high availability&lt;/li&gt; 
+ &lt;li&gt;No API key required, CORS supported, no ads, no tracking, not even cookies&lt;/li&gt; 
+ &lt;li&gt;Free for non-commercial use with data under Attribution 4.0 International (CC BY 4.0)&lt;/li&gt; 
+ &lt;li&gt;Source code available under AGPLv3&lt;/li&gt; 
+&lt;/ul&gt; 
+&lt;h2&gt;How does Open-Meteo work?&lt;/h2&gt; 
+&lt;p&gt;Open-Meteo uses open weather forecasts published by national weather services. These numerical weather predictions are free to download, but working with them requires expertise in binary file formats, grid systems, map projections, and weather forecasting.&lt;/p&gt; 
+&lt;p&gt;Open-Meteo combines high-resolution regional and global weather models. More than 5 TB of data is downloaded and processed daily from multiple national weather services. The processed data is stored in a custom file format optimized for compressed time-series access, such as retrieving a multi-day temperature forecast for one location.&lt;/p&gt; 
+&lt;p&gt;Open-Meteo provides complete access to its source code and openly lists its data sources, with credit to the national weather services that produce them. You can launch your own weather API with Docker or the prebuilt Ubuntu package, inspect every stage of data processing, and adapt the service to your needs. Contributions are welcome.&lt;/p&gt; 
+&lt;p&gt;The API is available for non-commercial use at no cost. It combines frequently updated regional and global models to select suitable forecast data for locations worldwide.&lt;/p&gt; 
+&lt;h2&gt;Resources&lt;/h2&gt; 
+&lt;ul&gt; 
+ &lt;li&gt;The &lt;a href=&quot;https://open-meteo.com/en/docs&quot;&gt;API documentation&lt;/a&gt; covers all public endpoints. Its source code and the API generator are maintained in the &lt;a href=&quot;https://github.com/open-meteo/open-meteo-website&quot;&gt;Open-Meteo website repository&lt;/a&gt;.&lt;/li&gt; 
+ &lt;li&gt;The free non-commercial API is hosted at &lt;a href=&quot;https://api.open-meteo.com/v1/forecast?latitude=52.52&amp;amp;longitude=13.41&amp;amp;hourly=temperature_2m&quot;&gt;api.open-meteo.com&lt;/a&gt;, with GeoDNS routing requests to servers in Europe and North America. The API server source code is in this repository.&lt;/li&gt; 
+ &lt;li&gt;The geocoding API source code is maintained in the &lt;a href=&quot;https://github.com/open-meteo/geocoding-api&quot;&gt;geocoding-api repository&lt;/a&gt;.&lt;/li&gt; 
+ &lt;li&gt;Larger changes are announced in the &lt;a href=&quot;https://openmeteo.substack.com&quot;&gt;Open-Meteo Blog&lt;/a&gt;&lt;/li&gt; 
+ &lt;li&gt;The &lt;a href=&quot;https://github.com/open-meteo/open-data&quot;&gt;Open-Meteo weather database&lt;/a&gt; is redistributed through the AWS Open Data Sponsorship Program.&lt;/li&gt; 
+&lt;/ul&gt; 
+&lt;h2&gt;Who is using Open-Meteo?&lt;/h2&gt; 
+&lt;p&gt;Apps:&lt;/p&gt; 
+&lt;ul&gt; 
+ &lt;li&gt;&lt;a href=&quot;https://airindex.today/&quot;&gt;AirIndex Today&lt;/a&gt; Air quality forecasts across the globe.&lt;/li&gt; 
+ &lt;li&gt;&lt;a href=&quot;https://allergy.tj&quot;&gt;AllergyTJ&lt;/a&gt; Pollen risk and air quality tracker for Tajikistan, combining seasonal pollen calendars with live weather and AQI data.&lt;/li&gt; 
+ &lt;li&gt;&lt;a href=&quot;https://www.alpineconditions.com&quot;&gt;Alpine Conditions&lt;/a&gt; Allows a user to compare multiple models at once &amp;amp; create ensemble forecasts for any location&lt;/li&gt; 
+ &lt;li&gt;&lt;a href=&quot;https://busyrunner.com/&quot;&gt;BusyRunner&lt;/a&gt; Allows users to plan their weekly runs based on the weather.&lt;/li&gt; 
+ &lt;li&gt;&lt;a href=&quot;https://github.com/breezy-weather/breezy-weather&quot;&gt;Breezy Weather&lt;/a&gt; A feature-rich, free and open source Material 3 Expressive Android weather app.&lt;/li&gt; 
+ &lt;li&gt;&lt;a href=&quot;https://www.calendrier-tempo.fr/&quot;&gt;Calendrier Tempo&lt;/a&gt; Forecasts the EDF Tempo day colour (blue, white or red), which sets the electricity price for Tempo customers in France, up to 15 days ahead, using Open-Meteo forecasts for 9 French cities. Free, French-language site.&lt;/li&gt; 
+ &lt;li&gt;&lt;a href=&quot;https://calimacanarias.com&quot;&gt;Calima Canarias&lt;/a&gt; Real-time Saharan dust (calima) forecast and air quality monitoring for the Canary Islands and the rest of Spain.&lt;/li&gt; 
+ &lt;li&gt;&lt;a href=&quot;https://github.com/woheller69/omweather&quot;&gt;Cirrus&lt;/a&gt; Android Weather App&lt;/li&gt; 
+ &lt;li&gt;&lt;a href=&quot;https://clearskys.app&quot;&gt;ClearSkys&lt;/a&gt; Free stargazing forecast and astronomy planning tool that combines Open-Meteo weather data with cloud cover, visibility, darkness, astronomical events and celestial object tracking to help users find the best nights for observing the night sky. Features location-specific forecasts, satellite and planetary visibility, and a simple rating to show whether conditions are worth heading outside for.&lt;/li&gt; 
+ &lt;li&gt;&lt;a href=&quot;https://climatemate.app&quot;&gt;Cli Mate&lt;/a&gt; Free, ad-free weather and climate app for young people, with a globe you can look through to see today&#39;s weather and how your town&#39;s climate has changed since 1950, plus free climate change lessons for schools. No account needed.&lt;/li&gt; 
+ &lt;li&gt;&lt;a href=&quot;https://f-droid.org/packages/co.prestosole.clima/&quot;&gt;Clima&lt;/a&gt; Beautiful, minimal, and fast weather app&lt;/li&gt; 
+ &lt;li&gt;&lt;a href=&quot;https://costaviva.org&quot;&gt;Costaviva&lt;/a&gt; Fishing conditions hour by hour for anglers in Spain, Portugal and New Zealand: tides, waves, swell, wind and a fishing index for each spot, from Open-Meteo weather and marine forecasts.&lt;/li&gt; 
+ &lt;li&gt;&lt;a href=&quot;https://cycleweather.app&quot;&gt;CycleWeather&lt;/a&gt; CycleWeather is a free iOS weather app for cyclists, showing a color-coded 7-day hourly forecast — temperature (feels-like), precipitation, wind, air quality, and UV — with rain alerts and radar, all in one glanceable view.&lt;/li&gt; 
+ &lt;li&gt;&lt;a href=&quot;https://drizz.li&quot;&gt;Drizz.li&lt;/a&gt; Open-source and statically-hosted weather site that turns Open-Meteo API data into detailed, localized forecasts with custom charts and an embedded weather map.&lt;/li&gt; 
+ &lt;li&gt;&lt;a href=&quot;https://play.google.com/store/apps/details?id=xyz.droneweather.app&quot;&gt;DroneWeather&lt;/a&gt; Weather forecasts, satellite count, and KP index for drone pilots.&lt;/li&gt; 
+ &lt;li&gt;&lt;a href=&quot;https://dusklineweather.pages.dev/&quot;&gt;duskline&lt;/a&gt; Installable PWA with worldwide search, 10-day forecasts, air quality, NWS alerts for the U.S., and 30 interface languages — no account, no backend, no tracking.&lt;/li&gt; 
+ &lt;li&gt;&lt;a href=&quot;https://emojiton.com/weather&quot;&gt;Emojiton Weather&lt;/a&gt; Get the local weather forecast for your location with fun emoji representations&lt;/li&gt; 
+ &lt;li&gt;&lt;a href=&quot;https://SwampCooler.app&quot;&gt;Evaporative Cooler Forecaster&lt;/a&gt; Swamp cooler effectiveness forecast with cost &amp;amp; energy savings, Android/iOS app&lt;/li&gt; 
+ &lt;li&gt;&lt;a href=&quot;https://flydecision.com/&quot;&gt;FlyDecision&lt;/a&gt; Automated weather forecast analysis and flight condition scoring for paragliding pilots, with interactive takeoff mapping.&lt;/li&gt; 
+ &lt;li&gt;&lt;a href=&quot;https://frontside.live&quot;&gt;Frontside&lt;/a&gt; Ranks every surf break near you on one map from Open-Meteo marine and wind forecasts, scored per break, so you know which one is worth the drive today. Free web app, no login.&lt;/li&gt; 
+ &lt;li&gt;&lt;a href=&quot;https://going.blue/&quot;&gt;Going Blue&lt;/a&gt; Expedition weather forecasts via satellite, with a custom codec that packs hundreds of forecast data points into each message.&lt;/li&gt; 
+ &lt;li&gt;&lt;a href=&quot;https://heatrules.com/&quot;&gt;Heat Rules&lt;/a&gt; A free browser-based calculator for occupational heat exposure limits. Inputs: location, work intensity, acclimatization status. Outputs: work/rest schedule, water intake, and the standard each number comes from.&lt;/li&gt; 
+ &lt;li&gt;&lt;a href=&quot;https://heliora.app/&quot;&gt;Heliora&lt;/a&gt; Free browser planner for the Sun, Moon and Milky Way against the real terrain horizon. Shows forecast cloud cover for the next 16 days and 20-year ERA5 clear-sky odds for any pin and date.&lt;/li&gt; 
+ &lt;li&gt;&lt;a href=&quot;https://www.home-assistant.io/integrations/open_meteo/&quot;&gt;Home Assistant&lt;/a&gt; A popular open source smart home platform.&lt;/li&gt; 
+ &lt;li&gt;&lt;a href=&quot;https://www.rocksdanister.com/weather&quot;&gt;Lively Weather&lt;/a&gt; Windows native weather app powered by DirectX12 animations.&lt;/li&gt; 
+ &lt;li&gt;&lt;a href=&quot;https://amelia-m.github.io/lspc-weather/&quot;&gt;LSPC Weather&lt;/a&gt; Skydiving weather dashboard for one drop zone (Lincoln Sport Parachute Club, Nebraska): winds aloft by altitude for freefall drift, cloud cover and a 10-day outlook from Open-Meteo beside the NWS forecast and the nearest METAR. Free, open source, no account. (&lt;a href=&quot;https://github.com/amelia-m/lspc-weather&quot;&gt;source&lt;/a&gt;).&lt;/li&gt; 
+ &lt;li&gt;&lt;a href=&quot;https://www.lunalink.de/&quot;&gt;LunaLink&lt;/a&gt; Sun and moon calendar for hunters, anglers and nature observers: hour-by-hour moon brightness, twilight and solunar times next to a 10-day hourly weather forecast for any location in Europe, from the Mediterranean to the North Pole. Free, no account, available in 24 languages.&lt;/li&gt; 
+ &lt;li&gt;&lt;a href=&quot;https://meteo-fly.com&quot;&gt;Meteo-Fly&lt;/a&gt; Free flight-weather charts for paraglider &amp;amp; hang-glider pilots.&lt;/li&gt; 
+ &lt;li&gt;&lt;a href=&quot;https://github.com/timbortnik/widget&quot;&gt;Meteograph&lt;/a&gt; Open-source Android home-screen weather widget showing a meteogram with 48-hour and 7-day forecasts; no ads, no tracking, no account. (&lt;a href=&quot;https://play.google.com/store/apps/details?id=org.bortnik.meteogram&quot;&gt;Google Play&lt;/a&gt;)&lt;/li&gt; 
+ &lt;li&gt;&lt;a href=&quot;https://yotka.org/meteo-hist&quot;&gt;MeteoHist&lt;/a&gt; A web app to create interactive temperature and precipitation graphs for places around the world&lt;/li&gt; 
+ &lt;li&gt;&lt;a href=&quot;https://github.com/kcluit/monkeysnow&quot;&gt;monkeysnow&lt;/a&gt; The most customizable resort/snow forecast website for ski and board!&lt;/li&gt; 
+ &lt;li&gt;&lt;a href=&quot;https://amit9838.github.io/mousam/&quot;&gt;Mousam&lt;/a&gt; A weather app for GNU/Linux that displays the weather at a glance&lt;/li&gt; 
+ &lt;li&gt;&lt;a href=&quot;https://weather.munetios.com&quot;&gt;Munetios Weather&lt;/a&gt; A privacy-first, non-commercial weather web app using Open-Meteo data with no tracking.&lt;/li&gt; 
+ &lt;li&gt;&lt;a href=&quot;https://github.com/Akylas/oss-weather&quot;&gt;OSS Weather&lt;/a&gt; - Multi-model/multi-provider Open Source Android/iOS Weather app&lt;/li&gt; 
+ &lt;li&gt;&lt;a href=&quot;https://github.com/bmaroti9/Overmorrow&quot;&gt;Overmorrow&lt;/a&gt; A modern material design Android weather app.&lt;/li&gt; 
+ &lt;li&gt;&lt;a href=&quot;https://hh.guidocioni.it/pointwx/&quot;&gt;PointWx&lt;/a&gt; Dash application with interactive plots (from beginner-friendly to weather-enthusiast level) easily deployable&lt;/li&gt; 
+ &lt;li&gt;&lt;a href=&quot;https://pollen.today&quot;&gt;Pollen Today&lt;/a&gt; Real-time pollen and allergen forecasts across Europe.&lt;/li&gt; 
+ &lt;li&gt;&lt;a href=&quot;https://precip.ai&quot;&gt;Precip&lt;/a&gt; Hyperlocal weather history and forecast app for Android, iOS, and Web.&lt;/li&gt; 
+ &lt;li&gt;&lt;a href=&quot;https://github.com/TylerWilliamson/QuickWeather&quot;&gt;QuickWeather&lt;/a&gt; Fast, free, and open source Android app&lt;/li&gt; 
+ &lt;li&gt;&lt;a href=&quot;https://github.com/DarkMooNight/Rain&quot;&gt;Rain&lt;/a&gt; Free, open source, beautiful, minimal and fast weather app&lt;/li&gt; 
+ &lt;li&gt;&lt;a href=&quot;https://github.com/metalfoxdev/Raindrop&quot;&gt;Raindrop&lt;/a&gt; Simple and intuitive weather app for the linux terminal.&lt;/li&gt; 
+ &lt;li&gt;&lt;a href=&quot;https://wind.zink.tv&quot;&gt;Rapid Update Wind Map&lt;/a&gt; Hourly updated short term wind forecasts. Based on rapid update models. Also for wind sports.&lt;/li&gt; 
+ &lt;li&gt;&lt;a href=&quot;https://roadvagabond.com&quot;&gt;Road Vagabond&lt;/a&gt; A camping destination discovery app showing zones within your drive time with weather-based filtering.&lt;/li&gt; 
+ &lt;li&gt;&lt;a href=&quot;https://seantral.com&quot;&gt;Seantral&lt;/a&gt; Sea conditions hour by hour along the Italian coast, with a 0-10 score per activity (swimming, snorkelling, diving, SUP, kayak, boat, sailing, fishing) from Open-Meteo wind and wave data and measured coast shelter. Free web app.&lt;/li&gt; 
+ &lt;li&gt;&lt;a href=&quot;https://github.com/maxhayim/ShackScreen&quot;&gt;ShackScreen&lt;/a&gt; Free, open-source launcher dashboard for the TV in a ham radio shack (Android TV, Google TV, Fire TV and tablets). Its Weather widget shows current conditions, the next hours, sunrise or sunset and UV from Open-Meteo.&lt;/li&gt; 
+ &lt;li&gt;&lt;a href=&quot;https://github.com/cakephone/skymuse&quot;&gt;SkyMuse&lt;/a&gt; Minimal, privacy-respecting weather app. Built with web technologies.&lt;/li&gt; 
+ &lt;li&gt;&lt;a href=&quot;https://slideshow.digital/&quot;&gt;Slideshow&lt;/a&gt; Digital Signage app for Android&lt;/li&gt; 
+ &lt;li&gt;&lt;a href=&quot;https://snowlist.org&quot;&gt;Snowlist&lt;/a&gt; Ski resort ratings from open data, with snow forecasts and ERA5 snowfall history for 150+ resorts.&lt;/li&gt; 
+ &lt;li&gt;&lt;a href=&quot;https://snow-now.com/&quot;&gt;Snow Now&lt;/a&gt; Free snow and mountain forecasts for ski resorts and 10,800 mountains, in 14 languages.&lt;/li&gt; 
+ &lt;li&gt;&lt;a href=&quot;https://github.com/woheller69/solxpect&quot;&gt;solXpect&lt;/a&gt; Android app which forecasts the output of your solar power plant&lt;/li&gt; 
+ &lt;li&gt;&lt;a href=&quot;https://thaifloodrisk.com/en&quot;&gt;ThaiFloodRisk&lt;/a&gt; Flood risk scores and daily flood odds for Bangkok and Thailand, built on Open-Meteo forecast, historical weather, river discharge (Flood API) and marine data.&lt;/li&gt; 
+ &lt;li&gt;&lt;a href=&quot;https://weather.jamesdinovo.com&quot;&gt;The Weather&lt;/a&gt; A detailed, installable, progressive web application&lt;/li&gt; 
+ &lt;li&gt;&lt;a href=&quot;https://www.truthclimate.com&quot;&gt;truthclimate&lt;/a&gt; Discover how weather and climate changed all around the world.&lt;/li&gt; 
+ &lt;li&gt;&lt;a href=&quot;https://archisman-panigrahi.github.io/typhoon&quot;&gt;Typhoon&lt;/a&gt; A stylish weather app for GNU/Linux that acts as a desktop widget&lt;/li&gt; 
+ &lt;li&gt;&lt;a href=&quot;https://uvi.today&quot;&gt;UVI Today&lt;/a&gt; UV index forecasts with WHO sun protection guidelines, using CAMS air quality data via Open-Meteo.&lt;/li&gt; 
+ &lt;li&gt;&lt;a href=&quot;https://github.com/ggaidelevicius/weather-please/&quot;&gt;Weather Please&lt;/a&gt; Clean and minimal new tab replacement for browsers&lt;/li&gt; 
+ &lt;li&gt; 
+  &lt;ul&gt; 
+   &lt;li&gt;&lt;a href=&quot;https://havadeniz.com&quot;&gt;Deniz Hava Pro&lt;/a&gt; Free marine weather and workability planning for ports, breakwaters and offshore operations (TR/EN/AR)&lt;/li&gt; 
+  &lt;/ul&gt; &lt;/li&gt; 
+ &lt;li&gt;&lt;a href=&quot;https://github.com/GustavLindberg99/AndroidWeather&quot;&gt;Weather&lt;/a&gt; Free, open source, simple and complete weather app for Android&lt;/li&gt; 
+ &lt;li&gt;&lt;a href=&quot;https://weatherpulse.eu/&quot;&gt;Weather Pulse&lt;/a&gt; Weather forecasts in Bulgarian and six other languages: the median of ECMWF, ICON and GFS with a forecast-confidence indicator, mountain passes, ski resorts, sea temperature and air quality for Bulgaria and Europe.&lt;/li&gt; 
+ &lt;li&gt;&lt;a href=&quot;https://weather.roessner.tech&quot;&gt;Weather.io&lt;/a&gt; A simple Progressive Web App (PWA) for checking the weather.&lt;/li&gt; 
+ &lt;li&gt;&lt;a href=&quot;https://play.google.com/store/apps/details?id=com.kingfu.weatherai&quot;&gt;WeatherAI&lt;/a&gt; WeatherAI offers an intuitive user experience that makes checking the weather a breeze.&lt;/li&gt; 
+ &lt;li&gt;&lt;a href=&quot;https://weathergraph.app&quot;&gt;WeatherGraph&lt;/a&gt; Apple Watch App&lt;/li&gt; 
+ &lt;li&gt;&lt;a href=&quot;https://github.com/PranshulGG/WeatherMaster&quot;&gt;WeatherMaster&lt;/a&gt; A Weather app for android inspired by the Google Pixel weather app.&lt;/li&gt; 
+ &lt;li&gt;&lt;a href=&quot;https://weatherian.com/&quot;&gt;Weatherian&lt;/a&gt; Multi-model meteogram (multi-platform)&lt;/li&gt; 
+ &lt;li&gt;&lt;a href=&quot;https://weatherjourney.com/&quot;&gt;Weather Journey&lt;/a&gt; Historical weather records, temperature trends &amp;amp; climate anomalies for 6,000+ cities since 1940.&lt;/li&gt; 
+ &lt;li&gt;&lt;a href=&quot;https://weathervs.com/&quot;&gt;WeatherVS&lt;/a&gt; Compare weather conditions between any two cities to evaluate travel comfort and suitability.&lt;/li&gt; 
+ &lt;li&gt;&lt;a href=&quot;https://github.com/roe-dl/weewx-DWD&quot;&gt;weewx-DWD&lt;/a&gt; Weather forecasts etc. for WeeWX&lt;/li&gt; 
+ &lt;li&gt;&lt;a href=&quot;https://github.com/Isma1306/wetbulb-forecast&quot;&gt;WetBulb&lt;/a&gt; A simple app that shows you the wetbulb temp 24h forecast and tells you if it is dangerous.&lt;/li&gt; 
+ &lt;li&gt;&lt;a href=&quot;https://wetbulbtracker.com&quot;&gt;WetBulbTracker&lt;/a&gt; Heat stress (WBGT) forecasts, map and calculator for outdoor work and sports, on the web, iOS and Android.&lt;/li&gt; 
+ &lt;li&gt;&lt;a href=&quot;https://whereboatsanchor.com&quot;&gt;Where Boats Anchor&lt;/a&gt; Where boats stayed the night, and in what wind, worldwide from AIS. Open-Meteo gives each bay tonight&#39;s forecast and the 7-day wind. Free web app, no login.&lt;/li&gt; 
+ &lt;li&gt;&lt;a href=&quot;https://world-weather-monitor.vercel.app/&quot;&gt;WorldWeatherMonitor&lt;/a&gt; An interactive world weather map that displays real-time weather conditions for cities around the globe.&lt;/li&gt; 
+&lt;/ul&gt; 
+&lt;p&gt;Repositories:&lt;/p&gt; 
+&lt;ul&gt; 
+ &lt;li&gt;&lt;a href=&quot;https://github.com/SqrtMinusOne/biome&quot;&gt;biome&lt;/a&gt; Bountiful Interface to Open Meteo for Emacs&lt;/li&gt; 
+ &lt;li&gt;&lt;a href=&quot;https://github.com/cburton-godaddy/captain-cold&quot;&gt;Captain Cold&lt;/a&gt; Simple Open-Meteo -&amp;gt; Discord integration&lt;/li&gt; 
+ &lt;li&gt;&lt;a href=&quot;https://github.com/AlexeyMal/esp8266-weather-station&quot;&gt;DIY Arduino esp8266 weather station&lt;/a&gt; esp8266 weather station using Open-Meteo API, an embedded C++ implementation example&lt;/li&gt; 
+ &lt;li&gt;&lt;a href=&quot;https://github.com/benphelps/homepage/&quot;&gt;Homepage&lt;/a&gt; A highly customizable homepage (or startpage / application dashboard) with Docker and service API integrations.&lt;/li&gt; 
+ &lt;li&gt;&lt;a href=&quot;https://github.com/Great-Outdoor-Hubs/outdoor-embeds&quot;&gt;outdoor-embeds&lt;/a&gt; Dependency-free embeddable surf and marine forecast widget, no build step and no API key&lt;/li&gt; 
+ &lt;li&gt;&lt;a href=&quot;https://www.spots.guru&quot;&gt;Spots Guru&lt;/a&gt; Weather forecast for lazy, the best wind &amp;amp; wave spots around you.&lt;/li&gt; 
+ &lt;li&gt;&lt;a href=&quot;https://github.com/Rayrsn/Weather-Cli&quot;&gt;Weather-Cli&lt;/a&gt; A CLI program written in golang that allows you to get weather information from the terminal&lt;/li&gt; 
+ &lt;li&gt;&lt;a href=&quot;https://github.com/vnegi10/WeatherReport.jl&quot;&gt;WeatherReport.jl&lt;/a&gt; A simple weather app for the Julia REPL&lt;/li&gt; 
+ &lt;li&gt;&lt;a href=&quot;https://github.com/tobealive/wthrr-the-weathercrab&quot;&gt;wthrr-the-weathercrab&lt;/a&gt; Weather companion for the terminal&lt;/li&gt; 
+ &lt;li&gt;&lt;a href=&quot;https://github.com/jimishol/weather-cli-dualprovider&quot;&gt;weather-cli-dualprovider&lt;/a&gt; Minimal Bash CLI (single-file core; requires weather.en) fetching Open-Meteo forecasts with a fallback provider; localized WMO descriptions. License: GPL-3.0.&lt;/li&gt; 
+&lt;/ul&gt; 
+&lt;p&gt;Other:&lt;/p&gt; 
+&lt;ul&gt; 
+ &lt;li&gt;&lt;a href=&quot;https://www.raycast.com/koinzhang/menubar-weather&quot;&gt;Menubar Weather&lt;/a&gt; A Raycast extension that displays live weather information in your menu bar&lt;/li&gt; 
+ &lt;li&gt;&lt;a href=&quot;https://www.minipavi.fr/emulminitel/&quot;&gt;MiniPavi&lt;/a&gt; Vintage French Minitel (a kind of BBS) weather forecast service (type &quot;METEO&quot; keyword on welcome Minitel screen)&lt;/li&gt; 
+ &lt;li&gt;&lt;a href=&quot;https://github.com/OpenKNX/OFM-InternetWeatherModule&quot;&gt;OFM-InternetWeatherModule&lt;/a&gt; An OpenKNX module to provide data of weather services on KNX-bus (configurable via ETS)&lt;/li&gt; 
+ &lt;li&gt;Contributions welcome!&lt;/li&gt; 
+&lt;/ul&gt; 
+&lt;p&gt;Do you use Open-Meteo? Please open a pull request and add your repository or app to the list!&lt;/p&gt; 
+&lt;h2&gt;Client SDKs&lt;/h2&gt; 
+&lt;ul&gt; 
+ &lt;li&gt;.Net 8 / C#: &lt;a href=&quot;https://github.com/colinnuk/open-meteo-dotnet-client-sdk&quot;&gt;https://github.com/colinnuk/open-meteo-dotnet-client-sdk&lt;/a&gt;&lt;/li&gt; 
+ &lt;li&gt;Android library for Geocoding API: &lt;a href=&quot;https://github.com/woheller69/OmGeoDialog&quot;&gt;https://github.com/woheller69/OmGeoDialog&lt;/a&gt;&lt;/li&gt; 
+ &lt;li&gt;Dart / Flutter: &lt;a href=&quot;https://github.com/neursh/open-meteo-dart&quot;&gt;https://github.com/neursh/open-meteo-dart&lt;/a&gt;&lt;/li&gt; 
+ &lt;li&gt;Dart / Flutter (all APIs, typed): &lt;a href=&quot;https://github.com/petyaas/weather_open_meteo_client&quot;&gt;https://github.com/petyaas/weather_open_meteo_client&lt;/a&gt;&lt;/li&gt; 
+ &lt;li&gt;Go: &lt;a href=&quot;https://github.com/HectorMalot/omgo&quot;&gt;https://github.com/HectorMalot/omgo&lt;/a&gt;&lt;/li&gt; 
+ &lt;li&gt;Kotlin: &lt;a href=&quot;https://github.com/open-meteo/open-meteo-api-kotlin&quot;&gt;https://github.com/open-meteo/open-meteo-api-kotlin&lt;/a&gt;&lt;/li&gt; 
+ &lt;li&gt;PHP for Geocoding API: &lt;a href=&quot;https://gitlab.com/flibidi67/open-meteo-geocoding&quot;&gt;https://gitlab.com/flibidi67/open-meteo-geocoding&lt;/a&gt;&lt;/li&gt; 
+ &lt;li&gt;PHP Laravel: &lt;a href=&quot;https://github.com/michaelnabil230/laravel-weather&quot;&gt;https://github.com/michaelnabil230/laravel-weather&lt;/a&gt;&lt;/li&gt; 
+ &lt;li&gt;PHP Symfony 6.2: &lt;a href=&quot;https://gitlab.com/flibidi67/open-meteo&quot;&gt;https://gitlab.com/flibidi67/open-meteo&lt;/a&gt;&lt;/li&gt; 
+ &lt;li&gt;Python: &lt;a href=&quot;https://github.com/open-meteo/python-requests&quot;&gt;https://github.com/open-meteo/python-requests&lt;/a&gt;&lt;/li&gt; 
+ &lt;li&gt;R: &lt;a href=&quot;https://github.com/tpisel/openmeteo&quot;&gt;https://github.com/tpisel/openmeteo&lt;/a&gt;&lt;/li&gt; 
+ &lt;li&gt;Rust: &lt;a href=&quot;https://github.com/angelodlfrtr/open-meteo-rs&quot;&gt;https://github.com/angelodlfrtr/open-meteo-rs&lt;/a&gt;&lt;/li&gt; 
+ &lt;li&gt;TypeScript: &lt;a href=&quot;https://github.com/open-meteo/typescript&quot;&gt;https://github.com/open-meteo/typescript&lt;/a&gt;&lt;/li&gt; 
+&lt;/ul&gt; 
+&lt;p&gt;Contributions welcome! Writing a SDK for Open-Meteo is more than welcome and a great way to help users.&lt;/p&gt; 
+&lt;h2&gt;Support&lt;/h2&gt; 
+&lt;p&gt;If you encounter a bug, please &lt;a href=&quot;https://github.com/open-meteo/open-meteo/issues&quot;&gt;open an issue&lt;/a&gt;. For general ideas, questions, and community support, use &lt;a href=&quot;https://github.com/open-meteo/open-meteo/discussions&quot;&gt;GitHub Discussions&lt;/a&gt;.&lt;/p&gt; 
+&lt;p&gt;For other enquiries, contact &lt;a href=&quot;mailto:info@open-meteo.com&quot;&gt;info@open-meteo.com&lt;/a&gt;.&lt;/p&gt; 
+&lt;h2&gt;Run your own API&lt;/h2&gt; 
+&lt;p&gt;You can self-host Open-Meteo with Docker or the prebuilt package for Ubuntu 22.04. The API can access the public Open-Meteo database remotely and cache requested data locally, so you do not need to download complete weather models to get started.&lt;/p&gt; 
+&lt;ul&gt; 
+ &lt;li&gt;Follow the &lt;a href=&quot;https://raw.githubusercontent.com/open-meteo/open-meteo/main/docs/getting-started.md&quot;&gt;Getting Started guide&lt;/a&gt; to launch an API instance.&lt;/li&gt; 
+ &lt;li&gt;See &lt;a href=&quot;https://raw.githubusercontent.com/open-meteo/open-meteo/main/docs/downloading-datasets.md&quot;&gt;Downloading Weather Models&lt;/a&gt; to maintain a local weather database.&lt;/li&gt; 
+ &lt;li&gt;See &lt;a href=&quot;https://raw.githubusercontent.com/open-meteo/open-meteo/main/docs/sync-command.md&quot;&gt;Running Open-Meteo on Multiple Nodes&lt;/a&gt; for distributed deployments.&lt;/li&gt; 
+&lt;/ul&gt; 
+&lt;h2&gt;Terms &amp;amp; Privacy&lt;/h2&gt; 
+&lt;p&gt;Open-Meteo APIs are free for open-source developers and non-commercial use. We do not restrict access, but ask for fair use.&lt;/p&gt; 
+&lt;p&gt;If your application exceeds 10&#39;000 requests per day, please contact us. We reserve the right to block applications and IP addresses that misuse our service.&lt;/p&gt; 
+&lt;p&gt;For commercial use of Open-Meteo APIs, please contact us.&lt;/p&gt; 
+&lt;p&gt;All data is provided as-is without any warranty.&lt;/p&gt; 
+&lt;p&gt;We do not collect any personal data. We do not share any personal information. We do not integrate any third party analytics, ads, beacons or plugins.&lt;/p&gt; 
+&lt;h2&gt;Data License&lt;/h2&gt; 
+&lt;p&gt;API data is offered under the Attribution 4.0 International license (CC BY 4.0).&lt;/p&gt; 
+&lt;p&gt;You are free to share: copy and redistribute the material in any medium or format and adapt: remix, transform, and build upon the material.&lt;/p&gt; 
+&lt;p&gt;Attribution: You must give appropriate credit, provide a link to the license, and indicate whether changes were made. You may do so in any reasonable manner, but not in any way that suggests the licensor endorses you or your use.&lt;/p&gt; 
+&lt;p&gt;Include an attribution link next to any location where Open-Meteo data is displayed, for example:&lt;/p&gt; 
+&lt;p&gt;&lt;a href=&quot;https://open-meteo.com/&quot;&gt;Weather data by Open-Meteo.com&lt;/a&gt;&lt;/p&gt; 
+&lt;h2&gt;Source Code License&lt;/h2&gt; 
+&lt;p&gt;Open-Meteo is open-source under the GNU Affero General Public License Version 3 (AGPLv3) or any later version. You can &lt;a href=&quot;https://raw.githubusercontent.com/open-meteo/open-meteo/main/LICENSE&quot;&gt;find the license here&lt;/a&gt;. Exceptions are third party source-code with individual licensing in each file.&lt;/p&gt;</description>
+      
+      <media:content url="https://opengraph.githubassets.com/a586408aa6ba784d8b75625868670ddb586b101b16cbb6697e80d2e15c9979e8/open-meteo/open-meteo" medium="image" />
+      
+    </item>
+    
+  </channel>
+</rss>

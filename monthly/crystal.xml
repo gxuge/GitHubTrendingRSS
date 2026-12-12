@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:media="http://search.yahoo.com/mrss/">
+  <channel>
+    <title>GitHub Crystal Monthly Trending</title>
+    <description>Monthly Trending of Crystal in GitHub</description>
+    <pubDate>Sat, 12 Dec 2026 15:37:58 GMT</pubDate>
+    <link>http://mshibanami.github.io/GitHubTrendingRSS</link>
+    
+    <item>
+      <title>crystal-lang/crystal</title>
+      <link>https://github.com/crystal-lang/crystal</link>
+      <description>&lt;p&gt;The Crystal Programming Language&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://opengraph.githubassets.com/c8b60c2b563475602ee55cc1c8e5a2646746328103954549254523bb5cd9d529/crystal-lang/crystal" medium="image" />
+      
+    </item>
+    
+    <item>
+      <title>iv-org/invidious</title>
+      <link>https://github.com/iv-org/invidious</link>
+      <description>&lt;p&gt;Invidious is an alternative front-end to YouTube&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://opengraph.githubassets.com/29c45d82c4194b7a067dab23e991dc52cfbcff2578a812d7e8c9f19faba210d1/iv-org/invidious" medium="image" />
+      
+    </item>
+    
+  </channel>
+</rss>

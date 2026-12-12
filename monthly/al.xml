@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:media="http://search.yahoo.com/mrss/">
+  <channel>
+    <title>GitHub AL Monthly Trending</title>
+    <description>Monthly Trending of AL in GitHub</description>
+    <pubDate>Sat, 12 Dec 2026 15:36:46 GMT</pubDate>
+    <link>http://mshibanami.github.io/GitHubTrendingRSS</link>
+    
+    <item>
+      <title>microsoft/BCApps</title>
+      <link>https://github.com/microsoft/BCApps</link>
+      <description>&lt;p&gt;Repository for collaboration on Microsoft Dynamics 365 Business Central applications.&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://opengraph.githubassets.com/37f902bd45ae7695431e09c46749c7107ea8c25a19f670f4a664a7511f57743a/microsoft/BCApps" medium="image" />
+      
+    </item>
+    
+    <item>
+      <title>microsoft/BCQuality</title>
+      <link>https://github.com/microsoft/BCQuality</link>
+      <description>&lt;p&gt;Quality skills and knowledge for Business Central development. The shared bar for humans and agents alike.&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://opengraph.githubassets.com/5e563d19c9debbc529e4ae588b91ecac3632cd96a51eb1e703490ba9d8fd54de/microsoft/BCQuality" medium="image" />
+      
+    </item>
+    
+  </channel>
+</rss>

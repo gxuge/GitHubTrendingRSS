@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:media="http://search.yahoo.com/mrss/">
+  <channel>
+    <title>GitHub Meson Monthly Trending</title>
+    <description>Monthly Trending of Meson in GitHub</description>
+    <pubDate>Sat, 12 Dec 2026 15:42:27 GMT</pubDate>
+    <link>http://mshibanami.github.io/GitHubTrendingRSS</link>
+    
+    <item>
+      <title>frida/frida</title>
+      <link>https://github.com/frida/frida</link>
+      <description>&lt;p&gt;Main repo for hosting release binaries&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://opengraph.githubassets.com/9ca80241bd407c432d5cc8d452ae5a8c006cd2572807774b932e79bb3b8d926f/frida/frida" medium="image" />
+      
+    </item>
+    
+  </channel>
+</rss>

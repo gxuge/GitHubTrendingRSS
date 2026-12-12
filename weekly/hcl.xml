@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:media="http://search.yahoo.com/mrss/">
+  <channel>
+    <title>GitHub HCL Weekly Trending</title>
+    <description>Weekly Trending of HCL in GitHub</description>
+    <pubDate>Sat, 12 Dec 2026 15:29:25 GMT</pubDate>
+    <link>http://mshibanami.github.io/GitHubTrendingRSS</link>
+    
+    <item>
+      <title>GoogleCloudPlatform/cloud-foundation-fabric</title>
+      <link>https://github.com/GoogleCloudPlatform/cloud-foundation-fabric</link>
+      <description>&lt;p&gt;End-to-end modular samples and landing zones toolkit for Terraform on GCP.&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://repository-images.githubusercontent.com/184825074/292e60ff-b50a-4caa-befe-5e72bfb5adfc" medium="image" />
+      
+    </item>
+    
+    <item>
+      <title>terraform-google-modules/terraform-google-kubernetes-engine</title>
+      <link>https://github.com/terraform-google-modules/terraform-google-kubernetes-engine</link>
+      <description>&lt;p&gt;Configures opinionated GKE clusters&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://opengraph.githubassets.com/358eac5f3fd0cce9a4e036d18634c7ed4dd8bc825675324bcb840215ac665a13/terraform-google-modules/terraform-google-kubernetes-engine" medium="image" />
+      
+    </item>
+    
+    <item>
+      <title>terraform-aws-modules/terraform-aws-vpc</title>
+      <link>https://github.com/terraform-aws-modules/terraform-aws-vpc</link>
+      <description>&lt;p&gt;Terraform module to create AWS VPC resources 🇺🇦&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://opengraph.githubassets.com/5c4fd5d4a098ff3d2e16b3a9f026d03c8edbd95f842298d3a0bc174f76466279/terraform-aws-modules/terraform-aws-vpc" medium="image" />
+      
+    </item>
+    
+    <item>
+      <title>terraform-aws-modules/terraform-aws-eks</title>
+      <link>https://github.com/terraform-aws-modules/terraform-aws-eks</link>
+      <description>&lt;p&gt;Terraform module to create Amazon Elastic Kubernetes (EKS) resources 🇺🇦&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://opengraph.githubassets.com/040eb74e915ec3f3ba9eec2f57d433c91c28cd0cf1625d06bccc32be00c9d45f/terraform-aws-modules/terraform-aws-eks" medium="image" />
+      
+    </item>
+    
+    <item>
+      <title>cloudposse/terraform-aws-ecs-container-definition</title>
+      <link>https://github.com/cloudposse/terraform-aws-ecs-container-definition</link>
+      <description>&lt;p&gt;Terraform module to generate well-formed JSON documents (container definitions) that are passed to the aws_ecs_task_definition Terraform resource&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://opengraph.githubassets.com/16ba3d8e5510f82398d3e499ade56c90a1c111d4c920d012f57cea8b086f7199/cloudposse/terraform-aws-ecs-container-definition" medium="image" />
+      
+    </item>
+    
+    <item>
+      <title>RaJiska/terraform-aws-fck-nat</title>
+      <link>https://github.com/RaJiska/terraform-aws-fck-nat</link>
+      <description>&lt;p&gt;Terraform module for fck-nat&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://opengraph.githubassets.com/dfa84c9a938716da32914422c4b3ed8418baaa26cb1c513497443491abe32365/RaJiska/terraform-aws-fck-nat" medium="image" />
+      
+    </item>
+    
+    <item>
+      <title>cloudposse/terraform-aws-security-group</title>
+      <link>https://github.com/cloudposse/terraform-aws-security-group</link>
+      <description>&lt;p&gt;Terraform module to provision an AWS Security Group&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://opengraph.githubassets.com/8171d95722cb982c2cc309dc7822e242fe81a49d72055ad401f8914ffd60cc1f/cloudposse/terraform-aws-security-group" medium="image" />
+      
+    </item>
+    
+  </channel>
+</rss>

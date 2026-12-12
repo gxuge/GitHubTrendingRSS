@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:media="http://search.yahoo.com/mrss/">
+  <channel>
+    <title>GitHub Roff Weekly Trending</title>
+    <description>Weekly Trending of Roff in GitHub</description>
+    <pubDate>Sat, 12 Dec 2026 15:33:45 GMT</pubDate>
+    <link>http://mshibanami.github.io/GitHubTrendingRSS</link>
+    
+    <item>
+      <title>zfogg/ascii-chat</title>
+      <link>https://github.com/zfogg/ascii-chat</link>
+      <description>&lt;p&gt;💻📸 video chat in your terminal 🔡💬&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://opengraph.githubassets.com/ba759cd787a2bf74680ee9060d2883a37ca4e1e7040615a7907bc10109aa731d/zfogg/ascii-chat" medium="image" />
+      
+    </item>
+    
+  </channel>
+</rss>

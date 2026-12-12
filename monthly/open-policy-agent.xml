@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:media="http://search.yahoo.com/mrss/">
+  <channel>
+    <title>GitHub Open Policy Agent Monthly Trending</title>
+    <description>Monthly Trending of Open Policy Agent in GitHub</description>
+    <pubDate>Sat, 12 Dec 2026 15:43:05 GMT</pubDate>
+    <link>http://mshibanami.github.io/GitHubTrendingRSS</link>
+    
+    <item>
+      <title>Azure/azure-policy</title>
+      <link>https://github.com/Azure/azure-policy</link>
+      <description>&lt;p&gt;Repository for Azure Resource Policy built-in definitions and samples&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://opengraph.githubassets.com/5a05a3c1524783b4c127e89f221e5f9c705946fb599801d34c1f301bd6d3088e/Azure/azure-policy" medium="image" />
+      
+    </item>
+    
+  </channel>
+</rss>

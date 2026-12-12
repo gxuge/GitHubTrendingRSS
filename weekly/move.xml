@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:media="http://search.yahoo.com/mrss/">
+  <channel>
+    <title>GitHub Move Weekly Trending</title>
+    <description>Weekly Trending of Move in GitHub</description>
+    <pubDate>Sat, 12 Dec 2026 15:31:55 GMT</pubDate>
+    <link>http://mshibanami.github.io/GitHubTrendingRSS</link>
+    
+    <item>
+      <title>LayerZero-Labs/LayerZero-v2</title>
+      <link>https://github.com/LayerZero-Labs/LayerZero-v2</link>
+      <description>&lt;p style=&quot;color:#586069;&quot;&gt;&lt;em&gt;No description/README provided.&lt;/em&gt;&lt;/p&gt;</description>
+      
+      <media:content url="https://opengraph.githubassets.com/35302812415019ab0a9b7168f3e315760e69079a7350f4714cc1e79bd3369961/LayerZero-Labs/LayerZero-v2" medium="image" />
+      
+    </item>
+    
+  </channel>
+</rss>

@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:media="http://search.yahoo.com/mrss/">
+  <channel>
+    <title>GitHub AutoHotkey Daily Trending</title>
+    <description>Daily Trending of AutoHotkey in GitHub</description>
+    <pubDate>Sat, 12 Dec 2026 15:16:06 GMT</pubDate>
+    <link>http://mshibanami.github.io/GitHubTrendingRSS</link>
+    
+    <item>
+      <title>NatroTeam/NatroMacroDev</title>
+      <link>https://github.com/NatroTeam/NatroMacroDev</link>
+      <description>&lt;p&gt;This is the development repository for NatroMacro&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://opengraph.githubassets.com/d1db24d0539c6093ea3c1d0972a4d6b9b86745f697d8f0ff9876047eaa88ae99/NatroTeam/NatroMacroDev" medium="image" />
+      
+    </item>
+    
+    <item>
+      <title>zhugecaomao/ALTRun</title>
+      <link>https://github.com/zhugecaomao/ALTRun</link>
+      <description>&lt;p&gt;A lightweight, open-source Alfred-style launcher for Windows.&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://opengraph.githubassets.com/f5ec479e70dc41a4331cc9a905bc033af66fc56a9f183c1277986d4a60e69318/zhugecaomao/ALTRun" medium="image" />
+      
+    </item>
+    
+    <item>
+      <title>NatroTeam/NatroMacro</title>
+      <link>https://github.com/NatroTeam/NatroMacro</link>
+      <description>&lt;p&gt;A Bee Swarm Simulator macro for Windows&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://opengraph.githubassets.com/7be91749f0d1ac816e38545b824f30987289449a53e35b4554519deed2759579/NatroTeam/NatroMacro" medium="image" />
+      
+    </item>
+    
+  </channel>
+</rss>

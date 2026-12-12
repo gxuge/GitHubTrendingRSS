@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:media="http://search.yahoo.com/mrss/">
+  <channel>
+    <title>GitHub MLIR Weekly Trending</title>
+    <description>Weekly Trending of MLIR in GitHub</description>
+    <pubDate>Sat, 12 Dec 2026 15:31:50 GMT</pubDate>
+    <link>http://mshibanami.github.io/GitHubTrendingRSS</link>
+    
+    <item>
+      <title>triton-lang/triton</title>
+      <link>https://github.com/triton-lang/triton</link>
+      <description>&lt;p&gt;Development repository for the Triton language and compiler&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://opengraph.githubassets.com/27159f686afa3e981e4ca32b9e3b946e4d7c5941f363682d7ff56db1858534f1/triton-lang/triton" medium="image" />
+      
+    </item>
+    
+    <item>
+      <title>facebookexperimental/triton</title>
+      <link>https://github.com/facebookexperimental/triton</link>
+      <description>&lt;p&gt;Github mirror of trition-lang/triton repo.&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://opengraph.githubassets.com/05e60dd56643dd9efc001701c332f3045b6c798ee5770f1fc53ef191c156bbb9/facebookexperimental/triton" medium="image" />
+      
+    </item>
+    
+    <item>
+      <title>intel/intel-xpu-backend-for-triton</title>
+      <link>https://github.com/intel/intel-xpu-backend-for-triton</link>
+      <description>&lt;p&gt;OpenAI Triton backend for Intel® GPUs&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://opengraph.githubassets.com/79e20be541345ad95be55d259e67d3327d083be2966179c7e65794bb40fd542f/intel/intel-xpu-backend-for-triton" medium="image" />
+      
+    </item>
+    
+    <item>
+      <title>openxla/stablehlo</title>
+      <link>https://github.com/openxla/stablehlo</link>
+      <description>&lt;p&gt;Backward compatible ML compute opset inspired by HLO/MHLO&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://opengraph.githubassets.com/844bcac0118f5e8be78c8e94f9e565159ed91ceb642cabbbdb6a851c67f68c9c/openxla/stablehlo" medium="image" />
+      
+    </item>
+    
+    <item>
+      <title>google/heir</title>
+      <link>https://github.com/google/heir</link>
+      <description>&lt;p&gt;The compiler for homomorphic encryption&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://opengraph.githubassets.com/4c8ecaa5695aff3f952564985955a03bb5d194b8628c2b895b4cbcc1c5029fca/google/heir" medium="image" />
+      
+    </item>
+    
+    <item>
+      <title>EnzymeAD/Enzyme-JAX</title>
+      <link>https://github.com/EnzymeAD/Enzyme-JAX</link>
+      <description>&lt;p&gt;Custom Bindings for Enzyme Automatic Differentiation Tool and Interfacing with JAX.&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://opengraph.githubassets.com/fbf8e8937d0b03e01b5b854383eddeabf67924aed8c6c49a46089a5a0c6e1b74/EnzymeAD/Enzyme-JAX" medium="image" />
+      
+    </item>
+    
+  </channel>
+</rss>

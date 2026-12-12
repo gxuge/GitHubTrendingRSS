@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:media="http://search.yahoo.com/mrss/">
+  <channel>
+    <title>GitHub Nix Weekly Trending</title>
+    <description>Weekly Trending of Nix in GitHub</description>
+    <pubDate>Sat, 12 Dec 2026 15:32:07 GMT</pubDate>
+    <link>http://mshibanami.github.io/GitHubTrendingRSS</link>
+    
+    <item>
+      <title>NixOS/nixpkgs</title>
+      <link>https://github.com/NixOS/nixpkgs</link>
+      <description>&lt;p&gt;Nix Packages collection &amp; NixOS&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://repository-images.githubusercontent.com/4542716/db161f80-7b49-11e9-9814-cf4d7cae408c" medium="image" />
+      
+    </item>
+    
+    <item>
+      <title>nix-community/home-manager</title>
+      <link>https://github.com/nix-community/home-manager</link>
+      <description>&lt;p&gt;Manage a user environment using Nix [maintainer=@khaneliman, @rycee]&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://repository-images.githubusercontent.com/78938149/bd7773f5-21d0-4653-b380-d3476697dfc4" medium="image" />
+      
+    </item>
+    
+    <item>
+      <title>nix-darwin/nix-darwin</title>
+      <link>https://github.com/nix-darwin/nix-darwin</link>
+      <description>&lt;p&gt;Manage your macOS using Nix&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://opengraph.githubassets.com/f7ad564baedc96c314e351d54cff86e3b6f71f0eb527b19e423bf00de3c4d220/nix-darwin/nix-darwin" medium="image" />
+      
+    </item>
+    
+    <item>
+      <title>numtide/llm-agents.nix</title>
+      <link>https://github.com/numtide/llm-agents.nix</link>
+      <description>&lt;p&gt;Nix packages for AI coding agents and development tools. Automatically updated daily.&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://repository-images.githubusercontent.com/1022026685/54e22701-d429-43e1-9d5b-13544b7d3607" medium="image" />
+      
+    </item>
+    
+    <item>
+      <title>Mic92/sops-nix</title>
+      <link>https://github.com/Mic92/sops-nix</link>
+      <description>&lt;p&gt;Atomic secret provisioning for NixOS based on sops&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://opengraph.githubassets.com/66cc69d514190a96cf0c4777086cfd0f99872137e9cee0a9dbb29d8295591b91/Mic92/sops-nix" medium="image" />
+      
+    </item>
+    
+    <item>
+      <title>supabase/postgres</title>
+      <link>https://github.com/supabase/postgres</link>
+      <description>&lt;p&gt;PostgreSQL with extensions and Supabase stuff&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://repository-images.githubusercontent.com/254578428/e6939080-9b79-11ea-84f8-8f6bf3c317cd" medium="image" />
+      
+    </item>
+    
+  </channel>
+</rss>

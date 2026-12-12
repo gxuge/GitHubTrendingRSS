@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:media="http://search.yahoo.com/mrss/">
+  <channel>
+    <title>GitHub Logos Daily Trending</title>
+    <description>Daily Trending of Logos in GitHub</description>
+    <pubDate>Sat, 12 Dec 2026 15:21:18 GMT</pubDate>
+    <link>http://mshibanami.github.io/GitHubTrendingRSS</link>
+    
+    <item>
+      <title>HierarchThurs/DYKiller</title>
+      <link>https://github.com/HierarchThurs/DYKiller</link>
+      <description>&lt;p style=&quot;color:#586069;&quot;&gt;&lt;em&gt;No description/README provided.&lt;/em&gt;&lt;/p&gt;</description>
+      
+      <media:content url="https://opengraph.githubassets.com/78a311d913c61e1f789314ed406b5796a6d3017e90a76ffd175dd087750a0792/HierarchThurs/DYKiller" medium="image" />
+      
+    </item>
+    
+    <item>
+      <title>Tonwalter888/YouMod</title>
+      <link>https://github.com/Tonwalter888/YouMod</link>
+      <description>&lt;p&gt;A YouTube tweak that try to make similar features from YTLite as much as possible.&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://opengraph.githubassets.com/6ed69813819c8594550ef976a5967ffc62d5b332dbbf5e54851c1bac743c3d86/Tonwalter888/YouMod" medium="image" />
+      
+    </item>
+    
+  </channel>
+</rss>

@@ -1,0 +1,82 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:media="http://search.yahoo.com/mrss/">
+  <channel>
+    <title>GitHub Cuda Daily Trending</title>
+    <description>Daily Trending of Cuda in GitHub</description>
+    <pubDate>Sat, 12 Dec 2026 15:17:19 GMT</pubDate>
+    <link>http://mshibanami.github.io/GitHubTrendingRSS</link>
+    
+    <item>
+      <title>flashinfer-ai/flashinfer</title>
+      <link>https://github.com/flashinfer-ai/flashinfer</link>
+      <description>&lt;p&gt;FlashInfer: Kernel Library for LLM Serving&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://opengraph.githubassets.com/81ec0045cfbece572c9712aff89e199d4abc53d994130eb22407166b47451e52/flashinfer-ai/flashinfer" medium="image" />
+      
+    </item>
+    
+    <item>
+      <title>deepseek-ai/DeepGEMM</title>
+      <link>https://github.com/deepseek-ai/DeepGEMM</link>
+      <description>&lt;p&gt;DeepGEMM: clean and efficient BLAS kernel library on GPU&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://opengraph.githubassets.com/91014f439901181dd14b7b58f851928d8eb7355a1e24fcabc01a90d5cd532148/deepseek-ai/DeepGEMM" medium="image" />
+      
+    </item>
+    
+    <item>
+      <title>karpathy/llm.c</title>
+      <link>https://github.com/karpathy/llm.c</link>
+      <description>&lt;p&gt;LLM training in simple, raw C/CUDA&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://opengraph.githubassets.com/9805bc984d40d8496875bfa777932cb2fc225c997e5d02b9a5bdb22c3c8e6f82/karpathy/llm.c" medium="image" />
+      
+    </item>
+    
+    <item>
+      <title>NVIDIA/cuvs</title>
+      <link>https://github.com/NVIDIA/cuvs</link>
+      <description>&lt;p&gt;cuVS - a library for vector search and clustering on the GPU&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://opengraph.githubassets.com/ce71a20abc70a7f8e2d9644b3a0d10c776a9def57602e31bbefd2551e50446b6/NVIDIA/cuvs" medium="image" />
+      
+    </item>
+    
+    <item>
+      <title>HenryNdubuaku/intelligent-systems-compendium</title>
+      <link>https://github.com/HenryNdubuaku/intelligent-systems-compendium</link>
+      <description>&lt;p&gt;Become a cracked researcher/engineer with this unconventional textbook covering maths, computing, cognition, ML and Neuro.&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://opengraph.githubassets.com/1eeb2280fc1762de67d33b9b448bcbd43ae5192eba520e9e20efefa35070b555/HenryNdubuaku/intelligent-systems-compendium" medium="image" />
+      
+    </item>
+    
+    <item>
+      <title>NVIDIA/cuCollections</title>
+      <link>https://github.com/NVIDIA/cuCollections</link>
+      <description>&lt;p style=&quot;color:#586069;&quot;&gt;&lt;em&gt;No description/README provided.&lt;/em&gt;&lt;/p&gt;</description>
+      
+      <media:content url="https://opengraph.githubassets.com/6f749dc3e869d258f64be0b14213176d2157b0dc0b0132dfd62a283ccfbd1422/NVIDIA/cuCollections" medium="image" />
+      
+    </item>
+    
+    <item>
+      <title>thu-ml/SageAttention</title>
+      <link>https://github.com/thu-ml/SageAttention</link>
+      <description>&lt;p&gt;[ICLR2025, ICML2025, NeurIPS2025 Spotlight] Quantized Attention achieves speedup of 2-5x compared to FlashAttention, without losing end-to-end metrics across language, image, and video models.&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://opengraph.githubassets.com/a2ade9293c61a9655b8c746ff51e7e45e09faf6817bce4a968f1320f36827ee9/thu-ml/SageAttention" medium="image" />
+      
+    </item>
+    
+    <item>
+      <title>deepseek-ai/DeepEP</title>
+      <link>https://github.com/deepseek-ai/DeepEP</link>
+      <description>&lt;p&gt;DeepEP: an efficient expert-parallel communication library&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://opengraph.githubassets.com/7131570b502b0f531146ac3ce6e622a152c043f68a867b6eefbe3127d0ae5453/deepseek-ai/DeepEP" medium="image" />
+      
+    </item>
+    
+  </channel>
+</rss>

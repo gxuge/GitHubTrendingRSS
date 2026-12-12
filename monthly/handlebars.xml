@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:media="http://search.yahoo.com/mrss/">
+  <channel>
+    <title>GitHub Handlebars Monthly Trending</title>
+    <description>Monthly Trending of Handlebars in GitHub</description>
+    <pubDate>Sat, 12 Dec 2026 15:40:12 GMT</pubDate>
+    <link>http://mshibanami.github.io/GitHubTrendingRSS</link>
+    
+    <item>
+      <title>elastic/integrations</title>
+      <link>https://github.com/elastic/integrations</link>
+      <description>&lt;p style=&quot;color:#586069;&quot;&gt;&lt;em&gt;No description/README provided.&lt;/em&gt;&lt;/p&gt;</description>
+      
+      <media:content url="https://opengraph.githubassets.com/83fa9bccf2089b016a7468f232d411b53fcd2397ec66fbeebc2cc306491ec36e/elastic/integrations" medium="image" />
+      
+    </item>
+    
+  </channel>
+</rss>

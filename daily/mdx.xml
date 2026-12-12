@@ -1,0 +1,190 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:media="http://search.yahoo.com/mrss/">
+  <channel>
+    <title>GitHub MDX Daily Trending</title>
+    <description>Daily Trending of MDX in GitHub</description>
+    <pubDate>Sat, 12 Dec 2026 15:21:41 GMT</pubDate>
+    <link>http://mshibanami.github.io/GitHubTrendingRSS</link>
+    
+    <item>
+      <title>huggingface/agents-course</title>
+      <link>https://github.com/huggingface/agents-course</link>
+      <description>&lt;p&gt;This repository contains the Hugging Face Agents Course.&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://opengraph.githubassets.com/388cc02f291e413fa7fd07b3a3791958a2cd93c901d3ffe787633c142a4a0c56/huggingface/agents-course" medium="image" />
+      
+    </item>
+    
+    <item>
+      <title>solana-foundation/solana-com</title>
+      <link>https://github.com/solana-foundation/solana-com</link>
+      <description>&lt;p&gt;The solana.com website.&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://opengraph.githubassets.com/20af9c8f7214974bc79099e5760ef8a98c216426cf62c0f345554a7300c59f71/solana-foundation/solana-com" medium="image" />
+      
+    </item>
+    
+    <item>
+      <title>cloudflare/cloudflare-docs</title>
+      <link>https://github.com/cloudflare/cloudflare-docs</link>
+      <description>&lt;p&gt;Cloudflare’s documentation&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://opengraph.githubassets.com/24a0d9ebb63847dbdeb2c8256026b1d94b16e1280905580e839386f53fbfee32/cloudflare/cloudflare-docs" medium="image" />
+      
+    </item>
+    
+    <item>
+      <title>react/react-native-website</title>
+      <link>https://github.com/react/react-native-website</link>
+      <description>&lt;p&gt;The React Native website and docs&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://opengraph.githubassets.com/1a5597bfb5dac50f461065598360f69abd6a14aa1887509ad78525def3e2a108/react/react-native-website" medium="image" />
+      
+    </item>
+    
+    <item>
+      <title>langchain-ai/docs</title>
+      <link>https://github.com/langchain-ai/docs</link>
+      <description>&lt;p&gt;Unified LangChain documentation.&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://repository-images.githubusercontent.com/984376616/7ee1d8a6-7fcf-43d3-8a08-15c27bb21f38" medium="image" />
+      
+    </item>
+    
+    <item>
+      <title>adongwanai/AgentGuide</title>
+      <link>https://github.com/adongwanai/AgentGuide</link>
+      <description>&lt;p&gt;AI Agent 开发指南 | Agent Harness | 上下文工程 | 高级 RAG | MCP | Agentic RL 强化学习 | LangGraph 实战 | 1.2 万+ 大模型面试题 | 算法岗 / 开发岗求职 | 转行大模型&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://opengraph.githubassets.com/ebfe667f741f5afad8f0cf6b4ad8ffc0cf3d2e9876e99a48ce16f096f65a8037/adongwanai/AgentGuide" medium="image" />
+      
+    </item>
+    
+    <item>
+      <title>dair-ai/Prompt-Engineering-Guide</title>
+      <link>https://github.com/dair-ai/Prompt-Engineering-Guide</link>
+      <description>&lt;p&gt;🐙 Guides, papers, lessons, notebooks and resources for prompt engineering, context engineering, RAG, and AI Agents.&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://opengraph.githubassets.com/75c084cf045cf77cc1cf89092db0feb50760615c8c16326edc85088f79de94f2/dair-ai/Prompt-Engineering-Guide" medium="image" />
+      
+    </item>
+    
+    <item>
+      <title>kufu/smarthr-design-system</title>
+      <link>https://github.com/kufu/smarthr-design-system</link>
+      <description>&lt;p style=&quot;color:#586069;&quot;&gt;&lt;em&gt;No description/README provided.&lt;/em&gt;&lt;/p&gt;</description>
+      
+      <media:content url="https://opengraph.githubassets.com/ef23e9824ef169ade1fab6fb9480e11adcacfdd7d2f7728008a49113b81f0fbc/kufu/smarthr-design-system" medium="image" />
+      
+    </item>
+    
+    <item>
+      <title>JSONbored/awesome-claude</title>
+      <link>https://github.com/JSONbored/awesome-claude</link>
+      <description>&lt;p&gt;HeyClaude is a curated registry and distribution surface for Claude and AI-workflow assets: agents, MCP servers, skills, commands, hooks, rules, guides, tools, jobs, Raycast feeds, static data exports, and an npm MCP package.&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://opengraph.githubassets.com/e01a34f17b202c9401c4ca46ecc0d50643198b9ff2997a96d5fa5d9b73cc1099/JSONbored/awesome-claude" medium="image" />
+      
+    </item>
+    
+    <item>
+      <title>kserve/website</title>
+      <link>https://github.com/kserve/website</link>
+      <description>&lt;p&gt;User documentation for KServe.&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://opengraph.githubassets.com/135b21dc4440a0f10a494c7e1e6aaf1e5afb54b1c645be3ab52bdf68d80e569b/kserve/website" medium="image" />
+      
+    </item>
+    
+    <item>
+      <title>webpack/webpack.js.org</title>
+      <link>https://github.com/webpack/webpack.js.org</link>
+      <description>&lt;p&gt;Repository for webpack documentation and more!&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://opengraph.githubassets.com/410dfa55412fb22158455497fccd996e089f63fe18f0ddf13fe4ecdcf90259fc/webpack/webpack.js.org" medium="image" />
+      
+    </item>
+    
+    <item>
+      <title>langgenius/dify-docs</title>
+      <link>https://github.com/langgenius/dify-docs</link>
+      <description>&lt;p style=&quot;color:#586069;&quot;&gt;&lt;em&gt;No description/README provided.&lt;/em&gt;&lt;/p&gt;</description>
+      
+      <media:content url="https://opengraph.githubassets.com/d3ce0596cad8f597a9849429c05551f10acc8b404f9e95e381f0e9a3c7174cbb/langgenius/dify-docs" medium="image" />
+      
+    </item>
+    
+    <item>
+      <title>withastro/docs</title>
+      <link>https://github.com/withastro/docs</link>
+      <description>&lt;p&gt;Astro documentation&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://opengraph.githubassets.com/ca17b456b517d4eec808424f2e1aaf0dacbdb7361674b2df958b7aedfe81d59e/withastro/docs" medium="image" />
+      
+    </item>
+    
+    <item>
+      <title>thedaviddias/Front-End-Checklist</title>
+      <link>https://github.com/thedaviddias/Front-End-Checklist</link>
+      <description>&lt;p&gt;🗂 The essential checklist for modern web development, for humans and AI agents&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://repository-images.githubusercontent.com/107111421/4435fa1a-41a1-443a-baf7-e79560bf82df" medium="image" />
+      
+    </item>
+    
+    <item>
+      <title>huggingface/course</title>
+      <link>https://github.com/huggingface/course</link>
+      <description>&lt;p&gt;The Hugging Face course on Transformers&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://opengraph.githubassets.com/759312e841fb4b8157e1a6f99b07ff7d627329db0dacf2518522a7457c35bebb/huggingface/course" medium="image" />
+      
+    </item>
+    
+    <item>
+      <title>wasp-lang/open-saas</title>
+      <link>https://github.com/wasp-lang/open-saas</link>
+      <description>&lt;p&gt;A 100% free modern JS SaaS boilerplate (React, NodeJS, Prisma). Full-featured: Auth (email, google, github, slack, MS), Email sending, Background jobs, Landing page, Payments (Stripe, Polar.sh), Shadcn UI, S3 file upload. AI-ready with tailored AGENTS.md, skills, and Claude Code plugin. One cmd deploy. Powered by Wasp full-stack framework.&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://repository-images.githubusercontent.com/726082384/cb0cc916-1ca4-4264-b497-3d2f7fb81ca8" medium="image" />
+      
+    </item>
+    
+    <item>
+      <title>microsoft/aspire.dev</title>
+      <link>https://github.com/microsoft/aspire.dev</link>
+      <description>&lt;p&gt;The official website for all things aspire.dev.&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://repository-images.githubusercontent.com/1085265207/d1d5c0b1-eba0-46d2-8760-b5d98e75f7ce" medium="image" />
+      
+    </item>
+    
+    <item>
+      <title>newrelic/docs-website</title>
+      <link>https://github.com/newrelic/docs-website</link>
+      <description>&lt;p&gt;Source code for @newrelic docs. We welcome pull requests and questions on our docs!&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://opengraph.githubassets.com/4e7aabd962c65e55917705437db6306185836c23b44bfe0c4d13a434ad14023d/newrelic/docs-website" medium="image" />
+      
+    </item>
+    
+    <item>
+      <title>expressjs/expressjs.com</title>
+      <link>https://github.com/expressjs/expressjs.com</link>
+      <description>&lt;p&gt;The Express.js Website&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://opengraph.githubassets.com/8d6912bf629c6f90213f535841f7fe9a5bf8bfef6dcd0f7f7321d604f96e6141/expressjs/expressjs.com" medium="image" />
+      
+    </item>
+    
+    <item>
+      <title>getsentry/sentry-docs</title>
+      <link>https://github.com/getsentry/sentry-docs</link>
+      <description>&lt;p&gt;Sentry&#39;s documentation (and tools to build it)&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://repository-images.githubusercontent.com/33837371/c61f338d-9916-4d30-801e-0a66b136b867" medium="image" />
+      
+    </item>
+    
+  </channel>
+</rss>

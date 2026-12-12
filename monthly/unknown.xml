@@ -1,0 +1,127 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:media="http://search.yahoo.com/mrss/">
+  <channel>
+    <title>GitHub Unknown languages Monthly Trending</title>
+    <description>Monthly Trending of Unknown languages in GitHub</description>
+    <pubDate>Sat, 12 Dec 2026 15:36:16 GMT</pubDate>
+    <link>http://mshibanami.github.io/GitHubTrendingRSS</link>
+    
+    <item>
+      <title>VoltAgent/awesome-design-md</title>
+      <link>https://github.com/VoltAgent/awesome-design-md</link>
+      <description>&lt;p&gt;A collection of DESIGN.md files analysis by popular brand design systems. Drop one into your project and let coding agents generate a matching UI.&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://opengraph.githubassets.com/5ed1ecd0fd2b3ed14eebc8062cba0e44b102759f3be99c9ca68aca1cbe02fd87/VoltAgent/awesome-design-md" medium="image" />
+      
+    </item>
+    
+    <item>
+      <title>LottieFiles/motion-design-skill</title>
+      <link>https://github.com/LottieFiles/motion-design-skill</link>
+      <description>&lt;p&gt;Universal motion design principles for AI agents — timing, easing, choreography, and Disney animation principles adapted for UI&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://opengraph.githubassets.com/16a50fa7039377e061686cbce3eb8ad8881b54e6d8fd6daa5dd07c3fc277f811/LottieFiles/motion-design-skill" medium="image" />
+      
+    </item>
+    
+    <item>
+      <title>octocat/Hello-World</title>
+      <link>https://github.com/octocat/Hello-World</link>
+      <description>&lt;p&gt;My first repository on GitHub!&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://opengraph.githubassets.com/b19fb3d41c780d8538db25656875c5323b033ab4fa6b28eae505efd8f57c7c04/octocat/Hello-World" medium="image" />
+      
+    </item>
+    
+    <item>
+      <title>greensock/gsap-skills</title>
+      <link>https://github.com/greensock/gsap-skills</link>
+      <description>&lt;p&gt;Official AI skills for GSAP. These skills teach AI coding agents how to correctly use GSAP (GreenSock Animation Platform), including best practices, common animation patterns, and plugin usage.&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://opengraph.githubassets.com/6b9d912c0884abfbea0f51361413f75174fab3c9e5985358c7581c0ab91fd3c1/greensock/gsap-skills" medium="image" />
+      
+    </item>
+    
+    <item>
+      <title>lukasz-madon/awesome-remote-job</title>
+      <link>https://github.com/lukasz-madon/awesome-remote-job</link>
+      <description>&lt;p&gt;A curated list of awesome remote jobs and resources. Inspired by https://github.com/vinta/awesome-python&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://opengraph.githubassets.com/5823094327ee52350ceb6fb0cf6bfda1fa1cd0380a991bb2f2b5c97103dac3a3/lukasz-madon/awesome-remote-job" medium="image" />
+      
+    </item>
+    
+    <item>
+      <title>togg53192-cmd/jailbreaks</title>
+      <link>https://github.com/togg53192-cmd/jailbreaks</link>
+      <description>&lt;p&gt;LIST OF ALL MY JAILBREAKS&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://opengraph.githubassets.com/e5951410cf5d6900747c3db454ab34ebe94482bc4ce4d94abcc2761255c115d8/togg53192-cmd/jailbreaks" medium="image" />
+      
+    </item>
+    
+    <item>
+      <title>ombharatiya/ai-system-design-guide</title>
+      <link>https://github.com/ombharatiya/ai-system-design-guide</link>
+      <description>&lt;p&gt;AI system design guide for engineers building production AI systems and evals.&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://opengraph.githubassets.com/f53af95516f058e396608eb0aad36839fcf4fb73b45540d6795bcede97e01ba0/ombharatiya/ai-system-design-guide" medium="image" />
+      
+    </item>
+    
+    <item>
+      <title>zhuyansen/awesome-claude-video-skills</title>
+      <link>https://github.com/zhuyansen/awesome-claude-video-skills</link>
+      <description>&lt;p&gt;Open-source skills and toolkits that let Claude Code, Codex and other coding agents make video. 180 repos by type, each security-graded. English / 中文.&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://opengraph.githubassets.com/4fbc565bdb8fc65e40e8a7d68c37d623ceef89f96b5f8744c3de1664d40bb794/zhuyansen/awesome-claude-video-skills" medium="image" />
+      
+    </item>
+    
+    <item>
+      <title>yogsec/Hacking-Tools</title>
+      <link>https://github.com/yogsec/Hacking-Tools</link>
+      <description>&lt;p&gt;A curated list of 900+ penetration testing and ethical hacking tools.&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://opengraph.githubassets.com/ecca0221755c75fb9c4a323f2dc0ad6da773df6926f4b154a601fadae76adea4/yogsec/Hacking-Tools" medium="image" />
+      
+    </item>
+    
+    <item>
+      <title>digitalinnovationone/dio-agent</title>
+      <link>https://github.com/digitalinnovationone/dio-agent</link>
+      <description>&lt;p&gt;Agente de IA criado pela DIO para apoiar seus estudos.&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://opengraph.githubassets.com/ac9e49cdd59344a6ac5d53d7e44613939cd290428364b446363b931326b324d1/digitalinnovationone/dio-agent" medium="image" />
+      
+    </item>
+    
+    <item>
+      <title>1c7/chinese-independent-developer</title>
+      <link>https://github.com/1c7/chinese-independent-developer</link>
+      <description>&lt;p&gt;👩🏿‍💻👨🏾‍💻👩🏼‍💻👨🏽‍💻👩🏻‍💻中国独立开发者项目列表 -- 分享大家都在做什么&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://opengraph.githubassets.com/42163fd1f2eff6c11d388450e7649d7f7c911102edb78f23d2850b71f50eeb60/1c7/chinese-independent-developer" medium="image" />
+      
+    </item>
+    
+    <item>
+      <title>punkpeye/awesome-mcp-servers</title>
+      <link>https://github.com/punkpeye/awesome-mcp-servers</link>
+      <description>&lt;p&gt;A collection of MCP servers.&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://opengraph.githubassets.com/873ce5bab59ca2c8c9abee7f4675adbb23c961dce44dd836d5f52721c9d932fb/punkpeye/awesome-mcp-servers" medium="image" />
+      
+    </item>
+    
+    <item>
+      <title>google-antigravity/antigravity-cli</title>
+      <link>https://github.com/google-antigravity/antigravity-cli</link>
+      <description>&lt;p&gt;Antigravity CLI brings the reasoning, execution, and orchestration capabilities of Antigravity agent harness directly into your terminal.&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://opengraph.githubassets.com/4189bd6b0b7856bf9349c2555d65eef13c95eebed16c183b5800c18b0cbee590/google-antigravity/antigravity-cli" medium="image" />
+      
+    </item>
+    
+  </channel>
+</rss>

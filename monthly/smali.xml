@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:media="http://search.yahoo.com/mrss/">
+  <channel>
+    <title>GitHub Smali Monthly Trending</title>
+    <description>Monthly Trending of Smali in GitHub</description>
+    <pubDate>Sat, 12 Dec 2026 15:45:36 GMT</pubDate>
+    <link>http://mshibanami.github.io/GitHubTrendingRSS</link>
+    
+    <item>
+      <title>dorofo/max-vibe</title>
+      <link>https://github.com/dorofo/max-vibe</link>
+      <description>&lt;p&gt;MaxVibe - модифицированная версия мессенджера MAX.&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://opengraph.githubassets.com/3f0e55266ad33d0b583e66cef456b36945fc1729678f8955a0820365e157824e/dorofo/max-vibe" medium="image" />
+      
+    </item>
+    
+    <item>
+      <title>LittleSurvival/copymanga-copy20</title>
+      <link>https://github.com/LittleSurvival/copymanga-copy20</link>
+      <description>&lt;p&gt;Mihon/Tachiyomi系列 拷貝漫畫等中文資源的書源 相關社群見readme&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://opengraph.githubassets.com/2222bf8fc6b2fde2eaa4beb610eede556629366856ac6db972802cbf15059557/LittleSurvival/copymanga-copy20" medium="image" />
+      
+    </item>
+    
+  </channel>
+</rss>

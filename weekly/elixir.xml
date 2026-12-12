@@ -1,0 +1,136 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:media="http://search.yahoo.com/mrss/">
+  <channel>
+    <title>GitHub Elixir Weekly Trending</title>
+    <description>Weekly Trending of Elixir in GitHub</description>
+    <pubDate>Sat, 12 Dec 2026 15:28:15 GMT</pubDate>
+    <link>http://mshibanami.github.io/GitHubTrendingRSS</link>
+    
+    <item>
+      <title>plausible/analytics</title>
+      <link>https://github.com/plausible/analytics</link>
+      <description>&lt;p&gt;Open source, privacy-first web analytics. Lightweight, cookie-free Google Analytics alternative. Self-hosted or cloud.&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://repository-images.githubusercontent.com/160427405/a69227b3-d3c7-4227-bc15-3dc8cade3def" medium="image" />
+      
+    </item>
+    
+    <item>
+      <title>elixir-lang/elixir</title>
+      <link>https://github.com/elixir-lang/elixir</link>
+      <description>&lt;p&gt;Simple from zero to scale&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://opengraph.githubassets.com/d54a89b7075f3c0117fccd90aa406c1fc9105e2989f8132949ff6126290d1945/elixir-lang/elixir" medium="image" />
+      
+    </item>
+    
+    <item>
+      <title>tuist/tuist</title>
+      <link>https://github.com/tuist/tuist</link>
+      <description>&lt;p&gt;Tuist builds infrastructure for faster, more reliable build and test workflows across developers, CI, and coding agents. Shared cache, tests, and insights that sit alongside your existing CI.&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://opengraph.githubassets.com/c11f42365ae89f5949f8199d1166753bc012d6fc582ae0b2f2966bc096698274/tuist/tuist" medium="image" />
+      
+    </item>
+    
+    <item>
+      <title>blockscout/blockscout</title>
+      <link>https://github.com/blockscout/blockscout</link>
+      <description>&lt;p&gt;Blockchain explorer for Ethereum based network and a tool for inspecting and analyzing EVM based blockchains.&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://repository-images.githubusercontent.com/117294980/0488e951-ebff-446f-8af0-a61c74c1dcfc" medium="image" />
+      
+    </item>
+    
+    <item>
+      <title>harmont-dev/hyper</title>
+      <link>https://github.com/harmont-dev/hyper</link>
+      <description>&lt;p&gt;Distributed Firecracker VM Orchestrator written in Elixir&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://opengraph.githubassets.com/ae8262d01234aa9857aefef0bec2e5d6afcba59a1867cafb162996fe8817f6ee/harmont-dev/hyper" medium="image" />
+      
+    </item>
+    
+    <item>
+      <title>phoenixframework/phoenix</title>
+      <link>https://github.com/phoenixframework/phoenix</link>
+      <description>&lt;p&gt;Peace of mind from prototype to production&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://opengraph.githubassets.com/331510907af5998fb303f0c02326eec3bdb24348ad842203fc2b96684bb15d60/phoenixframework/phoenix" medium="image" />
+      
+    </item>
+    
+    <item>
+      <title>oban-bg/oban</title>
+      <link>https://github.com/oban-bg/oban</link>
+      <description>&lt;p&gt;💎 Robust job processing in Elixir, backed by modern PostgreSQL, SQLite3, and MySQL&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://opengraph.githubassets.com/ddd8a8658819c2a81feb7cdb6c0bdd106a37fcd02a4c309ce4fead206cb5a829/oban-bg/oban" medium="image" />
+      
+    </item>
+    
+    <item>
+      <title>supabase/realtime</title>
+      <link>https://github.com/supabase/realtime</link>
+      <description>&lt;p&gt;Broadcast, Presence, and Postgres Changes via WebSockets&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://opengraph.githubassets.com/d84aa8780d0776e13db7b0d7e144136306eaefb25ca0a941c0f1b6d7c8683e4d/supabase/realtime" medium="image" />
+      
+    </item>
+    
+    <item>
+      <title>teslamate-org/teslamate</title>
+      <link>https://github.com/teslamate-org/teslamate</link>
+      <description>&lt;p&gt;A self-hosted data logger for your Tesla 🚘 [main maintainer=@JakobLichterfeld]&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://opengraph.githubassets.com/6cf3f1d883e15cfaf2532c9a1ea20dda2a0b300d9b416a505a49953874e7b5d2/teslamate-org/teslamate" medium="image" />
+      
+    </item>
+    
+    <item>
+      <title>open-telemetry/opentelemetry-erlang-contrib</title>
+      <link>https://github.com/open-telemetry/opentelemetry-erlang-contrib</link>
+      <description>&lt;p&gt;OpenTelemetry instrumentation for Erlang &amp; Elixir&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://opengraph.githubassets.com/38dab7e305bfb64bceef975ccf54ee6506836de99ce5aa011cbc62faa83eec5c/open-telemetry/opentelemetry-erlang-contrib" medium="image" />
+      
+    </item>
+    
+    <item>
+      <title>operately/operately</title>
+      <link>https://github.com/operately/operately</link>
+      <description>&lt;p&gt;Open source company operating system that brings goals, projects, and KPIs together—without chasing every update.&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://opengraph.githubassets.com/6e1f72625345bb1ba917c2c90f1bdf49b7fe4f06de9565314570895ddeb2481c/operately/operately" medium="image" />
+      
+    </item>
+    
+    <item>
+      <title>livebook-dev/livebook</title>
+      <link>https://github.com/livebook-dev/livebook</link>
+      <description>&lt;p&gt;Automate code &amp; data workflows with interactive Elixir notebooks&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://opengraph.githubassets.com/6bf4270f265a96c2b1bc3052150ca576387c46d84154958cafe1f65454c92231/livebook-dev/livebook" medium="image" />
+      
+    </item>
+    
+    <item>
+      <title>firezone/firezone</title>
+      <link>https://github.com/firezone/firezone</link>
+      <description>&lt;p&gt;Blazing-fast remote access&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://repository-images.githubusercontent.com/257787813/1bb07df7-3658-4e08-a9ee-779bf25db07c" medium="image" />
+      
+    </item>
+    
+    <item>
+      <title>phoenixframework/phoenix_live_view</title>
+      <link>https://github.com/phoenixframework/phoenix_live_view</link>
+      <description>&lt;p&gt;Rich, real-time user experiences with server-rendered HTML&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://opengraph.githubassets.com/9fb99274459a9d09aa070301f93544a92ed8bc8e0787435f6b37e02da4c37140/phoenixframework/phoenix_live_view" medium="image" />
+      
+    </item>
+    
+  </channel>
+</rss>

@@ -1,0 +1,109 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:media="http://search.yahoo.com/mrss/">
+  <channel>
+    <title>GitHub Astro Weekly Trending</title>
+    <description>Weekly Trending of Astro in GitHub</description>
+    <pubDate>Sat, 12 Dec 2026 15:26:10 GMT</pubDate>
+    <link>http://mshibanami.github.io/GitHubTrendingRSS</link>
+    
+    <item>
+      <title>arthelokyo/astrowind</title>
+      <link>https://github.com/arthelokyo/astrowind</link>
+      <description>&lt;p&gt;⭕️ AstroWind: A free template using Astro v7 and Tailwind CSS v4. Astro starter theme.&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://repository-images.githubusercontent.com/506862351/338e230e-b1d2-438d-94e0-1e1f2c624a60" medium="image" />
+      
+    </item>
+    
+    <item>
+      <title>Rvelamen/Awesome-AI-Tools</title>
+      <link>https://github.com/Rvelamen/Awesome-AI-Tools</link>
+      <description>&lt;p&gt;🚀 AI Tools Universe: 1000+ AI tools, 24 categories ✨ For developers | ✅ Standardized | 🔍 Searchable&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://opengraph.githubassets.com/929666091c9c0dc7c0b35907cb5d8e82762fba2dc7f7777f4ebf1215c5132259/Rvelamen/Awesome-AI-Tools" medium="image" />
+      
+    </item>
+    
+    <item>
+      <title>elie222/botdirectory.ai</title>
+      <link>https://github.com/elie222/botdirectory.ai</link>
+      <description>&lt;p&gt;Open-source directory of agent-bot prompts for Grok Bot, Rakazo, and any agent — botdirectory.ai&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://opengraph.githubassets.com/57defe728d21187cf164a5e71c471ec49be2d3778a3ee8e7f44a385034fbb00a/elie222/botdirectory.ai" medium="image" />
+      
+    </item>
+    
+    <item>
+      <title>planetabhi/riseofmachine</title>
+      <link>https://github.com/planetabhi/riseofmachine</link>
+      <description>&lt;p&gt;AI tools curated by autonomous AI agents for makers and SMBs&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://repository-images.githubusercontent.com/638940706/2a0ac8da-a922-43e4-b4bb-75b9e6c3799e" medium="image" />
+      
+    </item>
+    
+    <item>
+      <title>hilmanski/freeStuffDev</title>
+      <link>https://github.com/hilmanski/freeStuffDev</link>
+      <description>&lt;p&gt;Complete list of free stuff for developer&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://opengraph.githubassets.com/d984f648158bd25d85d90e847e5d9b46b2637fd408c574bc174dfac385876386/hilmanski/freeStuffDev" medium="image" />
+      
+    </item>
+    
+    <item>
+      <title>Mojang/bedrock-protocol-docs</title>
+      <link>https://github.com/Mojang/bedrock-protocol-docs</link>
+      <description>&lt;p&gt;Documentation of the Bedrock network protocol. Protocol is subject to change release over release.&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://opengraph.githubassets.com/7c569d7671c563c2bb5d1f5e1d838375bacae07392494cc6ffa858a8717d151e/Mojang/bedrock-protocol-docs" medium="image" />
+      
+    </item>
+    
+    <item>
+      <title>RiccardoBiosas/awesome-MLSecOps</title>
+      <link>https://github.com/RiccardoBiosas/awesome-MLSecOps</link>
+      <description>&lt;p&gt;A curated list of MLSecOps tools and resources for securing machine learning and AI systems - adversarial ML defense, LLM security, AI red teaming, model scanning, supply-chain protection, and MLOps pipeline security.&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://opengraph.githubassets.com/60d76c4f5ec51c13d9b50184f533090c94bd16f2c51b77a17b3b92fbda9f2e5c/RiccardoBiosas/awesome-MLSecOps" medium="image" />
+      
+    </item>
+    
+    <item>
+      <title>Agenta-AI/awesome-ai-agent-platforms</title>
+      <link>https://github.com/Agenta-AI/awesome-ai-agent-platforms</link>
+      <description>&lt;p&gt;A curated list of open-source AI agent platforms: AI coworkers and teammates, agent builders and frameworks, workflow automation platforms, browser agents, and coding agents, with licenses.&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://opengraph.githubassets.com/586dd8472f8d23643fcd068350b22cb80a49d13e322cf35e2852e1adfb194810/Agenta-AI/awesome-ai-agent-platforms" medium="image" />
+      
+    </item>
+    
+    <item>
+      <title>CuteLeaf/Firefly</title>
+      <link>https://github.com/CuteLeaf/Firefly</link>
+      <description>&lt;p&gt;🍀Firefly, fresh and aesthetic Astro blog theme template.&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://repository-images.githubusercontent.com/1074250582/e8d5b2c1-80f9-4e34-ba18-525563852ec3" medium="image" />
+      
+    </item>
+    
+    <item>
+      <title>saicaca/fuwari</title>
+      <link>https://github.com/saicaca/fuwari</link>
+      <description>&lt;p&gt;✨A static blog template built with Astro.&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://repository-images.githubusercontent.com/706723945/52d1f5a2-9f95-436c-a85f-dd94fe550afa" medium="image" />
+      
+    </item>
+    
+    <item>
+      <title>skills/agentic-workflows-that-read-the-room</title>
+      <link>https://github.com/skills/agentic-workflows-that-read-the-room</link>
+      <description>&lt;p&gt;This is a GitHub Skills exercise on how to get started with Agentic Workflows where we will create simple use case to show the power of an Agentic Workflow&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://opengraph.githubassets.com/d99cb8281acc0fa93000c52a2e14e641b0983fe27c33bf082434ebfaefc5670a/skills/agentic-workflows-that-read-the-room" medium="image" />
+      
+    </item>
+    
+  </channel>
+</rss>

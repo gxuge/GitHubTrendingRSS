@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:media="http://search.yahoo.com/mrss/">
+  <channel>
+    <title>GitHub Objective-C++ Weekly Trending</title>
+    <description>Weekly Trending of Objective-C++ in GitHub</description>
+    <pubDate>Sat, 12 Dec 2026 15:32:15 GMT</pubDate>
+    <link>http://mshibanami.github.io/GitHubTrendingRSS</link>
+    
+    <item>
+      <title>facebookarchive/AsyncDisplayKit</title>
+      <link>https://github.com/facebookarchive/AsyncDisplayKit</link>
+      <description>&lt;p&gt;Smooth asynchronous user interfaces for iOS apps.&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://opengraph.githubassets.com/c4d9e1b27ca35674388369bac24e07b614cd556b11b72f143ea6cc8999acc482/facebookarchive/AsyncDisplayKit" medium="image" />
+      
+    </item>
+    
+    <item>
+      <title>northpolesec/santa</title>
+      <link>https://github.com/northpolesec/santa</link>
+      <description>&lt;p&gt;A binary and file access authorization system for macOS.&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://repository-images.githubusercontent.com/865403475/ba87cb0d-43e1-4562-8185-65d9f10a6e41" medium="image" />
+      
+    </item>
+    
+  </channel>
+</rss>

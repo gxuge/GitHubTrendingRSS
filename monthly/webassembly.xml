@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:media="http://search.yahoo.com/mrss/">
+  <channel>
+    <title>GitHub WebAssembly Monthly Trending</title>
+    <description>Monthly Trending of WebAssembly in GitHub</description>
+    <pubDate>Sat, 12 Dec 2026 15:47:05 GMT</pubDate>
+    <link>http://mshibanami.github.io/GitHubTrendingRSS</link>
+    
+    <item>
+      <title>WebAssembly/binaryen</title>
+      <link>https://github.com/WebAssembly/binaryen</link>
+      <description>&lt;p&gt;Optimizer and compiler/toolchain library for WebAssembly&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://opengraph.githubassets.com/83e9d6980ccc8d0450da28f3607205719a57ad5ad887f46231ffa6b74af32ad1/WebAssembly/binaryen" medium="image" />
+      
+    </item>
+    
+  </channel>
+</rss>

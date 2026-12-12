@@ -1,0 +1,100 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:media="http://search.yahoo.com/mrss/">
+  <channel>
+    <title>GitHub Zig Daily Trending</title>
+    <description>Daily Trending of Zig in GitHub</description>
+    <pubDate>Sat, 12 Dec 2026 15:25:42 GMT</pubDate>
+    <link>http://mshibanami.github.io/GitHubTrendingRSS</link>
+    
+    <item>
+      <title>vercel-labs/fx</title>
+      <link>https://github.com/vercel-labs/fx</link>
+      <description>&lt;p&gt;Unix like coding agent&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://opengraph.githubassets.com/510633af0b6d0b708993efe18778f7b688ab3fd065015ae9bf3ff647cc75eb8b/vercel-labs/fx" medium="image" />
+      
+    </item>
+    
+    <item>
+      <title>lightpanda-io/browser</title>
+      <link>https://github.com/lightpanda-io/browser</link>
+      <description>&lt;p&gt;Lightpanda: the headless browser designed for AI and automation&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://opengraph.githubassets.com/1535239300fa285d426acb5ea042b3ec3e0b61ad19afdd099ba9350a9f26f819/lightpanda-io/browser" medium="image" />
+      
+    </item>
+    
+    <item>
+      <title>tigerbeetle/tigerbeetle</title>
+      <link>https://github.com/tigerbeetle/tigerbeetle</link>
+      <description>&lt;p&gt;The financial transactions database designed for mission critical safety and performance.&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://opengraph.githubassets.com/5219b243d21c359caaa3707a06b3c6c1eca5d0395e44a86c03c5b30819bf9bd7/tigerbeetle/tigerbeetle" medium="image" />
+      
+    </item>
+    
+    <item>
+      <title>roc-lang/roc</title>
+      <link>https://github.com/roc-lang/roc</link>
+      <description>&lt;p&gt;A fast, friendly, functional language.&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://opengraph.githubassets.com/09ff9c41fac1d69033f2ff7405c63cde0e951d130949f3993a64301f92f82fdf/roc-lang/roc" medium="image" />
+      
+    </item>
+    
+    <item>
+      <title>ghostty-org/ghostty</title>
+      <link>https://github.com/ghostty-org/ghostty</link>
+      <description>&lt;p&gt;👻 Ghostty is a fast, feature-rich, and cross-platform terminal emulator that uses platform-native UI and GPU acceleration.&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://opengraph.githubassets.com/d6b0accaa5752cbc8f2d8311a595ceaa6d91b98f98dfd28cab41cdc1e6b64eda/ghostty-org/ghostty" medium="image" />
+      
+    </item>
+    
+    <item>
+      <title>zigtools/zls</title>
+      <link>https://github.com/zigtools/zls</link>
+      <description>&lt;p&gt;A language server for Zig supporting developers with features like autocomplete and goto definition&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://opengraph.githubassets.com/2d6df28bec75249eeb4de10730e2abf445c89454d1483489d66b2a8dbf4c8adb/zigtools/zls" medium="image" />
+      
+    </item>
+    
+    <item>
+      <title>beamivalice/sushi</title>
+      <link>https://github.com/beamivalice/sushi</link>
+      <description>&lt;p&gt;Sushi engine runs very high quality quant model in Apple Silicon, using both STQ and EXL3 format with special tuning technology to achieve frontier sub 4 bits compression.&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://opengraph.githubassets.com/2ffb3c3258886892954ada34f1ad9ce6629f7a9e628c1c3e02bca8a4ece2b2f6/beamivalice/sushi" medium="image" />
+      
+    </item>
+    
+    <item>
+      <title>ashhart/TensorFold</title>
+      <link>https://github.com/ashhart/TensorFold</link>
+      <description>&lt;p&gt;LLM Inference Engine for Metal, CUDA and Vulkan.&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://opengraph.githubassets.com/e59052c73cea0a7ebf4b32db12d1bcd68d645d5afa996bded64db65f338284a6/ashhart/TensorFold" medium="image" />
+      
+    </item>
+    
+    <item>
+      <title>ddalcu/mlx-serve</title>
+      <link>https://github.com/ddalcu/mlx-serve</link>
+      <description>&lt;p&gt;Native LLM inference server for Apple Silicon. OpenAI + Anthropic API compatible. No Python. Zig backend, Swift frontend macOS app with chat, music, voice, video generation.&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://repository-images.githubusercontent.com/1159656889/bf240752-9cec-4348-881a-48ca74085bd0" medium="image" />
+      
+    </item>
+    
+    <item>
+      <title>judofyr/spice</title>
+      <link>https://github.com/judofyr/spice</link>
+      <description>&lt;p&gt;Fine-grained parallelism with sub-nanosecond overhead in Zig&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://opengraph.githubassets.com/b51f39790835267516c561805d3414ed448372c210b689417a42ba4db1641e88/judofyr/spice" medium="image" />
+      
+    </item>
+    
+  </channel>
+</rss>

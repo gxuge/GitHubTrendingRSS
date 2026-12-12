@@ -1,0 +1,100 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:media="http://search.yahoo.com/mrss/">
+  <channel>
+    <title>GitHub Batchfile Monthly Trending</title>
+    <description>Monthly Trending of Batchfile in GitHub</description>
+    <pubDate>Sat, 12 Dec 2026 15:37:02 GMT</pubDate>
+    <link>http://mshibanami.github.io/GitHubTrendingRSS</link>
+    
+    <item>
+      <title>pal1000/mesa-dist-win</title>
+      <link>https://github.com/pal1000/mesa-dist-win</link>
+      <description>&lt;p&gt;Pre-built Mesa3D drivers for Windows&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://opengraph.githubassets.com/aa4dfb2fcc4c987e01e22bb9fe8489a00ddf2e1d05d0919e3bfcce5f0a77e341/pal1000/mesa-dist-win" medium="image" />
+      
+    </item>
+    
+    <item>
+      <title>VirtualHotBar/HotPEToolBox</title>
+      <link>https://github.com/VirtualHotBar/HotPEToolBox</link>
+      <description>&lt;p&gt;一个纯净、强大、优雅的WinPE&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://opengraph.githubassets.com/c27fabbc11553406855d7ea31a522b4280e907624f8a8b63731eeaa117ca08b0/VirtualHotBar/HotPEToolBox" medium="image" />
+      
+    </item>
+    
+    <item>
+      <title>ionuttbara/windows-defender-remover</title>
+      <link>https://github.com/ionuttbara/windows-defender-remover</link>
+      <description>&lt;p&gt;A tool which is uses to remove Windows Defender in Windows 8.x, Windows 10 (every version) and Windows 11.&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://opengraph.githubassets.com/62f8741d137050bb16947f3b595d9c3ac6c9c3e6ec73b2ac664ae6d0fa638b97/ionuttbara/windows-defender-remover" medium="image" />
+      
+    </item>
+    
+    <item>
+      <title>RockBlack-VPN/ip-address</title>
+      <link>https://github.com/RockBlack-VPN/ip-address</link>
+      <description>&lt;p&gt;ip address - Youtube, Instagtam, Twitter, Netflix&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://opengraph.githubassets.com/c9bd3e52173fe6e58a901b20360529cad7ce78c7a04fbbbdea5ab249204c9889/RockBlack-VPN/ip-address" medium="image" />
+      
+    </item>
+    
+    <item>
+      <title>realpython/python-guide</title>
+      <link>https://github.com/realpython/python-guide</link>
+      <description>&lt;p&gt;Python best practices guidebook, written for humans.&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://opengraph.githubassets.com/f242b6701298dfbdcc55ffcd96f5716fc55d9ed689565f0516b2292f7d3a2fa4/realpython/python-guide" medium="image" />
+      
+    </item>
+    
+    <item>
+      <title>TeeKay87/HEN-Cheats-Collection</title>
+      <link>https://github.com/TeeKay87/HEN-Cheats-Collection</link>
+      <description>&lt;p&gt;The most complete cheats collection for the PS4 and PS5 with interactive cheats index&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://opengraph.githubassets.com/9bfddd2a197b7da2ed38339dc36cc0a6da2f6498ab5dfa8b40cf86d0a9e3ba0b/TeeKay87/HEN-Cheats-Collection" medium="image" />
+      
+    </item>
+    
+    <item>
+      <title>nodemcu/nodemcu-devkit</title>
+      <link>https://github.com/nodemcu/nodemcu-devkit</link>
+      <description>&lt;p&gt;A development kit for NodeMCU firmware&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://opengraph.githubassets.com/283ef0e57f2ca5b3dd6b303b504d1d8dfe2f7d5e9275a007698cf6583aef0ade/nodemcu/nodemcu-devkit" medium="image" />
+      
+    </item>
+    
+    <item>
+      <title>TheBeardofKnowledge/TBOK-Win11Optimizer</title>
+      <link>https://github.com/TheBeardofKnowledge/TBOK-Win11Optimizer</link>
+      <description>&lt;p&gt;Windows 11 Optimizer that&#39;s also safe for business use. This is how Windows 11 should work OOBE, not what we were given by Microsoft.&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://opengraph.githubassets.com/e06ed143c549951ce0986a4b604b240f9d345701ff1ff799b76dc6794b912b71/TheBeardofKnowledge/TBOK-Win11Optimizer" medium="image" />
+      
+    </item>
+    
+    <item>
+      <title>ShadowWhisperer/Remove-MS-Edge</title>
+      <link>https://github.com/ShadowWhisperer/Remove-MS-Edge</link>
+      <description>&lt;p&gt;Uninstall Microsoft Edge with a batch script.&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://opengraph.githubassets.com/5a4f67ce49927d842d9a79bd1f2af0fa2106cf97c139daa76678d32b7b8572a6/ShadowWhisperer/Remove-MS-Edge" medium="image" />
+      
+    </item>
+    
+    <item>
+      <title>niivu/resource-redirect-icon-themes</title>
+      <link>https://github.com/niivu/resource-redirect-icon-themes</link>
+      <description>&lt;p&gt;Icon themes for the Resource Redirect mod for Windhawk&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://opengraph.githubassets.com/95ecb97d656991c5e3f00499cb1978a0d04b109b486dae5aa463b38b317ec837/niivu/resource-redirect-icon-themes" medium="image" />
+      
+    </item>
+    
+  </channel>
+</rss>

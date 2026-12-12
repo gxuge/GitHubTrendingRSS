@@ -1,0 +1,136 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:media="http://search.yahoo.com/mrss/">
+  <channel>
+    <title>GitHub Lean Weekly Trending</title>
+    <description>Weekly Trending of Lean in GitHub</description>
+    <pubDate>Sat, 12 Dec 2026 15:31:09 GMT</pubDate>
+    <link>http://mshibanami.github.io/GitHubTrendingRSS</link>
+    
+    <item>
+      <title>facebookresearch/atlas-lean</title>
+      <link>https://github.com/facebookresearch/atlas-lean</link>
+      <description>&lt;p&gt;The Graph of all Maths, for Science and Engineering&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://opengraph.githubassets.com/f9a96442bd22c704be3aa647032fcb5ecf365d12a306a70cbbf394323088c9b7/facebookresearch/atlas-lean" medium="image" />
+      
+    </item>
+    
+    <item>
+      <title>leanprover/cslib</title>
+      <link>https://github.com/leanprover/cslib</link>
+      <description>&lt;p&gt;The Lean Computer Science Library (CSLib)&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://opengraph.githubassets.com/4f23c1d3fca694c78c76c8ea46f2899506473f7d3e1d8397052e188005655027/leanprover/cslib" medium="image" />
+      
+    </item>
+    
+    <item>
+      <title>leanprover/lean4</title>
+      <link>https://github.com/leanprover/lean4</link>
+      <description>&lt;p&gt;Lean 4 programming language and theorem prover&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://opengraph.githubassets.com/cc4132aa1da1b418c146566b128adc7e2c576acf26df1e52b2e1e00c01cec41b/leanprover/lean4" medium="image" />
+      
+    </item>
+    
+    <item>
+      <title>leanEthereum/leanVM</title>
+      <link>https://github.com/leanEthereum/leanVM</link>
+      <description>&lt;p&gt;Minimal zkVM for Ethereum.&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://opengraph.githubassets.com/9b5b817165ac826521ad9d89f0b5b59e765884c6b41c951922fb42ea96b80109/leanEthereum/leanVM" medium="image" />
+      
+    </item>
+    
+    <item>
+      <title>anthropics/formal-math</title>
+      <link>https://github.com/anthropics/formal-math</link>
+      <description>&lt;p style=&quot;color:#586069;&quot;&gt;&lt;em&gt;No description/README provided.&lt;/em&gt;&lt;/p&gt;</description>
+      
+      <media:content url="https://opengraph.githubassets.com/77a578314409dfce8fd5ecb04d3a9f0ad5a957c4924e4ab0e13b853ea4036740/anthropics/formal-math" medium="image" />
+      
+    </item>
+    
+    <item>
+      <title>leanprover-community/mathlib4</title>
+      <link>https://github.com/leanprover-community/mathlib4</link>
+      <description>&lt;p&gt;The math library of Lean 4&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://opengraph.githubassets.com/4417867b4404382800f323c288bb640c663076e889905880f600a16f16072317/leanprover-community/mathlib4" medium="image" />
+      
+    </item>
+    
+    <item>
+      <title>leanprover-community/physlib</title>
+      <link>https://github.com/leanprover-community/physlib</link>
+      <description>&lt;p&gt;A project to digitalise results from physics into Lean.&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://opengraph.githubassets.com/e450b7e9c747c7c4b7e0e6ad1e83612e739ac1f384d1cb85331d149215baf1e5/leanprover-community/physlib" medium="image" />
+      
+    </item>
+    
+    <item>
+      <title>google-deepmind/formal-conjectures</title>
+      <link>https://github.com/google-deepmind/formal-conjectures</link>
+      <description>&lt;p&gt;A collection of formalized statements of conjectures in Lean.&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://opengraph.githubassets.com/dd103464b9dd1b485a9a27811a8a407ab827c11730eb0f4518e59c6edee274c6/google-deepmind/formal-conjectures" medium="image" />
+      
+    </item>
+    
+    <item>
+      <title>Verified-zkEVM/VCVio</title>
+      <link>https://github.com/Verified-zkEVM/VCVio</link>
+      <description>&lt;p&gt;A Lean library for machine-checked cryptographic proofs.&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://opengraph.githubassets.com/ae14e6737a69339ce1774a9c60b553ae562bbf07e0a77ff9160b831fd6810d77/Verified-zkEVM/VCVio" medium="image" />
+      
+    </item>
+    
+    <item>
+      <title>josevalim/lynx</title>
+      <link>https://github.com/josevalim/lynx</link>
+      <description>&lt;p&gt;Formally verify Erlang/Elixir programs through embedded LEAN proofs&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://opengraph.githubassets.com/9f6000052c607a5fb8ae1af789f05b713fa40e6b6645c9f723febfa51876d159/josevalim/lynx" medium="image" />
+      
+    </item>
+    
+    <item>
+      <title>Verified-zkEVM/PolyFun</title>
+      <link>https://github.com/Verified-zkEVM/PolyFun</link>
+      <description>&lt;p&gt;Lean 4 library for polynomial functors, interaction trees, and frameworks for modeling interactive and effectful protocols&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://opengraph.githubassets.com/609f763455f181360a8105e6e75ca3d47df5586748eeec29565c93d7ce3699c0/Verified-zkEVM/PolyFun" medium="image" />
+      
+    </item>
+    
+    <item>
+      <title>ethereum/EthLib</title>
+      <link>https://github.com/ethereum/EthLib</link>
+      <description>&lt;p&gt;Formally verified Ethereum primitives, written in Lean.&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://opengraph.githubassets.com/600662fabc34fd2ae5a0705f0427cc9dd73c99165486878b5f6f6f2d1f652efd/ethereum/EthLib" medium="image" />
+      
+    </item>
+    
+    <item>
+      <title>leanprover-community/mathlib3</title>
+      <link>https://github.com/leanprover-community/mathlib3</link>
+      <description>&lt;p&gt;Lean 3&#39;s obsolete mathematical components library: please use mathlib4&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://opengraph.githubassets.com/482661a4d3b337c157fa5cab2a130b4893b4aa850986326742584d7c6a573d64/leanprover-community/mathlib3" medium="image" />
+      
+    </item>
+    
+    <item>
+      <title>Th0rgal/orb</title>
+      <link>https://github.com/Th0rgal/orb</link>
+      <description>&lt;p&gt;All your AI providers, machines, and agent harnesses in one place. Free &amp; native&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://opengraph.githubassets.com/7a1574d59809a237eda1fc88311d72958f26e132c1ab2605efd9d9648a959864/Th0rgal/orb" medium="image" />
+      
+    </item>
+    
+  </channel>
+</rss>

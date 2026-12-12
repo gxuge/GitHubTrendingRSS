@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:media="http://search.yahoo.com/mrss/">
+  <channel>
+    <title>GitHub Jsonnet Monthly Trending</title>
+    <description>Monthly Trending of Jsonnet in GitHub</description>
+    <pubDate>Sat, 12 Dec 2026 15:41:26 GMT</pubDate>
+    <link>http://mshibanami.github.io/GitHubTrendingRSS</link>
+    
+    <item>
+      <title>argoproj/argocd-example-apps</title>
+      <link>https://github.com/argoproj/argocd-example-apps</link>
+      <description>&lt;p&gt;Example Apps to Demonstrate Argo CD&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://opengraph.githubassets.com/6f9696ef2acbf3b7470aca0abfa3cf247b9e4d36287bcf1b25aebadf6d682c3e/argoproj/argocd-example-apps" medium="image" />
+      
+    </item>
+    
+    <item>
+      <title>kubernetes-sigs/kubernetes-mixin</title>
+      <link>https://github.com/kubernetes-sigs/kubernetes-mixin</link>
+      <description>&lt;p&gt;A set of Grafana dashboards and Prometheus alerts for Kubernetes.&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://opengraph.githubassets.com/83076ba0669d71f1b0fb028dfa8c918bd791ce37591571827864f7b6a530956e/kubernetes-sigs/kubernetes-mixin" medium="image" />
+      
+    </item>
+    
+    <item>
+      <title>google/jsonnet</title>
+      <link>https://github.com/google/jsonnet</link>
+      <description>&lt;p&gt;Jsonnet - The data templating language&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://opengraph.githubassets.com/4fe73e8e19e4188b65ad4adf6da1330e5fd873e5ab6fb274f47d2d8e23cd8581/google/jsonnet" medium="image" />
+      
+    </item>
+    
+  </channel>
+</rss>

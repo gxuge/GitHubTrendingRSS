@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:media="http://search.yahoo.com/mrss/">
+  <channel>
+    <title>GitHub EmberScript Daily Trending</title>
+    <description>Daily Trending of EmberScript in GitHub</description>
+    <pubDate>Sat, 12 Dec 2026 15:18:19 GMT</pubDate>
+    <link>http://mshibanami.github.io/GitHubTrendingRSS</link>
+    
+    <item>
+      <title>dronecan/dronecan_dsdlc</title>
+      <link>https://github.com/dronecan/dronecan_dsdlc</link>
+      <description>&lt;p style=&quot;color:#586069;&quot;&gt;&lt;em&gt;No description/README provided.&lt;/em&gt;&lt;/p&gt;</description>
+      
+      <media:content url="https://opengraph.githubassets.com/9dd9e53ad7e2d9789c74fc85f4eeeea59d425db4d54006085d971d704ff52e0b/dronecan/dronecan_dsdlc" medium="image" />
+      
+    </item>
+    
+  </channel>
+</rss>

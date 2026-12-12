@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:media="http://search.yahoo.com/mrss/">
+  <channel>
+    <title>GitHub EJS Monthly Trending</title>
+    <description>Monthly Trending of EJS in GitHub</description>
+    <pubDate>Sat, 12 Dec 2026 15:38:58 GMT</pubDate>
+    <link>http://mshibanami.github.io/GitHubTrendingRSS</link>
+    
+    <item>
+      <title>github/haikus-for-codespaces</title>
+      <link>https://github.com/github/haikus-for-codespaces</link>
+      <description>&lt;p style=&quot;color:#586069;&quot;&gt;&lt;em&gt;No description/README provided.&lt;/em&gt;&lt;/p&gt;</description>
+      
+      <media:content url="https://opengraph.githubassets.com/49da4f06ae34acdcccc91376e46c87c6b1584ce8dcb4eabba6f2a63fa5c141ac/github/haikus-for-codespaces" medium="image" />
+      
+    </item>
+    
+    <item>
+      <title>Fechin/reference</title>
+      <link>https://github.com/Fechin/reference</link>
+      <description>&lt;p&gt;⭕ Share quick reference cheat sheet for developers.&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://repository-images.githubusercontent.com/322855089/abeede87-dd82-46f0-9d4b-003e91514bf7" medium="image" />
+      
+    </item>
+    
+    <item>
+      <title>LondheShubham153/node-todo-cicd</title>
+      <link>https://github.com/LondheShubham153/node-todo-cicd</link>
+      <description>&lt;p style=&quot;color:#586069;&quot;&gt;&lt;em&gt;No description/README provided.&lt;/em&gt;&lt;/p&gt;</description>
+      
+      <media:content url="https://opengraph.githubassets.com/a3199c43008e2cc7174d145ba0f4efc2ab512d3f46230b63c4e1c65c48fb5883/LondheShubham153/node-todo-cicd" medium="image" />
+      
+    </item>
+    
+  </channel>
+</rss>

@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:media="http://search.yahoo.com/mrss/">
+  <channel>
+    <title>GitHub Verilog Monthly Trending</title>
+    <description>Monthly Trending of Verilog in GitHub</description>
+    <pubDate>Sat, 12 Dec 2026 15:46:57 GMT</pubDate>
+    <link>http://mshibanami.github.io/GitHubTrendingRSS</link>
+    
+    <item>
+      <title>MiSTle-Dev/NanoMig</title>
+      <link>https://github.com/MiSTle-Dev/NanoMig</link>
+      <description>&lt;p&gt;Amiga Minimig ported to the Tang Nano 20k FPGA&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://opengraph.githubassets.com/df98af83d6c0d8647fe7e96cf8fe5bc7f803a1da5dd820cd3f82370e588ea633/MiSTle-Dev/NanoMig" medium="image" />
+      
+    </item>
+    
+    <item>
+      <title>The-OpenROAD-Project/OpenROAD-flow-scripts</title>
+      <link>https://github.com/The-OpenROAD-Project/OpenROAD-flow-scripts</link>
+      <description>&lt;p&gt;OpenROAD&#39;s scripts implementing an RTL-to-GDS Flow. Documentation at https://openroad-flow-scripts.readthedocs.io/en/latest/&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://opengraph.githubassets.com/6c4fe53d7db10431bb7d8a077941ca250e5c48baa4b30cbad09994b1b8899379/The-OpenROAD-Project/OpenROAD-flow-scripts" medium="image" />
+      
+    </item>
+    
+    <item>
+      <title>The-OpenROAD-Project/OpenROAD</title>
+      <link>https://github.com/The-OpenROAD-Project/OpenROAD</link>
+      <description>&lt;p&gt;OpenROAD&#39;s unified application implementing an RTL-to-GDS Flow. Documentation at https://openroad.readthedocs.io/en/latest/&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://opengraph.githubassets.com/09754e1690f5bcc3789b0d6ffbf79eb6ceb0095b60c9517252b3c32c61708223/The-OpenROAD-Project/OpenROAD" medium="image" />
+      
+    </item>
+    
+    <item>
+      <title>steveicarus/iverilog</title>
+      <link>https://github.com/steveicarus/iverilog</link>
+      <description>&lt;p&gt;Icarus Verilog&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://opengraph.githubassets.com/dbd3d5f3d1f4c1b7d0e5fb1159340f90c7063c5e9d36755ba5e7266513f17be1/steveicarus/iverilog" medium="image" />
+      
+    </item>
+    
+    <item>
+      <title>TinyTapeout/ttsky-verilog-template</title>
+      <link>https://github.com/TinyTapeout/ttsky-verilog-template</link>
+      <description>&lt;p&gt;Submission template for Tiny Tapeout SKY130 (ChipFoundry) shuttles - Verilog HDL Projects&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://repository-images.githubusercontent.com/1009767665/b312bb45-646d-47c5-9b2f-e961661205ce" medium="image" />
+      
+    </item>
+    
+    <item>
+      <title>YosysHQ/picorv32</title>
+      <link>https://github.com/YosysHQ/picorv32</link>
+      <description>&lt;p&gt;PicoRV32 - A Size-Optimized RISC-V CPU&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://opengraph.githubassets.com/9b5b150630abb64fcf92feb684d9a95ec264d2d9e25eb81ddc5cf9a54834a5c4/YosysHQ/picorv32" medium="image" />
+      
+    </item>
+    
+  </channel>
+</rss>

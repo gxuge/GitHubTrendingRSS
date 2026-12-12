@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:media="http://search.yahoo.com/mrss/">
+  <channel>
+    <title>GitHub Blade Daily Trending</title>
+    <description>Daily Trending of Blade in GitHub</description>
+    <pubDate>Sat, 12 Dec 2026 15:16:17 GMT</pubDate>
+    <link>http://mshibanami.github.io/GitHubTrendingRSS</link>
+    
+    <item>
+      <title>grocy/grocy</title>
+      <link>https://github.com/grocy/grocy</link>
+      <description>&lt;p&gt;ERP Beyond Your Fridge - Grocy is a web-based self-hosted groceries &amp; household management solution for your home&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://opengraph.githubassets.com/f9f8c62179266812a7178a72b3a19d4d68188f52eb88f4a98a4bc3f23178bd01/grocy/grocy" medium="image" />
+      
+    </item>
+    
+  </channel>
+</rss>

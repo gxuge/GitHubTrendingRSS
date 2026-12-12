@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:media="http://search.yahoo.com/mrss/">
+  <channel>
+    <title>GitHub 1C Enterprise Weekly Trending</title>
+    <description>Weekly Trending of 1C Enterprise in GitHub</description>
+    <pubDate>Sat, 12 Dec 2026 15:25:45 GMT</pubDate>
+    <link>http://mshibanami.github.io/GitHubTrendingRSS</link>
+    
+    <item>
+      <title>Pr-Mex/vanessa-automation</title>
+      <link>https://github.com/Pr-Mex/vanessa-automation</link>
+      <description>&lt;p&gt;BDD в 1С&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://opengraph.githubassets.com/a1a7199e07c59f2ec20492a2605216d2f6bf03598b23dc028f7c47a95db3899b/Pr-Mex/vanessa-automation" medium="image" />
+      
+    </item>
+    
+  </channel>
+</rss>

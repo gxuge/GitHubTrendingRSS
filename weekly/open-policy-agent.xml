@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:media="http://search.yahoo.com/mrss/">
+  <channel>
+    <title>GitHub Open Policy Agent Weekly Trending</title>
+    <description>Weekly Trending of Open Policy Agent in GitHub</description>
+    <pubDate>Sat, 12 Dec 2026 15:32:23 GMT</pubDate>
+    <link>http://mshibanami.github.io/GitHubTrendingRSS</link>
+    
+    <item>
+      <title>Azure/azure-policy</title>
+      <link>https://github.com/Azure/azure-policy</link>
+      <description>&lt;p&gt;Repository for Azure Resource Policy built-in definitions and samples&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://opengraph.githubassets.com/5a05a3c1524783b4c127e89f221e5f9c705946fb599801d34c1f301bd6d3088e/Azure/azure-policy" medium="image" />
+      
+    </item>
+    
+    <item>
+      <title>Checkmarx/kics</title>
+      <link>https://github.com/Checkmarx/kics</link>
+      <description>&lt;p&gt;Find security vulnerabilities, compliance issues, and infrastructure misconfigurations early in the development cycle of your infrastructure-as-code with KICS by Checkmarx.&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://opengraph.githubassets.com/aa9edc58937185d9f87a47c282f2f5d5d5eded4f2788727e238b7b9721f83197/Checkmarx/kics" medium="image" />
+      
+    </item>
+    
+    <item>
+      <title>aquasecurity/trivy-checks</title>
+      <link>https://github.com/aquasecurity/trivy-checks</link>
+      <description>&lt;p style=&quot;color:#586069;&quot;&gt;&lt;em&gt;No description/README provided.&lt;/em&gt;&lt;/p&gt;</description>
+      
+      <media:content url="https://avatars.githubusercontent.com/u/12783832?s=400&v=4" medium="image" />
+      
+    </item>
+    
+    <item>
+      <title>conforma/policy</title>
+      <link>https://github.com/conforma/policy</link>
+      <description>&lt;p&gt;OPA/Rego policies for use with Conforma&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://opengraph.githubassets.com/4ddfa9849e29a4edff471bbfd119d814750241b02915d8644668f1235ef1413e/conforma/policy" medium="image" />
+      
+    </item>
+    
+  </channel>
+</rss>

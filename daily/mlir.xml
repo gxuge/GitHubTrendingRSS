@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:media="http://search.yahoo.com/mrss/">
+  <channel>
+    <title>GitHub MLIR Daily Trending</title>
+    <description>Daily Trending of MLIR in GitHub</description>
+    <pubDate>Sat, 12 Dec 2026 15:21:49 GMT</pubDate>
+    <link>http://mshibanami.github.io/GitHubTrendingRSS</link>
+    
+    <item>
+      <title>triton-lang/triton-ascend</title>
+      <link>https://github.com/triton-lang/triton-ascend</link>
+      <description>&lt;p&gt;Triton language and compiler for Huawei Ascend NPU&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://opengraph.githubassets.com/b802bcf089d907a7d974318f205c64d687e85a2e601cc15c8a942c9bed0f90ab/triton-lang/triton-ascend" medium="image" />
+      
+    </item>
+    
+    <item>
+      <title>intel/intel-xpu-backend-for-triton</title>
+      <link>https://github.com/intel/intel-xpu-backend-for-triton</link>
+      <description>&lt;p&gt;OpenAI Triton backend for Intel® GPUs&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://opengraph.githubassets.com/79e20be541345ad95be55d259e67d3327d083be2966179c7e65794bb40fd542f/intel/intel-xpu-backend-for-triton" medium="image" />
+      
+    </item>
+    
+    <item>
+      <title>triton-lang/triton</title>
+      <link>https://github.com/triton-lang/triton</link>
+      <description>&lt;p&gt;Development repository for the Triton language and compiler&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://opengraph.githubassets.com/27159f686afa3e981e4ca32b9e3b946e4d7c5941f363682d7ff56db1858534f1/triton-lang/triton" medium="image" />
+      
+    </item>
+    
+  </channel>
+</rss>

@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:media="http://search.yahoo.com/mrss/">
+  <channel>
+    <title>GitHub Nunjucks Daily Trending</title>
+    <description>Daily Trending of Nunjucks in GitHub</description>
+    <pubDate>Sat, 12 Dec 2026 15:22:08 GMT</pubDate>
+    <link>http://mshibanami.github.io/GitHubTrendingRSS</link>
+    
+    <item>
+      <title>a11yproject/a11yproject.com</title>
+      <link>https://github.com/a11yproject/a11yproject.com</link>
+      <description>&lt;p&gt;The A11Y Project is a community-driven effort to make digital accessibility easier.&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://repository-images.githubusercontent.com/7548246/a4117480-c495-11ea-82f0-e7a53b3869ed" medium="image" />
+      
+    </item>
+    
+    <item>
+      <title>alphagov/govuk-design-system</title>
+      <link>https://github.com/alphagov/govuk-design-system</link>
+      <description>&lt;p&gt;One place for service teams to find styles, components and patterns for designing government services.&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://opengraph.githubassets.com/b63acf0718be5f6ed96a51c75d8c2d8f2de05bda389b0495c0f844d8a50cf311/alphagov/govuk-design-system" medium="image" />
+      
+    </item>
+    
+  </channel>
+</rss>

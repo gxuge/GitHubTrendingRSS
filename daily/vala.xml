@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:media="http://search.yahoo.com/mrss/">
+  <channel>
+    <title>GitHub Vala Daily Trending</title>
+    <description>Daily Trending of Vala in GitHub</description>
+    <pubDate>Sat, 12 Dec 2026 15:25:15 GMT</pubDate>
+    <link>http://mshibanami.github.io/GitHubTrendingRSS</link>
+    
+    <item>
+      <title>kem-a/AppManager</title>
+      <link>https://github.com/kem-a/AppManager</link>
+      <description>&lt;p&gt;MacOS style AppImage installer and management application for Linux&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://opengraph.githubassets.com/8014e13cfb1d2cce3faeee060e9e2f5f74c3b471abc31a7a5c0fdf3c56e6d27c/kem-a/AppManager" medium="image" />
+      
+    </item>
+    
+  </channel>
+</rss>

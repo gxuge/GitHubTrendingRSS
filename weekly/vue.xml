@@ -1,0 +1,172 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:media="http://search.yahoo.com/mrss/">
+  <channel>
+    <title>GitHub Vue Weekly Trending</title>
+    <description>Weekly Trending of Vue in GitHub</description>
+    <pubDate>Sat, 12 Dec 2026 15:35:52 GMT</pubDate>
+    <link>http://mshibanami.github.io/GitHubTrendingRSS</link>
+    
+    <item>
+      <title>lissy93/dashy</title>
+      <link>https://github.com/lissy93/dashy</link>
+      <description>&lt;p&gt;🚀 A self-hostable personal dashboard built for you. Includes status-checking, widgets, themes, icon packs, a UI editor and tons more!&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://repository-images.githubusercontent.com/343078060/82f850a2-b1af-4e9f-9245-c92700d74856" medium="image" />
+      
+    </item>
+    
+    <item>
+      <title>inovector/mixpost</title>
+      <link>https://github.com/inovector/mixpost</link>
+      <description>&lt;p&gt;📅 Schedule, 📢 publish, and ⚡ manage your social media content on your server. No subscriptions, no limits. (Buffer alternative)&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://opengraph.githubassets.com/a65487f412884f6bc648dee3c11d690c80c35d46926ec85aeb9110d9a7acd70b/inovector/mixpost" medium="image" />
+      
+    </item>
+    
+    <item>
+      <title>FreeTubeApp/FreeTube</title>
+      <link>https://github.com/FreeTubeApp/FreeTube</link>
+      <description>&lt;p&gt;An Open Source YouTube app for privacy&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://opengraph.githubassets.com/3954db409f057af61e3dfdf710186f4a2f6705a09201a020466bce2e00714469/FreeTubeApp/FreeTube" medium="image" />
+      
+    </item>
+    
+    <item>
+      <title>docmirror/dev-sidecar</title>
+      <link>https://github.com/docmirror/dev-sidecar</link>
+      <description>&lt;p&gt;开发者边车，github打不开，github加速，git clone加速，git release下载加速，stackoverflow加速&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://opengraph.githubassets.com/2c0de6adc6ba09c699cd706ee655aa001e50df546539bd7684108804522c7041/docmirror/dev-sidecar" medium="image" />
+      
+    </item>
+    
+    <item>
+      <title>RikkaApps/websites</title>
+      <link>https://github.com/RikkaApps/websites</link>
+      <description>&lt;p&gt;Websites for Rikka apps.&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://opengraph.githubassets.com/1f5062b77e175484750b7eb7b4139647683ca69beb67e7d0e9721ecb6f46f9db/RikkaApps/websites" medium="image" />
+      
+    </item>
+    
+    <item>
+      <title>DependencyTrack/frontend</title>
+      <link>https://github.com/DependencyTrack/frontend</link>
+      <description>&lt;p&gt;Frontend UI for Dependency-Track&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://opengraph.githubassets.com/a1b5ea7d63247f05840cf33a0969d47a68b331b57914bd80c1b39ee1f959f58d/DependencyTrack/frontend" medium="image" />
+      
+    </item>
+    
+    <item>
+      <title>wu529778790/panhub.shenzjd.com</title>
+      <link>https://github.com/wu529778790/panhub.shenzjd.com</link>
+      <description>&lt;p&gt;PanHub 网盘聚合搜索 · Netdisk Search Aggregator。一个搜索框聚合夸克/阿里云盘/百度/115/迅雷等网盘资源，多源聚合去重、智能排序、插件熔断隔离。零数据库轻量部署，支持 Docker / Vercel / Cloudflare。Aggregate netdisk links into one search.&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://opengraph.githubassets.com/3d66a787e4112aab211400b760b311cbbcb3d602f08e164dc1503a943aab8ba1/wu529778790/panhub.shenzjd.com" medium="image" />
+      
+    </item>
+    
+    <item>
+      <title>advplyr/audiobookshelf-app</title>
+      <link>https://github.com/advplyr/audiobookshelf-app</link>
+      <description>&lt;p&gt;Mobile application for Audiobookshelf&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://opengraph.githubassets.com/fc51db317732e72aa461861dab9598770cc559121bd0d1e1cd8d7afa88d51d9e/advplyr/audiobookshelf-app" medium="image" />
+      
+    </item>
+    
+    <item>
+      <title>hslr-s/sun-panel</title>
+      <link>https://github.com/hslr-s/sun-panel</link>
+      <description>&lt;p&gt;A server, NAS navigation panel, Homepage, browser homepage. | 一个服务器、NAS导航面板、Homepage、浏览器首页。&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://repository-images.githubusercontent.com/716412370/26cba831-a7a1-43d9-ac93-8ae279104cad" medium="image" />
+      
+    </item>
+    
+    <item>
+      <title>Hunlongyu/ZY-Player</title>
+      <link>https://github.com/Hunlongyu/ZY-Player</link>
+      <description>&lt;p&gt;▶️ 跨平台桌面端视频资源播放器.简洁无广告.免费高颜值. 🎞&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://repository-images.githubusercontent.com/224362151/e993c980-125c-11eb-9ac1-0e2e8773407d" medium="image" />
+      
+    </item>
+    
+    <item>
+      <title>CorentinTh/it-tools</title>
+      <link>https://github.com/CorentinTh/it-tools</link>
+      <description>&lt;p&gt;Collection of handy online tools for developers, with great UX.&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://opengraph.githubassets.com/65970ae770fcb53bb3196cf0d858092deea8401c45b69bbb613d7eeb98b88495/CorentinTh/it-tools" medium="image" />
+      
+    </item>
+    
+    <item>
+      <title>DavidHDev/vue-bits</title>
+      <link>https://github.com/DavidHDev/vue-bits</link>
+      <description>&lt;p&gt;An open source collection of animated, interactive &amp; fully customizable Vue components for building stunning, memorable websites.&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://opengraph.githubassets.com/e1c6dbd9e1e1f16bf9af2c72b55d0d0e1ca8569f1903b2b7f345f70621be7d24/DavidHDev/vue-bits" medium="image" />
+      
+    </item>
+    
+    <item>
+      <title>tranxuanthang/lrcget</title>
+      <link>https://github.com/tranxuanthang/lrcget</link>
+      <description>&lt;p&gt;Utility for mass-downloading LRC synced lyrics for your offline music library.&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://opengraph.githubassets.com/c840a57b2c21a082d0cf5d48e20960b3ea17d9058894617c363ef679f0b81ca8/tranxuanthang/lrcget" medium="image" />
+      
+    </item>
+    
+    <item>
+      <title>cfw-guide/ios.cfw.guide</title>
+      <link>https://github.com/cfw-guide/ios.cfw.guide</link>
+      <description>&lt;p&gt;A complete iOS modding guide, from stock to jailbroken.&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://opengraph.githubassets.com/cf8850309822c4fec273b9ff4f9577ac95d134f1c2edef19483059724d817442/cfw-guide/ios.cfw.guide" medium="image" />
+      
+    </item>
+    
+    <item>
+      <title>aniyomiorg/aniyomi-website</title>
+      <link>https://github.com/aniyomiorg/aniyomi-website</link>
+      <description>&lt;p&gt;website for aniyomi&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://opengraph.githubassets.com/09515b84063d7dd4c585cf03c80eb225676837c82be55d2c1a394eb1eb3c9125/aniyomiorg/aniyomi-website" medium="image" />
+      
+    </item>
+    
+    <item>
+      <title>frappe/helpdesk</title>
+      <link>https://github.com/frappe/helpdesk</link>
+      <description>&lt;p&gt;Modern, Streamlined, Free and Open Source Customer Service Software&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://repository-images.githubusercontent.com/419635982/817f2750-a9db-4170-9f1b-eb031573ed62" medium="image" />
+      
+    </item>
+    
+    <item>
+      <title>wrapper-offline/wrapper-offline</title>
+      <link>https://github.com/wrapper-offline/wrapper-offline</link>
+      <description>&lt;p&gt;A project with the purpose of providing a way to use the Legacy Video Maker from GoAnimate / Vyond.&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://opengraph.githubassets.com/64521e3cba62a657c150e534bfa81fbc0d8067dacbc653624beae80606748725/wrapper-offline/wrapper-offline" medium="image" />
+      
+    </item>
+    
+    <item>
+      <title>vuejs/docs</title>
+      <link>https://github.com/vuejs/docs</link>
+      <description>&lt;p&gt;📄 Documentation for Vue 3&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://opengraph.githubassets.com/cd68215b8177feaba21003d8b414ffc9e82da299ba582ae3e13859c3b1b7859a/vuejs/docs" medium="image" />
+      
+    </item>
+    
+  </channel>
+</rss>

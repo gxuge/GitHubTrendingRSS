@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:media="http://search.yahoo.com/mrss/">
+  <channel>
+    <title>GitHub Smali Daily Trending</title>
+    <description>Daily Trending of Smali in GitHub</description>
+    <pubDate>Sat, 12 Dec 2026 15:24:19 GMT</pubDate>
+    <link>http://mshibanami.github.io/GitHubTrendingRSS</link>
+    
+    <item>
+      <title>RANH-F/Smartisan-original-launcher</title>
+      <link>https://github.com/RANH-F/Smartisan-original-launcher</link>
+      <description>&lt;p&gt;这个项目想做的，不只是让原版 Smartisan Launcher 重新运行起来，而是希望在今天越来越复杂、花哨的 Android 系统上，让人们重新看见 Smartisan OS 那套简洁、精致、统一，并始终认真对待细节的设计美学。&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://opengraph.githubassets.com/2f77230585d7d80d823c13bdce2324d253beecbcd70ef5cdf93fe80193aab897/RANH-F/Smartisan-original-launcher" medium="image" />
+      
+    </item>
+    
+    <item>
+      <title>LittleSurvival/copymanga-copy20</title>
+      <link>https://github.com/LittleSurvival/copymanga-copy20</link>
+      <description>&lt;p&gt;Mihon/Tachiyomi系列 拷貝漫畫等中文資源的書源 相關社群見readme&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://opengraph.githubassets.com/2222bf8fc6b2fde2eaa4beb610eede556629366856ac6db972802cbf15059557/LittleSurvival/copymanga-copy20" medium="image" />
+      
+    </item>
+    
+    <item>
+      <title>Morsmalleo/AhMyth</title>
+      <link>https://github.com/Morsmalleo/AhMyth</link>
+      <description>&lt;p&gt;Cross-Platform Android Remote Administration Tool | Official maintained repository for the AhMyth R.A.T Project | A dedicated revival of the original repository at https://GitHub.com/AhMyth/AhMyth-Android-RAT&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://repository-images.githubusercontent.com/407364440/c367f58c-643b-4c4f-b708-d9b41be31f77" medium="image" />
+      
+    </item>
+    
+  </channel>
+</rss>

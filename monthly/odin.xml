@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:media="http://search.yahoo.com/mrss/">
+  <channel>
+    <title>GitHub Odin Monthly Trending</title>
+    <description>Monthly Trending of Odin in GitHub</description>
+    <pubDate>Sat, 12 Dec 2026 15:43:02 GMT</pubDate>
+    <link>http://mshibanami.github.io/GitHubTrendingRSS</link>
+    
+    <item>
+      <title>odin-lang/Odin</title>
+      <link>https://github.com/odin-lang/Odin</link>
+      <description>&lt;p&gt;Odin Programming Language&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://repository-images.githubusercontent.com/74583692/df15d880-f42c-11e9-9302-0a55a37817b1" medium="image" />
+      
+    </item>
+    
+    <item>
+      <title>pluk-inc/markdown-preview</title>
+      <link>https://github.com/pluk-inc/markdown-preview</link>
+      <description>&lt;p&gt;A simple Markdown viewer for reading .md files&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://opengraph.githubassets.com/b2f2db4a835733e948e4bd7d35c38d1755c991830117113289af658f90339366/pluk-inc/markdown-preview" medium="image" />
+      
+    </item>
+    
+    <item>
+      <title>jakubtomsu/awesome-odin</title>
+      <link>https://github.com/jakubtomsu/awesome-odin</link>
+      <description>&lt;p&gt;A collection of Odin libraries, bindings, software and resources&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://opengraph.githubassets.com/195336cff13b8b41f0ef4faf922645375558b682e57f8b37f62e65b9fc305c4c/jakubtomsu/awesome-odin" medium="image" />
+      
+    </item>
+    
+  </channel>
+</rss>

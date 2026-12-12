@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:media="http://search.yahoo.com/mrss/">
+  <channel>
+    <title>GitHub Mermaid Weekly Trending</title>
+    <description>Weekly Trending of Mermaid in GitHub</description>
+    <pubDate>Sat, 12 Dec 2026 15:31:44 GMT</pubDate>
+    <link>http://mshibanami.github.io/GitHubTrendingRSS</link>
+    
+    <item>
+      <title>dotnet/EntityFramework.Docs</title>
+      <link>https://github.com/dotnet/EntityFramework.Docs</link>
+      <description>&lt;p&gt;Documentation for Entity Framework Core and Entity Framework 6&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://opengraph.githubassets.com/0a547017ce34d1d380480ae1b469d22b0e7cc6181549747add8c2e9244fc168f/dotnet/EntityFramework.Docs" medium="image" />
+      
+    </item>
+    
+  </channel>
+</rss>

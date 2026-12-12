@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:media="http://search.yahoo.com/mrss/">
+  <channel>
+    <title>GitHub SCSS Daily Trending</title>
+    <description>Daily Trending of SCSS in GitHub</description>
+    <pubDate>Sat, 12 Dec 2026 15:23:59 GMT</pubDate>
+    <link>http://mshibanami.github.io/GitHubTrendingRSS</link>
+    
+    <item>
+      <title>academicpages/academicpages.github.io</title>
+      <link>https://github.com/academicpages/academicpages.github.io</link>
+      <description>&lt;p&gt;Github Pages template based upon HTML and Markdown for personal, portfolio-based websites.&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://repository-images.githubusercontent.com/68287594/bce2bcb5-5e26-4440-912e-f984db7088a5" medium="image" />
+      
+    </item>
+    
+    <item>
+      <title>material-components/material-web</title>
+      <link>https://github.com/material-components/material-web</link>
+      <description>&lt;p&gt;Material Design Web Components&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://opengraph.githubassets.com/9742efbb8ad353e4d8c13ed10deef68ea9e8d141a44b0dc17070c70f81147866/material-components/material-web" medium="image" />
+      
+    </item>
+    
+    <item>
+      <title>RayeRen/acad-homepage.github.io</title>
+      <link>https://github.com/RayeRen/acad-homepage.github.io</link>
+      <description>&lt;p&gt;AcadHomepage: A Modern and Responsive Academic Personal Homepage&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://repository-images.githubusercontent.com/462131474/e2dea749-c61a-40d3-a2e8-ef720edadc93" medium="image" />
+      
+    </item>
+    
+    <item>
+      <title>black7375/Firefox-UI-Fix</title>
+      <link>https://github.com/black7375/Firefox-UI-Fix</link>
+      <description>&lt;p&gt;🦊 I respect proton UI and aim to improve it.&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://repository-images.githubusercontent.com/361647128/be26a080-c34e-11eb-921d-92a96a6b2fad" medium="image" />
+      
+    </item>
+    
+    <item>
+      <title>LineageOS/lineage_wiki</title>
+      <link>https://github.com/LineageOS/lineage_wiki</link>
+      <description>&lt;p style=&quot;color:#586069;&quot;&gt;&lt;em&gt;No description/README provided.&lt;/em&gt;&lt;/p&gt;</description>
+      
+      <media:content url="https://opengraph.githubassets.com/8d38d28d838584ec0a33664f3de75ac98c89e0e7fb93eaad5ade22cca6a833ce/LineageOS/lineage_wiki" medium="image" />
+      
+    </item>
+    
+    <item>
+      <title>vinceliuice/MacTahoe-gtk-theme</title>
+      <link>https://github.com/vinceliuice/MacTahoe-gtk-theme</link>
+      <description>&lt;p&gt;MacOS Tahoe theme for gtk desktops&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://opengraph.githubassets.com/7058055a2bb2d56e13dea69336136134908266a9062b10f2c19380be464f06b0/vinceliuice/MacTahoe-gtk-theme" medium="image" />
+      
+    </item>
+    
+    <item>
+      <title>catppuccin/discord</title>
+      <link>https://github.com/catppuccin/discord</link>
+      <description>&lt;p&gt;🎮 Soothing pastel theme for Discord&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://opengraph.githubassets.com/2e3ee089a56d98a3fc1a858d644dd7705c41608133bb84aca335732aeff27d07/catppuccin/discord" medium="image" />
+      
+    </item>
+    
+  </channel>
+</rss>

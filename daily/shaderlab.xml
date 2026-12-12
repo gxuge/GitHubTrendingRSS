@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:media="http://search.yahoo.com/mrss/">
+  <channel>
+    <title>GitHub ShaderLab Daily Trending</title>
+    <description>Daily Trending of ShaderLab in GitHub</description>
+    <pubDate>Sat, 12 Dec 2026 15:24:01 GMT</pubDate>
+    <link>http://mshibanami.github.io/GitHubTrendingRSS</link>
+    
+    <item>
+      <title>shinyflvre/Mate-Engine</title>
+      <link>https://github.com/shinyflvre/Mate-Engine</link>
+      <description>&lt;p&gt;A free Desktop Mate alternative with a lightweight interface and custom VRM support, though with more features.&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://opengraph.githubassets.com/487fa36066dc3d2429955950a5f0de64b74b35b06b16fbe1230f0600ec815db5/shinyflvre/Mate-Engine" medium="image" />
+      
+    </item>
+    
+    <item>
+      <title>poiyomi/PoiyomiToonShader</title>
+      <link>https://github.com/poiyomi/PoiyomiToonShader</link>
+      <description>&lt;p&gt;A feature rich toon shader for unity and VR Chat&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://opengraph.githubassets.com/2e3ee089a56d98a3fc1a858d644dd7705c41608133bb84aca335732aeff27d07/poiyomi/PoiyomiToonShader" medium="image" />
+      
+    </item>
+    
+  </channel>
+</rss>

@@ -1,0 +1,100 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:media="http://search.yahoo.com/mrss/">
+  <channel>
+    <title>GitHub QML Daily Trending</title>
+    <description>Daily Trending of QML in GitHub</description>
+    <pubDate>Sat, 12 Dec 2026 15:23:22 GMT</pubDate>
+    <link>http://mshibanami.github.io/GitHubTrendingRSS</link>
+    
+    <item>
+      <title>pctrade/end4-pC</title>
+      <link>https://github.com/pctrade/end4-pC</link>
+      <description>&lt;p&gt;Custom end4&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://opengraph.githubassets.com/57906c4d2aba4240ffa4a72fe2531af0484693d01cffc3a83e6f3a8c9f0ab4b6/pctrade/end4-pC" medium="image" />
+      
+    </item>
+    
+    <item>
+      <title>caelestia-dots/shell</title>
+      <link>https://github.com/caelestia-dots/shell</link>
+      <description>&lt;p&gt;A fluid, morphing shell for your Linux desktop&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://opengraph.githubassets.com/82a98f673daa11519afccc35d3944b67ba16350909a3caf404e1421fcd6d3fbb/caelestia-dots/shell" medium="image" />
+      
+    </item>
+    
+    <item>
+      <title>Swordfish90/cool-retro-term</title>
+      <link>https://github.com/Swordfish90/cool-retro-term</link>
+      <description>&lt;p&gt;A good looking terminal emulator which mimics the old cathode display...&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://opengraph.githubassets.com/70014e78ce9b12a74d4f8233b943a8eb662542978e42c46298c8f70daf6b8d12/Swordfish90/cool-retro-term" medium="image" />
+      
+    </item>
+    
+    <item>
+      <title>P3DROVFX/ii-p3drovfx</title>
+      <link>https://github.com/P3DROVFX/ii-p3drovfx</link>
+      <description>&lt;p&gt;a material 3 expressive shell for hyprland based on illogical-impulse&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://opengraph.githubassets.com/a97f3797969fd5d5f4e18790b66e3413d149bb69177c01427261fbcb805d9768/P3DROVFX/ii-p3drovfx" medium="image" />
+      
+    </item>
+    
+    <item>
+      <title>end-4/dots-hyprland</title>
+      <link>https://github.com/end-4/dots-hyprland</link>
+      <description>&lt;p&gt;Usability-first dotfiles&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://repository-images.githubusercontent.com/583820372/55988d08-a8db-421a-8761-f6e98ea89ce3" medium="image" />
+      
+    </item>
+    
+    <item>
+      <title>Sn3akyy1/lucid</title>
+      <link>https://github.com/Sn3akyy1/lucid</link>
+      <description>&lt;p&gt;A dynamic desktop shell for Hyprland&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://opengraph.githubassets.com/2dff2388f085e21aa26bf632b71ab3e3eb8b715323482729bf718a4b26d5c66c/Sn3akyy1/lucid" medium="image" />
+      
+    </item>
+    
+    <item>
+      <title>ilyamiro/serpantinum</title>
+      <link>https://github.com/ilyamiro/serpantinum</link>
+      <description>&lt;p&gt;A shell for wayland compositors&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://opengraph.githubassets.com/9f7648f4a3e9e47c8e272570a06c63a42ecb7a1d01d812ebc02fae0aec369e04/ilyamiro/serpantinum" medium="image" />
+      
+    </item>
+    
+    <item>
+      <title>ech678/Nyxuri</title>
+      <link>https://github.com/ech678/Nyxuri</link>
+      <description>&lt;p&gt;✿ A plugin-based desktop setup system for Arch-based distros&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://opengraph.githubassets.com/ef0978b8cd96299978e3aa79288d8a8e5b2b85ec883c77e79b4c80c026e58b3f/ech678/Nyxuri" medium="image" />
+      
+    </item>
+    
+    <item>
+      <title>snowarch/iNiR</title>
+      <link>https://github.com/snowarch/iNiR</link>
+      <description>&lt;p&gt;// A Shell // now with less bloat and more stuff!&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://repository-images.githubusercontent.com/1102221632/b61ec593-4cb2-4e53-afb0-bd2a49fec247" medium="image" />
+      
+    </item>
+    
+    <item>
+      <title>barry-ran/QuickDesk</title>
+      <link>https://github.com/barry-ran/QuickDesk</link>
+      <description>&lt;p&gt;QuickDesk is the first AI-native remote desktop — an open-source, free application with a built-in MCP (Model Context Protocol) Server that lets any AI agent see and control remote computers.&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://opengraph.githubassets.com/96eefd1cb8c8bd4f494b12b258d2613b4d585c393b3597f7c0db3e62b74598e9/barry-ran/QuickDesk" medium="image" />
+      
+    </item>
+    
+  </channel>
+</rss>

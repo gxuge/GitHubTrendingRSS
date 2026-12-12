@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:media="http://search.yahoo.com/mrss/">
+  <channel>
+    <title>GitHub Pascal Weekly Trending</title>
+    <description>Weekly Trending of Pascal in GitHub</description>
+    <pubDate>Sat, 12 Dec 2026 15:32:35 GMT</pubDate>
+    <link>http://mshibanami.github.io/GitHubTrendingRSS</link>
+    
+    <item>
+      <title>peazip/PeaZip</title>
+      <link>https://github.com/peazip/PeaZip</link>
+      <description>&lt;p&gt;Free Zip / Unzip software and Rar file extractor. Cross-platform file and archive manager. Features volume spanning, compression, authenticated encryption. Supports 7Z, 7-Zip sfx, ACE, ARJ, Brotli, BZ2, CAB, CHM, CPIO, DEB, GZ, ISO, JAR, LHA/LZH, NSIS, OOo, PAQ/LPAQ, PEA, QUAD, RAR, RPM, split, TAR, Z, ZIP, ZIPX, Zstandard.&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://opengraph.githubassets.com/8dbf5eeea7ae0eb6e4f6ae2edad344e2c150cf931839c185d2486ece1c67b4c5/peazip/PeaZip" medium="image" />
+      
+    </item>
+    
+    <item>
+      <title>stascorp/rdpwrap</title>
+      <link>https://github.com/stascorp/rdpwrap</link>
+      <description>&lt;p&gt;RDP Wrapper Library&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://opengraph.githubassets.com/1b35b930390557359e55c9609d08d8b16b4018649d382aadbee816f92c5b7d92/stascorp/rdpwrap" medium="image" />
+      
+    </item>
+    
+    <item>
+      <title>cheat-engine/cheat-engine</title>
+      <link>https://github.com/cheat-engine/cheat-engine</link>
+      <description>&lt;p&gt;Cheat Engine. A development environment focused on modding&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://opengraph.githubassets.com/c1ac87c282f0c7336604774b07507db309012c3525a76782d0160139207d927c/cheat-engine/cheat-engine" medium="image" />
+      
+    </item>
+    
+    <item>
+      <title>UltraStar-Deluxe/USDX</title>
+      <link>https://github.com/UltraStar-Deluxe/USDX</link>
+      <description>&lt;p&gt;The free and open source karaoke singing game UltraStar Deluxe, inspired by Sony SingStar™&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://opengraph.githubassets.com/2bd7d767ffc1e19349ad72f1b70b3ef17b595207f77fd9424a738e3bd35c661b/UltraStar-Deluxe/USDX" medium="image" />
+      
+    </item>
+    
+    <item>
+      <title>graemeg/blaise</title>
+      <link>https://github.com/graemeg/blaise</link>
+      <description>&lt;p&gt;A modern, self-hosting Object Pascal compiler built for 2026 onwards. Zero legacy, full ARC, and unified UTF-8.&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://opengraph.githubassets.com/fb29630be50988e80eae147d69e6d2979dd4d6adbf02377494fe0a9ae20d12d5/graemeg/blaise" medium="image" />
+      
+    </item>
+    
+    <item>
+      <title>FrankBijnen/ExifToolGui</title>
+      <link>https://github.com/FrankBijnen/ExifToolGui</link>
+      <description>&lt;p&gt;A GUI for ExifTool&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://opengraph.githubassets.com/f66607f7f8e8c58469e1b09c1676af01409fbe00cb3c18e523ff675ee6edbc09/FrankBijnen/ExifToolGui" medium="image" />
+      
+    </item>
+    
+    <item>
+      <title>doublecmd/doublecmd</title>
+      <link>https://github.com/doublecmd/doublecmd</link>
+      <description>&lt;p&gt;Double Commander is a free cross platform open source file manager with two panels side by side.&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://opengraph.githubassets.com/83d1b915a680c6f500aa78e3148f9d9ca69a20ee4b3f1714b46bd032d5d4e052/doublecmd/doublecmd" medium="image" />
+      
+    </item>
+    
+  </channel>
+</rss>

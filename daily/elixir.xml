@@ -1,0 +1,82 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:media="http://search.yahoo.com/mrss/">
+  <channel>
+    <title>GitHub Elixir Daily Trending</title>
+    <description>Daily Trending of Elixir in GitHub</description>
+    <pubDate>Sat, 12 Dec 2026 15:18:17 GMT</pubDate>
+    <link>http://mshibanami.github.io/GitHubTrendingRSS</link>
+    
+    <item>
+      <title>tuist/tuist</title>
+      <link>https://github.com/tuist/tuist</link>
+      <description>&lt;p&gt;Tuist builds infrastructure for faster, more reliable build and test workflows across developers, CI, and coding agents. Shared cache, tests, and insights that sit alongside your existing CI.&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://opengraph.githubassets.com/c11f42365ae89f5949f8199d1166753bc012d6fc582ae0b2f2966bc096698274/tuist/tuist" medium="image" />
+      
+    </item>
+    
+    <item>
+      <title>blockscout/blockscout</title>
+      <link>https://github.com/blockscout/blockscout</link>
+      <description>&lt;p&gt;Blockchain explorer for Ethereum based network and a tool for inspecting and analyzing EVM based blockchains.&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://repository-images.githubusercontent.com/117294980/0488e951-ebff-446f-8af0-a61c74c1dcfc" medium="image" />
+      
+    </item>
+    
+    <item>
+      <title>teslamate-org/teslamate</title>
+      <link>https://github.com/teslamate-org/teslamate</link>
+      <description>&lt;p&gt;A self-hosted data logger for your Tesla 🚘 [main maintainer=@JakobLichterfeld]&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://opengraph.githubassets.com/6cf3f1d883e15cfaf2532c9a1ea20dda2a0b300d9b416a505a49953874e7b5d2/teslamate-org/teslamate" medium="image" />
+      
+    </item>
+    
+    <item>
+      <title>plausible/analytics</title>
+      <link>https://github.com/plausible/analytics</link>
+      <description>&lt;p&gt;Open source, privacy-first web analytics. Lightweight, cookie-free Google Analytics alternative. Self-hosted or cloud.&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://repository-images.githubusercontent.com/160427405/a69227b3-d3c7-4227-bc15-3dc8cade3def" medium="image" />
+      
+    </item>
+    
+    <item>
+      <title>phoenixframework/phoenix</title>
+      <link>https://github.com/phoenixframework/phoenix</link>
+      <description>&lt;p&gt;Peace of mind from prototype to production&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://opengraph.githubassets.com/331510907af5998fb303f0c02326eec3bdb24348ad842203fc2b96684bb15d60/phoenixframework/phoenix" medium="image" />
+      
+    </item>
+    
+    <item>
+      <title>firezone/firezone</title>
+      <link>https://github.com/firezone/firezone</link>
+      <description>&lt;p&gt;Blazing-fast remote access&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://repository-images.githubusercontent.com/257787813/1bb07df7-3658-4e08-a9ee-779bf25db07c" medium="image" />
+      
+    </item>
+    
+    <item>
+      <title>team-alembic/ash_authentication</title>
+      <link>https://github.com/team-alembic/ash_authentication</link>
+      <description>&lt;p&gt;The Ash Authentication framework&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://opengraph.githubassets.com/bf0d7827edbe9c8f60f036544cb630182940be2326357ab9f449697f28adcdc0/team-alembic/ash_authentication" medium="image" />
+      
+    </item>
+    
+    <item>
+      <title>elixir-lang/elixir</title>
+      <link>https://github.com/elixir-lang/elixir</link>
+      <description>&lt;p&gt;Simple from zero to scale&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://opengraph.githubassets.com/d54a89b7075f3c0117fccd90aa406c1fc9105e2989f8132949ff6126290d1945/elixir-lang/elixir" medium="image" />
+      
+    </item>
+    
+  </channel>
+</rss>

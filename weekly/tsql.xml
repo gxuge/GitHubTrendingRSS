@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:media="http://search.yahoo.com/mrss/">
+  <channel>
+    <title>GitHub TSQL Weekly Trending</title>
+    <description>Weekly Trending of TSQL in GitHub</description>
+    <pubDate>Sat, 12 Dec 2026 15:35:20 GMT</pubDate>
+    <link>http://mshibanami.github.io/GitHubTrendingRSS</link>
+    
+    <item>
+      <title>DataWithBaraa/sql-ultimate-course</title>
+      <link>https://github.com/DataWithBaraa/sql-ultimate-course</link>
+      <description>&lt;p&gt;The materials of the free 30-hour SQL course: the databases for SQL Server, MySQL and PostgreSQL, every query of the 41 chapters, and the slides.&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://opengraph.githubassets.com/571685c78ee7222effc6a6e6b90c8f17da42f90d8f06cd79f854bd5a56160cb5/DataWithBaraa/sql-ultimate-course" medium="image" />
+      
+    </item>
+    
+    <item>
+      <title>microsoft/fhir-server</title>
+      <link>https://github.com/microsoft/fhir-server</link>
+      <description>&lt;p&gt;A service that implements the FHIR standard&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://opengraph.githubassets.com/c08531721836f06b4b4d4cc8a67f0784910ddf628b53c1c5eb418e5bbe885982/microsoft/fhir-server" medium="image" />
+      
+    </item>
+    
+  </channel>
+</rss>

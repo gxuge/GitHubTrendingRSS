@@ -1,0 +1,136 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:media="http://search.yahoo.com/mrss/">
+  <channel>
+    <title>GitHub Solidity Daily Trending</title>
+    <description>Daily Trending of Solidity in GitHub</description>
+    <pubDate>Sat, 12 Dec 2026 15:24:23 GMT</pubDate>
+    <link>http://mshibanami.github.io/GitHubTrendingRSS</link>
+    
+    <item>
+      <title>OpenZeppelin/openzeppelin-contracts</title>
+      <link>https://github.com/OpenZeppelin/openzeppelin-contracts</link>
+      <description>&lt;p&gt;OpenZeppelin Contracts is a library for secure smart contract development.&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://opengraph.githubassets.com/2697aa3dcf06ed05fcde5823ebbc4a65b30afd34b4b1275dc7831282707055d8/OpenZeppelin/openzeppelin-contracts" medium="image" />
+      
+    </item>
+    
+    <item>
+      <title>Vectorized/solady</title>
+      <link>https://github.com/Vectorized/solady</link>
+      <description>&lt;p&gt;Optimized Solidity snippets.&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://opengraph.githubassets.com/c98301fc2487c98727e3ed08e9c612e34139df1d07753f184ddc0bf6737d56cd/Vectorized/solady" medium="image" />
+      
+    </item>
+    
+    <item>
+      <title>a16z/erc4626-tests</title>
+      <link>https://github.com/a16z/erc4626-tests</link>
+      <description>&lt;p&gt;ERC4626 Property Tests&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://opengraph.githubassets.com/cf231f5268864f52206a1d1ef65cc91353db60ba4d0a6024e5019d46f4ae4cc1/a16z/erc4626-tests" medium="image" />
+      
+    </item>
+    
+    <item>
+      <title>foundry-rs/forge-std</title>
+      <link>https://github.com/foundry-rs/forge-std</link>
+      <description>&lt;p&gt;A collection of helpful contracts and libraries for use with Forge and Foundry&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://opengraph.githubassets.com/cfdc3aef8e6c14d5fdf6fb29351898d53b1ca56dcf4d48ddda5e74e15a738c83/foundry-rs/forge-std" medium="image" />
+      
+    </item>
+    
+    <item>
+      <title>dapphub/ds-test</title>
+      <link>https://github.com/dapphub/ds-test</link>
+      <description>&lt;p&gt;Assertions, equality checks and other test helpers&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://opengraph.githubassets.com/61dfdeb6c1e2094d397814f58d171eb8b34d04616daf42341f9049339064e72a/dapphub/ds-test" medium="image" />
+      
+    </item>
+    
+    <item>
+      <title>morpho-org/vault-v2</title>
+      <link>https://github.com/morpho-org/vault-v2</link>
+      <description>&lt;p&gt;Morpho&#39;s non-custodial vault protocol&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://opengraph.githubassets.com/9eee593b7736078523b54455d536baefdf0e734e4e809d9bbb3df497cb470460/morpho-org/vault-v2" medium="image" />
+      
+    </item>
+    
+    <item>
+      <title>ethereum/ERCs</title>
+      <link>https://github.com/ethereum/ERCs</link>
+      <description>&lt;p&gt;The Ethereum Request for Comment repository&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://opengraph.githubassets.com/6ac98b67aff600dfc167fe861e9757961d9966dc72e5654c04426a2c5c87040e/ethereum/ERCs" medium="image" />
+      
+    </item>
+    
+    <item>
+      <title>transmissions11/solmate</title>
+      <link>https://github.com/transmissions11/solmate</link>
+      <description>&lt;p&gt;Modern, opinionated, and gas optimized building blocks for smart contract development.&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://opengraph.githubassets.com/a68d6cd14de2828236d28f23d0810dce2026dde10ea7e5b3ddfd3694055d3f8b/transmissions11/solmate" medium="image" />
+      
+    </item>
+    
+    <item>
+      <title>Arachnid/solidity-stringutils</title>
+      <link>https://github.com/Arachnid/solidity-stringutils</link>
+      <description>&lt;p&gt;Basic string utilities for Solidity&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://opengraph.githubassets.com/ee6e348b9aac7705a9b6d3c96c7b4e2b8f4b5a7ffef80ad90cb3286826f64588/Arachnid/solidity-stringutils" medium="image" />
+      
+    </item>
+    
+    <item>
+      <title>SunWeb3Sec/DeFiHackLabs</title>
+      <link>https://github.com/SunWeb3Sec/DeFiHackLabs</link>
+      <description>&lt;p&gt;Reproduce DeFi hacked incidents using Foundry.&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://opengraph.githubassets.com/a5c0967952cad2357b015b4aa883ab2297d5a8f194eec72c0a6a9259447b23e4/SunWeb3Sec/DeFiHackLabs" medium="image" />
+      
+    </item>
+    
+    <item>
+      <title>OpenZeppelin/openzeppelin-foundry-upgrades</title>
+      <link>https://github.com/OpenZeppelin/openzeppelin-foundry-upgrades</link>
+      <description>&lt;p&gt;Foundry library for deploying and managing upgradeable contracts&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://opengraph.githubassets.com/dd4dd88fe50c5a01a4b6c6f0ec5703a09a92916e9bf58c503d4896fdf331420b/OpenZeppelin/openzeppelin-foundry-upgrades" medium="image" />
+      
+    </item>
+    
+    <item>
+      <title>Uniswap/v4-periphery</title>
+      <link>https://github.com/Uniswap/v4-periphery</link>
+      <description>&lt;p&gt;🦄 🦄 🦄 🦄 Peripheral smart contracts for interacting with Uniswap v4&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://opengraph.githubassets.com/9f4065ec4ee08e3df655a4d3c9df6152538ad96d8bd329720bcf8f99dcc02520/Uniswap/v4-periphery" medium="image" />
+      
+    </item>
+    
+    <item>
+      <title>OffchainLabs/nitro-contracts</title>
+      <link>https://github.com/OffchainLabs/nitro-contracts</link>
+      <description>&lt;p&gt;The core Arbitrum Nitro contracts deployed to the parent chain to host the rollup&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://opengraph.githubassets.com/11fe7bfb9442e9f8d82122f6696c515aa0ab95d0702f8597f1e42d7f90494721/OffchainLabs/nitro-contracts" medium="image" />
+      
+    </item>
+    
+    <item>
+      <title>Uniswap/v4-core</title>
+      <link>https://github.com/Uniswap/v4-core</link>
+      <description>&lt;p&gt;🦄 🦄 🦄 🦄 Core smart contracts of Uniswap v4&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://opengraph.githubassets.com/8a5735d431edf9f2fe4ac22a741bc6d11ff2d2566d8960ac173598e8447d3520/Uniswap/v4-core" medium="image" />
+      
+    </item>
+    
+  </channel>
+</rss>

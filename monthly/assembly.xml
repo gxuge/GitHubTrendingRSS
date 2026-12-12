@@ -1,0 +1,154 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:media="http://search.yahoo.com/mrss/">
+  <channel>
+    <title>GitHub Assembly Monthly Trending</title>
+    <description>Monthly Trending of Assembly in GitHub</description>
+    <pubDate>Sat, 12 Dec 2026 15:36:56 GMT</pubDate>
+    <link>http://mshibanami.github.io/GitHubTrendingRSS</link>
+    
+    <item>
+      <title>ThirteenAG/GTAIV.EFLC.FusionFix</title>
+      <link>https://github.com/ThirteenAG/GTAIV.EFLC.FusionFix</link>
+      <description>&lt;p&gt;This project aims to fix or address some issues in Grand Theft Auto IV: The Complete Edition&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://repository-images.githubusercontent.com/203648476/8b39955c-5eb7-454a-8666-3d10b6674da7" medium="image" />
+      
+    </item>
+    
+    <item>
+      <title>apache/arrow-go</title>
+      <link>https://github.com/apache/arrow-go</link>
+      <description>&lt;p&gt;Official Go implementation of Apache Arrow&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://opengraph.githubassets.com/f1b0f69854d9eeb57504e2c6b7a53e70cd413dc4e44984b8795700d41f8b62d6/apache/arrow-go" medium="image" />
+      
+    </item>
+    
+    <item>
+      <title>ROCm/rocm-libraries</title>
+      <link>https://github.com/ROCm/rocm-libraries</link>
+      <description>&lt;p&gt;super repo for rocm libraries&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://opengraph.githubassets.com/2bb455f4112a8ea15f13c5e106b10d2668f4a28567e91dadade4a96f381aa396/ROCm/rocm-libraries" medium="image" />
+      
+    </item>
+    
+    <item>
+      <title>aws/aws-lc</title>
+      <link>https://github.com/aws/aws-lc</link>
+      <description>&lt;p&gt;AWS-LC is a general-purpose cryptographic library maintained by the AWS Cryptography team for AWS and their customers. It іs based on code from the Google BoringSSL project and the OpenSSL project.&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://opengraph.githubassets.com/ff55e7a4e2c7632595e5a4195f9fa4333acb891ed8a9fda77f82899781a3dc31/aws/aws-lc" medium="image" />
+      
+    </item>
+    
+    <item>
+      <title>apple/swift-crypto</title>
+      <link>https://github.com/apple/swift-crypto</link>
+      <description>&lt;p&gt;Open-source implementation of a substantial portion of the API of Apple CryptoKit suitable for use on all Swift supported platforms.&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://opengraph.githubassets.com/c0ace8e55442c12484d61cf1f1f953cae360c59fa195fc7609f3061591dee650/apple/swift-crypto" medium="image" />
+      
+    </item>
+    
+    <item>
+      <title>RibShark/OmniDrive</title>
+      <link>https://github.com/RibShark/OmniDrive</link>
+      <description>&lt;p style=&quot;color:#586069;&quot;&gt;&lt;em&gt;No description/README provided.&lt;/em&gt;&lt;/p&gt;</description>
+      
+      <media:content url="https://opengraph.githubassets.com/7c324d31e5d5c44cccbfa1258e54552cb4f28fea3d1130ac0d3f78299c0f293d/RibShark/OmniDrive" medium="image" />
+      
+    </item>
+    
+    <item>
+      <title>openhwfoundation/cva6</title>
+      <link>https://github.com/openhwfoundation/cva6</link>
+      <description>&lt;p&gt;The CORE-V CVA6 is a highly configurable, 6-stage RISC-V core for both application and embedded applications. Application class configurations are capable of booting Linux.&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://opengraph.githubassets.com/b628f5d59be2ca9d971907f8d5dfab8b72099bc463d50c6496cfd551365caf49/openhwfoundation/cva6" medium="image" />
+      
+    </item>
+    
+    <item>
+      <title>BLAKE3-team/BLAKE3</title>
+      <link>https://github.com/BLAKE3-team/BLAKE3</link>
+      <description>&lt;p&gt;the official Rust and C implementations of the BLAKE3 cryptographic hash function&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://opengraph.githubassets.com/f7238b42fa45db67861b13a42cd09143f7c92cf0ed889fee4ef7f098f1f4c195/BLAKE3-team/BLAKE3" medium="image" />
+      
+    </item>
+    
+    <item>
+      <title>leachim6/hello-world</title>
+      <link>https://github.com/leachim6/hello-world</link>
+      <description>&lt;p&gt;Hello world in every computer language. Thanks to everyone who contributes to this, make sure to see contributing.md for contribution instructions!&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://opengraph.githubassets.com/df147e97306436d64e3dbabffe6f277112e6286528978ebbcfc9b3889ea56590/leachim6/hello-world" medium="image" />
+      
+    </item>
+    
+    <item>
+      <title>ebitengine/purego</title>
+      <link>https://github.com/ebitengine/purego</link>
+      <description>&lt;p&gt;A library for calling C functions from Go without Cgo&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://opengraph.githubassets.com/b99a37c465b6bd5c5a92bcd98d82b51eac8ece1119ae7daeebb83063a4e96464/ebitengine/purego" medium="image" />
+      
+    </item>
+    
+    <item>
+      <title>pret/pokecrystal</title>
+      <link>https://github.com/pret/pokecrystal</link>
+      <description>&lt;p&gt;Disassembly of Pokémon Crystal&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://opengraph.githubassets.com/c8516381bb19480aab7ffcafd6d17a3fed01a9d854430b14d581030a99c743a3/pret/pokecrystal" medium="image" />
+      
+    </item>
+    
+    <item>
+      <title>vxunderground/MalwareSourceCode</title>
+      <link>https://github.com/vxunderground/MalwareSourceCode</link>
+      <description>&lt;p&gt;Collection of malware source code for a variety of platforms in an array of different programming languages.&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://repository-images.githubusercontent.com/302800491/44604f00-0b00-11eb-8160-9e389c61d28d" medium="image" />
+      
+    </item>
+    
+    <item>
+      <title>virtualagc/virtualagc</title>
+      <link>https://github.com/virtualagc/virtualagc</link>
+      <description>&lt;p&gt;Virtual Apollo Guidance Computer (AGC) software&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://opengraph.githubassets.com/d960030641dbb6d954c7c87f56cfd2d40d1ea3381430317e89e380532702d602/virtualagc/virtualagc" medium="image" />
+      
+    </item>
+    
+    <item>
+      <title>cemu-project/cemu_graphic_packs</title>
+      <link>https://github.com/cemu-project/cemu_graphic_packs</link>
+      <description>&lt;p&gt;Community Graphic Packs for Cemu&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://repository-images.githubusercontent.com/78496486/8e3b8680-2d88-11eb-90a5-b416bd64998a" medium="image" />
+      
+    </item>
+    
+    <item>
+      <title>bitdump/BLHeli</title>
+      <link>https://github.com/bitdump/BLHeli</link>
+      <description>&lt;p&gt;BLHeli for brushless ESC firmware&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://opengraph.githubassets.com/2e638810d9b83f2e1d349b44c248c73bc267fd42a0f403dfbdec553c2012a685/bitdump/BLHeli" medium="image" />
+      
+    </item>
+    
+    <item>
+      <title>hiteshchoudhary/open-source-contribution</title>
+      <link>https://github.com/hiteshchoudhary/open-source-contribution</link>
+      <description>&lt;p&gt;A repo to contribute in open source via README only. A dream repo for open source beginner&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://opengraph.githubassets.com/5f341ef5540dc3c26699ca8559ca009b6ad0954200c5082648abdf30508d849f/hiteshchoudhary/open-source-contribution" medium="image" />
+      
+    </item>
+    
+  </channel>
+</rss>

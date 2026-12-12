@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:media="http://search.yahoo.com/mrss/">
+  <channel>
+    <title>GitHub Ren'Py Daily Trending</title>
+    <description>Daily Trending of Ren'Py in GitHub</description>
+    <pubDate>Sat, 12 Dec 2026 15:23:34 GMT</pubDate>
+    <link>http://mshibanami.github.io/GitHubTrendingRSS</link>
+    
+    <item>
+      <title>Monika-After-Story/MonikaModDev</title>
+      <link>https://github.com/Monika-After-Story/MonikaModDev</link>
+      <description>&lt;p&gt;DDLC fan mod to extend Monika&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://opengraph.githubassets.com/c678a42a848a0f69766445f6f29015d549f40b9e01ad5ceb807abe8155dcd3a2/Monika-After-Story/MonikaModDev" medium="image" />
+      
+    </item>
+    
+    <item>
+      <title>renpy/renpy</title>
+      <link>https://github.com/renpy/renpy</link>
+      <description>&lt;p&gt;The Ren&#39;Py Visual Novel Engine&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://opengraph.githubassets.com/0f06c38800c16c3fb78da71aa5e750a5919bd966c17278fcb316a6b1194ea803/renpy/renpy" medium="image" />
+      
+    </item>
+    
+  </channel>
+</rss>

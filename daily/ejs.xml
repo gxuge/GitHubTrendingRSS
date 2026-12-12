@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:media="http://search.yahoo.com/mrss/">
+  <channel>
+    <title>GitHub EJS Daily Trending</title>
+    <description>Daily Trending of EJS in GitHub</description>
+    <pubDate>Sat, 12 Dec 2026 15:18:17 GMT</pubDate>
+    <link>http://mshibanami.github.io/GitHubTrendingRSS</link>
+    
+    <item>
+      <title>github/haikus-for-codespaces</title>
+      <link>https://github.com/github/haikus-for-codespaces</link>
+      <description>&lt;p style=&quot;color:#586069;&quot;&gt;&lt;em&gt;No description/README provided.&lt;/em&gt;&lt;/p&gt;</description>
+      
+      <media:content url="https://opengraph.githubassets.com/49da4f06ae34acdcccc91376e46c87c6b1584ce8dcb4eabba6f2a63fa5c141ac/github/haikus-for-codespaces" medium="image" />
+      
+    </item>
+    
+    <item>
+      <title>Ovi/DummyJSON</title>
+      <link>https://github.com/Ovi/DummyJSON</link>
+      <description>&lt;p&gt;DummyJSON.com provides different types of REST Endpoints filled with JSON data which you can use in developing the frontend with your favorite framework and library without worrying about writing a backend.&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://opengraph.githubassets.com/039aeb73998e5ee3b046b7c496688273afe582328821636895cd984afae73121/Ovi/DummyJSON" medium="image" />
+      
+    </item>
+    
+  </channel>
+</rss>

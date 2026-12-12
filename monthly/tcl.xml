@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:media="http://search.yahoo.com/mrss/">
+  <channel>
+    <title>GitHub Tcl Monthly Trending</title>
+    <description>Monthly Trending of Tcl in GitHub</description>
+    <pubDate>Sat, 12 Dec 2026 15:46:14 GMT</pubDate>
+    <link>http://mshibanami.github.io/GitHubTrendingRSS</link>
+    
+    <item>
+      <title>macports/macports-ports</title>
+      <link>https://github.com/macports/macports-ports</link>
+      <description>&lt;p&gt;The MacPorts ports tree&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://opengraph.githubassets.com/34951a862e2509efcd16956e8bde44e20b04576e64e54bf4c8b9c5de69dfd01c/macports/macports-ports" medium="image" />
+      
+    </item>
+    
+  </channel>
+</rss>

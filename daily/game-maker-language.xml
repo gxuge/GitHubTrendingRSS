@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:media="http://search.yahoo.com/mrss/">
+  <channel>
+    <title>GitHub Game Maker Language Daily Trending</title>
+    <description>Daily Trending of Game Maker Language in GitHub</description>
+    <pubDate>Sat, 12 Dec 2026 15:18:43 GMT</pubDate>
+    <link>http://mshibanami.github.io/GitHubTrendingRSS</link>
+    
+    <item>
+      <title>LuwuDynamics/xgoduck_hardware</title>
+      <link>https://github.com/LuwuDynamics/xgoduck_hardware</link>
+      <description>&lt;p&gt;Build your own robot duck. XGO-Duck is a 3D-printable biped powered by Arduino UNO Q and 15 servos, adapted from Pollen Robotics&#39; Microduck. Includes mechanical models, PCB designs, a BOM, and an assembly guide. Build it, explore its motion, and make it your own.&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://opengraph.githubassets.com/c0e6012a15df69b4b90cb83d746b8952ccfd9be90693fa899499b5cb4dca1bfb/LuwuDynamics/xgoduck_hardware" medium="image" />
+      
+    </item>
+    
+  </channel>
+</rss>

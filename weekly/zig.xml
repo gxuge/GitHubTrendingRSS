@@ -1,0 +1,145 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:media="http://search.yahoo.com/mrss/">
+  <channel>
+    <title>GitHub Zig Weekly Trending</title>
+    <description>Weekly Trending of Zig in GitHub</description>
+    <pubDate>Sat, 12 Dec 2026 15:36:13 GMT</pubDate>
+    <link>http://mshibanami.github.io/GitHubTrendingRSS</link>
+    
+    <item>
+      <title>vercel-labs/fx</title>
+      <link>https://github.com/vercel-labs/fx</link>
+      <description>&lt;p&gt;Unix like coding agent&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://opengraph.githubassets.com/510633af0b6d0b708993efe18778f7b688ab3fd065015ae9bf3ff647cc75eb8b/vercel-labs/fx" medium="image" />
+      
+    </item>
+    
+    <item>
+      <title>ddalcu/mlx-serve</title>
+      <link>https://github.com/ddalcu/mlx-serve</link>
+      <description>&lt;p&gt;Native LLM inference server for Apple Silicon. OpenAI + Anthropic API compatible. No Python. Zig backend, Swift frontend macOS app with chat, music, voice, video generation.&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://repository-images.githubusercontent.com/1159656889/bf240752-9cec-4348-881a-48ca74085bd0" medium="image" />
+      
+    </item>
+    
+    <item>
+      <title>beamivalice/sushi</title>
+      <link>https://github.com/beamivalice/sushi</link>
+      <description>&lt;p&gt;Sushi engine runs very high quality quant model in Apple Silicon, using both STQ and EXL3 format with special tuning technology to achieve frontier sub 4 bits compression.&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://opengraph.githubassets.com/2ffb3c3258886892954ada34f1ad9ce6629f7a9e628c1c3e02bca8a4ece2b2f6/beamivalice/sushi" medium="image" />
+      
+    </item>
+    
+    <item>
+      <title>ziglang/zig</title>
+      <link>https://github.com/ziglang/zig</link>
+      <description>&lt;p&gt;Moved to Codeberg&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://opengraph.githubassets.com/be9afd3c8c00859a6cabeaf8334d6ca3743b4c99435f26d445144817a94f9ddf/ziglang/zig" medium="image" />
+      
+    </item>
+    
+    <item>
+      <title>ghostty-org/ghostty</title>
+      <link>https://github.com/ghostty-org/ghostty</link>
+      <description>&lt;p&gt;👻 Ghostty is a fast, feature-rich, and cross-platform terminal emulator that uses platform-native UI and GPU acceleration.&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://opengraph.githubassets.com/d6b0accaa5752cbc8f2d8311a595ceaa6d91b98f98dfd28cab41cdc1e6b64eda/ghostty-org/ghostty" medium="image" />
+      
+    </item>
+    
+    <item>
+      <title>ashhart/TensorFold</title>
+      <link>https://github.com/ashhart/TensorFold</link>
+      <description>&lt;p&gt;LLM Inference Engine for Metal, CUDA and Vulkan.&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://opengraph.githubassets.com/e59052c73cea0a7ebf4b32db12d1bcd68d645d5afa996bded64db65f338284a6/ashhart/TensorFold" medium="image" />
+      
+    </item>
+    
+    <item>
+      <title>tigerbeetle/tigerbeetle</title>
+      <link>https://github.com/tigerbeetle/tigerbeetle</link>
+      <description>&lt;p&gt;The financial transactions database designed for mission critical safety and performance.&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://opengraph.githubassets.com/5219b243d21c359caaa3707a06b3c6c1eca5d0395e44a86c03c5b30819bf9bd7/tigerbeetle/tigerbeetle" medium="image" />
+      
+    </item>
+    
+    <item>
+      <title>justrach/codegraff</title>
+      <link>https://github.com/justrach/codegraff</link>
+      <description>&lt;p&gt;graff — a fast agentic coding harness in Zig: multi-provider, MCP, workflows, DGM evolution loop, TS/Python SDKs&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://opengraph.githubassets.com/f7684b8f6ff0fe357a6c15f8faf1ad1d8d8593a863d29ad6ba39a91f1a92366b/justrach/codegraff" medium="image" />
+      
+    </item>
+    
+    <item>
+      <title>antflydb/antfly</title>
+      <link>https://github.com/antflydb/antfly</link>
+      <description>&lt;p style=&quot;color:#586069;&quot;&gt;&lt;em&gt;No description/README provided.&lt;/em&gt;&lt;/p&gt;</description>
+      
+      <media:content url="https://opengraph.githubassets.com/f722cc83f2f165dfe65f53cddc0042195a5df37f01f488d8c2c122664c40195a/antflydb/antfly" medium="image" />
+      
+    </item>
+    
+    <item>
+      <title>zigtools/zls</title>
+      <link>https://github.com/zigtools/zls</link>
+      <description>&lt;p&gt;A language server for Zig supporting developers with features like autocomplete and goto definition&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://opengraph.githubassets.com/2d6df28bec75249eeb4de10730e2abf445c89454d1483489d66b2a8dbf4c8adb/zigtools/zls" medium="image" />
+      
+    </item>
+    
+    <item>
+      <title>zml/zml</title>
+      <link>https://github.com/zml/zml</link>
+      <description>&lt;p&gt;Any model. Any hardware. Zero compromise. Built with @ziglang / @openxla / MLIR / @bazelbuild&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://opengraph.githubassets.com/b8f9e7cb1d28b3266833bf0e42cc54f7961d109e20a5ce9761c38353abd52168/zml/zml" medium="image" />
+      
+    </item>
+    
+    <item>
+      <title>blackboardsh/electrobun</title>
+      <link>https://github.com/blackboardsh/electrobun</link>
+      <description>&lt;p&gt;Build ultra fast, tiny, and cross-platform desktop apps with TypeScript, Zig, Rust, Go, or Odin.&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://opengraph.githubassets.com/6f6a9e0b492787c220cb624289fe37adf660180e4c00b0f295ac78577cc62d1f/blackboardsh/electrobun" medium="image" />
+      
+    </item>
+    
+    <item>
+      <title>vercel-labs/native</title>
+      <link>https://github.com/vercel-labs/native</link>
+      <description>&lt;p&gt;Toolkit for building native desktop apps&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://opengraph.githubassets.com/1bf0960a3fc6e3207f4fd47ce9a26ffc93499f87e74ff6cf1eb10ca3c4927dbf/vercel-labs/native" medium="image" />
+      
+    </item>
+    
+    <item>
+      <title>lightpanda-io/browser</title>
+      <link>https://github.com/lightpanda-io/browser</link>
+      <description>&lt;p&gt;Lightpanda: the headless browser designed for AI and automation&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://opengraph.githubassets.com/6ed10077b8bf729d8c6768f363e6bb10887b7fa116b1aa6cc1456e20d162f905/lightpanda-io/browser" medium="image" />
+      
+    </item>
+    
+    <item>
+      <title>Loongphy/codex-auth</title>
+      <link>https://github.com/Loongphy/codex-auth</link>
+      <description>&lt;p&gt;A CLI tool to switch and manage Codex accounts&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://opengraph.githubassets.com/4c5b7887d9d11ed88377301888a5800c7237a1a9c7a75d6fb0c53f5f9e1c6f5a/Loongphy/codex-auth" medium="image" />
+      
+    </item>
+    
+  </channel>
+</rss>

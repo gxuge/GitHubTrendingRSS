@@ -1,0 +1,82 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:media="http://search.yahoo.com/mrss/">
+  <channel>
+    <title>GitHub Unknown languages Daily Trending</title>
+    <description>Daily Trending of Unknown languages in GitHub</description>
+    <pubDate>Sat, 12 Dec 2026 15:15:33 GMT</pubDate>
+    <link>http://mshibanami.github.io/GitHubTrendingRSS</link>
+    
+    <item>
+      <title>QwenLM/Qwen3.8</title>
+      <link>https://github.com/QwenLM/Qwen3.8</link>
+      <description>&lt;p&gt;Qwen3.8 is the large language model series developed by Qwen team, Alibaba Group.&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://opengraph.githubassets.com/c99c87e58c7250d0b954978d896696a947e9a2e6fb016b41a1cdf12b83ca955e/QwenLM/Qwen3.8" medium="image" />
+      
+    </item>
+    
+    <item>
+      <title>XiaomingX/indie-hacker-tools-plus</title>
+      <link>https://github.com/XiaomingX/indie-hacker-tools-plus</link>
+      <description>&lt;p&gt;为独立开发者准备的精选技术栈和工具仓库来了！这里有你最需要的工具，帮你提升开发效率、节约成本，最重要的是——这些工具都是市场上热门的，经过验证的。🚀A curated collection of tech stacks and tools tailored for independent developers is here! these are proven, popular tools widely used in the industry. 🚀&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://opengraph.githubassets.com/6f7b98f5ec64d809aa4eecc8c0a7ac62a73118b97d93419ff4e1d09d80381421/XiaomingX/indie-hacker-tools-plus" medium="image" />
+      
+    </item>
+    
+    <item>
+      <title>smixs/visual-skills</title>
+      <link>https://github.com/smixs/visual-skills</link>
+      <description>&lt;p&gt;AI film director skills for agents: cinematic dramaturgy (Murch, blocking, montage) + exact prompt syntax for Seedance 2.5, Kling 3.0 Turbo/Omni, Veo 3.1, Nano Banana 2, GPT Image 2.5.&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://repository-images.githubusercontent.com/1221303916/f2400b37-d67c-4d4f-94d8-25089cca762a" medium="image" />
+      
+    </item>
+    
+    <item>
+      <title>binhnguyennus/awesome-scalability</title>
+      <link>https://github.com/binhnguyennus/awesome-scalability</link>
+      <description>&lt;p&gt;The Patterns of Scalable, Reliable, and Performant Large-Scale Systems&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://repository-images.githubusercontent.com/115478820/109a8e00-283a-11ea-8891-ad7215b06a4c" medium="image" />
+      
+    </item>
+    
+    <item>
+      <title>CVEProject/cvelistV5</title>
+      <link>https://github.com/CVEProject/cvelistV5</link>
+      <description>&lt;p&gt;CVE cache of the official CVE List in CVE JSON 5 format&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://opengraph.githubassets.com/f0a5fa49824c387fe6092c10dfef4ccc90d5f5d89b36353bc8aea670b771986b/CVEProject/cvelistV5" medium="image" />
+      
+    </item>
+    
+    <item>
+      <title>Anduin2017/HowToCook</title>
+      <link>https://github.com/Anduin2017/HowToCook</link>
+      <description>&lt;p&gt;Programmer&#39;s guide about how to cook at home.&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://opengraph.githubassets.com/7163809a37513611bd63b8202547df8e2137950ff6b1d428e2064be6b331dfb7/Anduin2017/HowToCook" medium="image" />
+      
+    </item>
+    
+    <item>
+      <title>punkpeye/awesome-remote-mcp-servers</title>
+      <link>https://github.com/punkpeye/awesome-remote-mcp-servers</link>
+      <description>&lt;p&gt;A collection of remote MCP servers.&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://opengraph.githubassets.com/1b757878f6df834979c5d335a1aa6dcc2a02b530ccb8e135af6e2f35917a254c/punkpeye/awesome-remote-mcp-servers" medium="image" />
+      
+    </item>
+    
+    <item>
+      <title>liquidslr/system-design-notes</title>
+      <link>https://github.com/liquidslr/system-design-notes</link>
+      <description>&lt;p&gt;Notes of the book System Desgin Interview - An Insider&#39;s Guide&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://opengraph.githubassets.com/b250d7b13624b70ea8513d81301bb367e790b3a27f6e92d02e6c6689491aec8a/liquidslr/system-design-notes" medium="image" />
+      
+    </item>
+    
+  </channel>
+</rss>

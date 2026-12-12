@@ -1,0 +1,109 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:media="http://search.yahoo.com/mrss/">
+  <channel>
+    <title>GitHub Markdown Weekly Trending</title>
+    <description>Weekly Trending of Markdown in GitHub</description>
+    <pubDate>Sat, 12 Dec 2026 15:31:37 GMT</pubDate>
+    <link>http://mshibanami.github.io/GitHubTrendingRSS</link>
+    
+    <item>
+      <title>tldr-pages/tldr</title>
+      <link>https://github.com/tldr-pages/tldr</link>
+      <description>&lt;p&gt;Collaborative cheatsheets for console commands 📚.&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://repository-images.githubusercontent.com/15019962/aa6a8d00-b4a3-11ea-92f4-5cca1da75be2" medium="image" />
+      
+    </item>
+    
+    <item>
+      <title>mdn/content</title>
+      <link>https://github.com/mdn/content</link>
+      <description>&lt;p&gt;The official source for MDN Web Docs content. Home to over 14,000 pages of documentation about HTML, CSS, JS, HTTP, Web APIs, and more.&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://repository-images.githubusercontent.com/295774370/817919b9-83c2-4744-993e-c6075116b2a0" medium="image" />
+      
+    </item>
+    
+    <item>
+      <title>emilkowalski/skills</title>
+      <link>https://github.com/emilkowalski/skills</link>
+      <description>&lt;p&gt;Skills for Designers and Engineers.&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://opengraph.githubassets.com/5120416a8b533892809cf04f5a7d3e64763514d0b70d40471e914f27bbded109/emilkowalski/skills" medium="image" />
+      
+    </item>
+    
+    <item>
+      <title>docker/docs</title>
+      <link>https://github.com/docker/docs</link>
+      <description>&lt;p&gt;Source repo for Docker&#39;s Documentation&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://repository-images.githubusercontent.com/65772720/91494de2-e2c0-4647-a04f-a91e2389b6ac" medium="image" />
+      
+    </item>
+    
+    <item>
+      <title>OAI/OpenAPI-Specification</title>
+      <link>https://github.com/OAI/OpenAPI-Specification</link>
+      <description>&lt;p&gt;The OpenAPI Specification Repository&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://opengraph.githubassets.com/3453b2c0f974bf10c82334ad49907b5758b1d141d7fa17f0e8305fb88ac9943d/OAI/OpenAPI-Specification" medium="image" />
+      
+    </item>
+    
+    <item>
+      <title>mdn/translated-content</title>
+      <link>https://github.com/mdn/translated-content</link>
+      <description>&lt;p&gt;7 community-maintained translations of MDN Web Docs in ES, FR, JA, KO, PT-BR, RU, and ZH, to learn and contribute in your native language.&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://repository-images.githubusercontent.com/319742187/27917e46-ee17-4fcf-843c-63c5bed1ef82" medium="image" />
+      
+    </item>
+    
+    <item>
+      <title>ellisonleao/magictools</title>
+      <link>https://github.com/ellisonleao/magictools</link>
+      <description>&lt;p&gt;🎮 📝 A list of Game Development resources to make magic happen.&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://repository-images.githubusercontent.com/21958186/a6629580-667b-11e9-9661-5e680a5f3039" medium="image" />
+      
+    </item>
+    
+    <item>
+      <title>promptdriven/pdd</title>
+      <link>https://github.com/promptdriven/pdd</link>
+      <description>&lt;p&gt;Prompt Driven Development (PDD): The Last Programming Language™. Prompt files are source; code is generated output.&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://opengraph.githubassets.com/5a87c211ca823540bdb9ffb25e6ad6d65b7425898dd5ece6b431046be87226c1/promptdriven/pdd" medium="image" />
+      
+    </item>
+    
+    <item>
+      <title>microsoft/vscode-docs</title>
+      <link>https://github.com/microsoft/vscode-docs</link>
+      <description>&lt;p&gt;Public documentation for Visual Studio Code&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://opengraph.githubassets.com/03aae8447ac3f672d89a0bc29be9531046ad8889eafce884afc9b209270f2c6d/microsoft/vscode-docs" medium="image" />
+      
+    </item>
+    
+    <item>
+      <title>HDVinnie/TrackerHub</title>
+      <link>https://github.com/HDVinnie/TrackerHub</link>
+      <description>&lt;p&gt;Monitor tracker uptime&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://opengraph.githubassets.com/a32d9e8da8496ef540e83173a9be33734d3be83156483978f3984088fe539ad2/HDVinnie/TrackerHub" medium="image" />
+      
+    </item>
+    
+    <item>
+      <title>satoshilabs/slips</title>
+      <link>https://github.com/satoshilabs/slips</link>
+      <description>&lt;p&gt;SatoshiLabs Improvement Proposals&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://opengraph.githubassets.com/ab92e942af12d9aba1ead2f4e359d191b5e92c4f1e568bb1754130839247fe2e/satoshilabs/slips" medium="image" />
+      
+    </item>
+    
+  </channel>
+</rss>

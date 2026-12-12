@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:media="http://search.yahoo.com/mrss/">
+  <channel>
+    <title>GitHub Handlebars Weekly Trending</title>
+    <description>Weekly Trending of Handlebars in GitHub</description>
+    <pubDate>Sat, 12 Dec 2026 15:29:23 GMT</pubDate>
+    <link>http://mshibanami.github.io/GitHubTrendingRSS</link>
+    
+    <item>
+      <title>elastic/integrations</title>
+      <link>https://github.com/elastic/integrations</link>
+      <description>&lt;p style=&quot;color:#586069;&quot;&gt;&lt;em&gt;No description/README provided.&lt;/em&gt;&lt;/p&gt;</description>
+      
+      <media:content url="https://opengraph.githubassets.com/83fa9bccf2089b016a7468f232d411b53fcd2397ec66fbeebc2cc306491ec36e/elastic/integrations" medium="image" />
+      
+    </item>
+    
+    <item>
+      <title>wet-boew/wet-boew</title>
+      <link>https://github.com/wet-boew/wet-boew</link>
+      <description>&lt;p&gt;Web Experience Toolkit (WET): Open source code library for building innovative websites that are accessible, usable, interoperable, mobile-friendly and multilingual. This collaborative open source project is led by the Government of Canada.&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://opengraph.githubassets.com/264ae0e6a455a725b8e70b4d7fb3d581281261fabbc2b7ddb03f2d5a41b47878/wet-boew/wet-boew" medium="image" />
+      
+    </item>
+    
+  </channel>
+</rss>

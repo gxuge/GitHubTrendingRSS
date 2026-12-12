@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:media="http://search.yahoo.com/mrss/">
+  <channel>
+    <title>GitHub Bikeshed Daily Trending</title>
+    <description>Daily Trending of Bikeshed in GitHub</description>
+    <pubDate>Sat, 12 Dec 2026 15:16:15 GMT</pubDate>
+    <link>http://mshibanami.github.io/GitHubTrendingRSS</link>
+    
+    <item>
+      <title>webmachinelearning/webmcp</title>
+      <link>https://github.com/webmachinelearning/webmcp</link>
+      <description>&lt;p&gt;🤖 WebMCP&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://opengraph.githubassets.com/7b688fffb64e379302c981c9f629c3ffcc871609226c8c34be257de7259c2f0f/webmachinelearning/webmcp" medium="image" />
+      
+    </item>
+    
+    <item>
+      <title>w3c/resource-timing</title>
+      <link>https://github.com/w3c/resource-timing</link>
+      <description>&lt;p&gt;Resource Timing&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://opengraph.githubassets.com/ca5424a5e4ba72a427ddec32e5dfce52551514f9069865823d627442abdac004/w3c/resource-timing" medium="image" />
+      
+    </item>
+    
+    <item>
+      <title>w3c/ServiceWorker</title>
+      <link>https://github.com/w3c/ServiceWorker</link>
+      <description>&lt;p&gt;Service Workers&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://opengraph.githubassets.com/08b780c9598d086a7dac6ce807d395e3c7e3191aa8e53021482c2384560b6ba9/w3c/ServiceWorker" medium="image" />
+      
+    </item>
+    
+    <item>
+      <title>gpuweb/gpuweb</title>
+      <link>https://github.com/gpuweb/gpuweb</link>
+      <description>&lt;p&gt;Where the GPU for the Web work happens!&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://opengraph.githubassets.com/e9b3f25b154030ac4289ace2cb17c0577d42f5e0945d693c1c5244ddd7d73aa9/gpuweb/gpuweb" medium="image" />
+      
+    </item>
+    
+    <item>
+      <title>w3c/svgwg</title>
+      <link>https://github.com/w3c/svgwg</link>
+      <description>&lt;p&gt;SVG Working Group specifications&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://opengraph.githubassets.com/3eae7569439218eb89921f944738c68b25d8a5bf2ebd04e53825169562e3aec8/w3c/svgwg" medium="image" />
+      
+    </item>
+    
+  </channel>
+</rss>

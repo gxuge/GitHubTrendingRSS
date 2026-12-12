@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:media="http://search.yahoo.com/mrss/">
+  <channel>
+    <title>GitHub D Weekly Trending</title>
+    <description>Weekly Trending of D in GitHub</description>
+    <pubDate>Sat, 12 Dec 2026 15:27:26 GMT</pubDate>
+    <link>http://mshibanami.github.io/GitHubTrendingRSS</link>
+    
+    <item>
+      <title>dlang/phobos</title>
+      <link>https://github.com/dlang/phobos</link>
+      <description>&lt;p&gt;The standard library of the D programming language&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://opengraph.githubassets.com/a8e0dca7e3cfb1ce4326dd2cb1cec23f695ab326f641319743607a3ca5f8ae61/dlang/phobos" medium="image" />
+      
+    </item>
+    
+  </channel>
+</rss>
